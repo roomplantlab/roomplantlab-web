@@ -220,6 +220,54 @@
     store("tasks", a);
   });
   const localQuery = $("#catalog-search input");
+
+  if (localQuery) {
+    let trackedTerm = "";
+
+    localQuery.addEventListener("input", () => {
+      if (clean(localQuery.value) !== trackedTerm) {
+        trackedTerm = "";
+      }
+
+      catalogFilter(Number($('[data-cat][aria-pressed="true"]').dataset.cat));
+    });
+
+    // Enter 및 검색 버튼 중복 집계 방지
+    localQuery.form.addEventListener("submit", () => {
+      trackedTerm = clean(localQuery.value);
+    });
+
+    // 실시간 검색 후 식물 카드 클릭 추적
+    function trackCard(e) {
+      if (e.type === "auxclick" && e.button !== 1) {
+        return;
+      }
+
+      const link = e.target.closest("[data-spec]:not([hidden]) a[href]");
+
+      if (!link || lookup.open || e.defaultPrevented) {
+        return;
+      }
+
+      const term = clean(localQuery.value);
+
+      if (!term || term === trackedTerm) {
+        return;
+      }
+
+      trackedTerm = term;
+
+      window.rplTrack?.("plant_search", {
+        rpl_query: safeNames.get(term) || "other",
+        rpl_method: "catalog_card",
+        rpl_results: all("[data-spec]:not([hidden])").length,
+        rpl_content: "plant-" + link.closest("[data-spec]").dataset.spec,
+      });
+    }
+
+    document.addEventListener("click", trackCard);
+    document.addEventListener("auxclick", trackCard);
+  }
   if (localQuery)
     localQuery.addEventListener("input", () =>
       catalogFilter(Number($('[data-cat][aria-pressed="true"]').dataset.cat))
