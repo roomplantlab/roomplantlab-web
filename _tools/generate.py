@@ -158,7 +158,9 @@ def head(p,single=False):
   graph.append({'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':text,'item':src} for i,(text,src) in enumerate([('홈',BASE),(nav[p['parent']],BASE+route(p['parent'])),(p['title'],url)])]})
  if p['typ']=='CollectionPage':graph.append({'@type':'ItemList','itemListElement':[{'@type':'ListItem','position':i+1,'name':e['title'],'url':BASE+route(e['key'])} for i,e in enumerate(x for x in entries if x['group']==nav[key])]})
  return f'''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>{esc(title)}</title><meta name="description" content="{esc(desc)}"><meta name="theme-color" content="#ffffff">
+<title>{esc(title)}</title>
+<meta name="google-site-verification" content="juNN3xEwYFCu4iW8RumbsMPlZesr_xJxU5OPleNx2_0" />
+<meta name="description" content="{esc(desc)}"><meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="{url}"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{img}"><meta property="og:type" content="{'article' if p['typ']=='Article' else 'website'}">
 '''+('<meta name="robots" content="noindex,nofollow">' if key=='garden' else '<script type="application/ld+json">'+dump({'@context':'https://schema.org','@graph':graph})+'</script>')
 extra=json.loads(load('extra.json'))
