@@ -173,6 +173,64 @@ for k,p in pages.items():
  put(k+'.html',full)
 for k in ['book','lab',*[e['key'] for e in extra]]:pages[k]=None
 put('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('<url><loc>'+BASE+('' if k=='index' else route(k))+'</loc></url>\n' for k in pages if k!='garden')+'</urlset>')
-print(len(plants),len(issues),len(pages))
+print(len(plants), len(issues), len(pages))
+
+# ==========================================
+# Google Analytics 4 공통 태그 자동 삽입
+# ==========================================
+
+analytics_tag = '<script defer src="/analytics.js"></script>'
+
+analytics_count = 0
+
+for html_file in out.glob("*.html"):
+
+    content = html_file.read_text(encoding="utf-8")
+
+    # 중복 삽입 방지
+    if '/analytics.js' in content:
+        continue
+
+    # head 태그 존재 여부 확인
+    if "</head>" not in content:
+        raise ValueError(
+            f"head 태그를 찾을 수 없습니다: {html_file.name}"
+        )
+
+    # head 종료 직전에 공통 분석 코드 삽입
+    content = content.replace(
+        "</head>",
+        f"\n{analytics_tag}\n</head>",
+        1
+    )
+
+    html_file.write_text(
+        content,
+        encoding="utf-8"
+    )
+
+    analytics_count += 1
+
+print(
+    f"GA4 analytics.js applied: {analytics_count} pages"
+)
+
+# ==========================================
+# GA4 태그 최종 검수
+# ==========================================
+
+for html_file in out.glob("*.html"):
+
+    content = html_file.read_text(encoding="utf-8")
+
+    if content.count('/analytics.js') != 1:
+        raise ValueError(
+            f"GA4 태그 누락 또는 중복: {html_file.name}"
+        )
+
+print("GA4 validation PASS")
+
+# 기존 사이트 자동 검수 실행
 import runpy
-runpy.run_path(str(toolroot/"check.py"))
+
+runpy.run_path(str(toolroot / "check.py"))
