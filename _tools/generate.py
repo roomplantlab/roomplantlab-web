@@ -179,8 +179,7 @@ print(len(plants), len(issues), len(pages))
 # Google Analytics 4 공통 태그 자동 삽입
 # ==========================================
 
-analytics_tag = '<script defer src="/analytics.js"></script>'
-
+analytics_tag = '<script defer src="https://roomplantlab.github.io/analytics.js"></script>'
 analytics_count = 0
 
 for html_file in out.glob("*.html"):
