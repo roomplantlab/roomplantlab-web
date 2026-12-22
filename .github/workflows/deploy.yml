@@ -1,1 +1,235 @@
+name: RoomPlantLab Auto Build and Deploy
 
+# main 브랜치에 변경사항이 올라오면 자동 실행
+on:
+  push:
+    branches:
+      - main
+
+  # GitHub Actions에서 수동 실행 가능
+  workflow_dispatch:
+
+# 기본 권한
+permissions:
+  contents: read
+
+# 중복 배포 방지
+concurrency:
+  group: roomplantlab-pages
+  cancel-in-progress: false
+
+jobs:
+
+  # ==========================================
+  # 1. 홈페이지 자동 생성 및 검수
+  # ==========================================
+
+  build:
+    name: Build and Validate Website
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+
+      # GitHub 저장소 불러오기
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      # Python 실행 환경 확인
+      - name: Check Python environment
+        run: |
+          python3 --version
+
+      # 필수 파일 존재 여부 확인
+      - name: Check required files
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          echo "Checking required files..."
+
+          test -f _tools/generate.py
+          test -f _tools/check.py
+          test -f _tools/art.py
+          test -f _tools/plants.psv
+          test -f _tools/issues.psv
+          test -f _tools/credits.json
+          test -f _tools/catalog.json
+          test -f _tools/app.js
+          test -f _tools/book.json
+          test -f _tools/extra.json
+          test -f _tools/icons.json
+
+          test -f assets/site.css
+          test -f assets/garden.js
+          test -f media.js
+
+          test -d assets/photos
+
+          echo "Required files verified."
+
+      # 배포용 폴더 생성
+      - name: Prepare deployment directory
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          mkdir _site
+
+          cp -R _tools assets _site/
+
+          cp book.html _site/
+          cp chapter-*.html _site/
+          cp garden.html _site/
+          cp lab.html _site/
+          cp story-*.html _site/
+          cp media.js _site/
+
+          echo "Deployment directory prepared."
+
+      # 식물 도감, 증상 가이드, SEO 자동 생성
+      - name: Generate plant pages and SEO
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          echo "Generating website..."
+
+          python3 _site/_tools/generate.py
+
+          echo "Website generated successfully."
+
+      # 자동화 관리용 파일을 배포 대상에서 제외
+      - name: Remove build tools from public website
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          rm -r _site/_tools
+
+          echo "Build tools removed from deployment."
+
+      # 기존 부가 페이지 유지
+      - name: Copy additional public files
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          for item in \
+            privacy.html \
+            contact.html \
+            robots.txt \
+            favicon.ico \
+            guides \
+            lab
+          do
+            if [ -e "$item" ]; then
+              cp -R "$item" _site/
+            fi
+          done
+
+      # 최종 배포 파일 검수
+      - name: Validate generated website
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          echo "Validating generated files..."
+
+          test -s _site/index.html
+          test -s _site/catalog.html
+          test -s _site/guide.html
+          test -s _site/book.html
+          test -s _site/lab.html
+          test -s _site/garden.html
+          test -s _site/sitemap.xml
+          test -s _site/assets/app.js
+          test -s _site/assets/site.css
+
+          node --check _site/assets/app.js
+          node --check _site/assets/garden.js
+          node --check _site/media.js
+
+          echo "Validation completed."
+
+      # 배포 결과 요약
+      - name: Create deployment summary
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          PLANTS=$(find _site -maxdepth 1 \
+            -name 'plant-*.html' | wc -l)
+
+          GUIDES=$(find _site -maxdepth 1 \
+            -name 'guide-*.html' | wc -l)
+
+          HTML=$(find _site -maxdepth 1 \
+            -name '*.html' | wc -l)
+
+          IMAGES=$(find _site/assets \
+            -name '*.webp' | wc -l)
+
+          SITEMAP=$(grep -o '<loc>' \
+            _site/sitemap.xml | wc -l)
+
+          echo "## RoomPlantLab 배포 결과" \
+            >> "$GITHUB_STEP_SUMMARY"
+
+          echo "| 검수 항목 | 결과 |" \
+            >> "$GITHUB_STEP_SUMMARY"
+
+          echo "|---|---:|" \
+            >> "$GITHUB_STEP_SUMMARY"
+
+          echo "| 식물 도감 | ${PLANTS}개 |" \
+            >> "$GITHUB_STEP_SUMMARY"
+
+          echo "| 증상 가이드 | ${GUIDES}개 |" \
+            >> "$GITHUB_STEP_SUMMARY"
+
+          echo "| 전체 HTML | ${HTML}개 |" \
+            >> "$GITHUB_STEP_SUMMARY"
+
+          echo "| WebP 이미지 | ${IMAGES}개 |" \
+            >> "$GITHUB_STEP_SUMMARY"
+
+          echo "| 사이트맵 URL | ${SITEMAP}개 |" \
+            >> "$GITHUB_STEP_SUMMARY"
+
+          echo "| 자동 검수 | PASS |" \
+            >> "$GITHUB_STEP_SUMMARY"
+
+      # GitHub Pages 배포용 파일 업로드
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: './_site'
+
+  # ==========================================
+  # 2. GitHub Pages 자동 배포
+  # ==========================================
+
+  deploy:
+    name: Deploy to GitHub Pages
+
+    needs: build
+
+    runs-on: ubuntu-latest
+
+    timeout-minutes: 10
+
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+
+      - name: Deploy website
+        id: deployment
+        uses: actions/deploy-pages@v4
