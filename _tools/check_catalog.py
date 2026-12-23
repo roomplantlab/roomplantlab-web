@@ -681,23 +681,53 @@ for i, plant in enumerate(plants):
     # 09-11. 반려동물 출처 검사
     # --------------------------------------
 
-    links = row.get("urls")
+        links = row.get("urls")
 
-    check(
+    # 신규 등록 식물의 반려동물 자료 검토 대기
 
-        isinstance(links, list)
+    pending_review = (
 
-        and links
+        links == []
 
-        and all(
+        and codes == ["U", "U"]
 
-            map(valid_url, links)
+        and recommend is False
 
-        ),
+        and row.get("basis") == "자료 검토 전"
 
-        "반려동물 출처 URL 누락 또는 형식 오류"
+        and row.get("reviewed") is None
 
     )
+
+    if pending_review:
+
+        check(
+
+            False,
+
+            "반려동물 자료 검토 전",
+
+            True
+
+        )
+
+    else:
+
+        check(
+
+            isinstance(links, list)
+
+            and links
+
+            and all(
+
+                map(valid_url, links)
+
+            ),
+
+            "반려동물 출처 URL 누락 또는 형식 오류"
+
+        )
 
     check(
 
