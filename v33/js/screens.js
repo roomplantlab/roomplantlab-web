@@ -893,27 +893,141 @@
       f.value = q;
       const conditions = new Set();
       function eligible(i) {
-        const plant = plants[i];
-        return (
-          (!conditions.has(1) || plant.level === "쉬움") &&
-          (!conditions.has(2) || plant.shade) &&
-          (!conditions.has(3) || plant.dry)
-        );
+
+  const plant = plants[i];
+
+  if (!plant) {
+    return false;
+  }
+
+  return (
+
+    // 초보자 추천
+    (
+      !conditions.has(1) ||
+      plant.level === "쉬움"
+    ) &&
+
+    // 반그늘
+    (
+      !conditions.has(2) ||
+      plant.shade
+    ) &&
+
+    // 물 주기 가끔
+    (
+      !conditions.has(3) ||
+      plant.dry
+    ) &&
+
+    // 강아지와 함께
+    (
+      !conditions.has(4) ||
+      petOK(plant.id, 1)
+    ) &&
+
+    // 고양이와 함께
+    (
+      !conditions.has(5) ||
+      petOK(plant.id, 2)
+    )
+
+  );
+
+}
+     function choose(n) {
+
+  // 전체 선택 시 모든 필터 초기화
+  if (n === 0) {
+
+    conditions.clear();
+
+  } else if (conditions.has(n)) {
+
+    // 이미 선택한 필터 해제
+    conditions.delete(n);
+
+  } else {
+
+    // 필터 추가 선택
+    conditions.add(n);
+
+  }
+
+  // 필터 선택 상태 업데이트
+  $("choice")
+    .querySelectorAll("button")
+    .forEach((btn, j) => {
+
+      btn.setAttribute(
+
+        "aria-pressed",
+
+        j
+          ? conditions.has(j)
+          : !conditions.size
+
+      );
+
+    });
+
+  // 반려동물 선택 여부
+  const dogOn = conditions.has(4);
+
+  const catOn = conditions.has(5);
+
+  // 안내 영역
+  const petHint = $("petHint");
+
+  if (petHint) {
+
+    let message = "";
+
+    // 반려동물 필터 선택 시에만 노출
+    if (dogOn || catOn) {
+
+      // 반려동물 데이터 오류
+      if (!Object.keys(petData).length) {
+
+        message =
+          "반려동물 정보를 불러오지 못했어요. 새로고침해 주세요.";
+
       }
-      function choose(n) {
-        if (n === 0) conditions.clear();
-        else if (conditions.has(n)) conditions.delete(n);
-        else conditions.add(n);
-        $("choice")
-          .querySelectorAll("button")
-          .forEach((btn, j) =>
-            btn.setAttribute(
-              "aria-pressed",
-              j ? conditions.has(j) : !conditions.size
-            )
-          );
-        filter();
+
+      // 강아지와 고양이 모두
+      else if (dogOn && catOn) {
+
+        message =
+          "강아지와 고양이 모두에게 비독성으로 확인된 추천 대상만 보여드려요.";
+
       }
+
+      // 강아지만 선택
+      else if (dogOn) {
+
+        message =
+          "강아지에게 비독성으로 확인된 추천 대상만 보여드려요.";
+
+      }
+
+      // 고양이만 선택
+      else if (catOn) {
+
+        message =
+          "고양이에게 비독성으로 확인된 추천 대상만 보여드려요.";
+
+      }
+
+    }
+
+    petHint.textContent = message;
+
+  }
+
+  // 검색 결과 재계산
+  filter();
+
+}
       function filter() {
         let k = searchKey(f.value),
           out = [];
@@ -1076,20 +1190,129 @@
           "beforeend",
           `<button class="findKind" title="특징으로 품종 찾기" aria-label="특징으로 품종 찾기" onclick="go('compare')"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19C-1 4 14 7 21 3c0 13-5 20-16 16ZM3 21 15 11"/></svg>품종 찾기</button>`
         );
-        searchRow.insertAdjacentHTML(
-          "afterend",
-          `<div id="choice" role="group" aria-label="재배 조건 여러 개 선택 가능">${[
-            "전체",
-            "초보자 추천",
-            "반그늘",
-            "물 주기 가끔",
-          ]
-            .map(
-              (label, j) =>
-                `<button type="button" aria-pressed="${!j}"><span>${label}</span></button>`
-            )
-            .join("")}</div>`
-        );
+       // ========================================
+// 식물도감 필터 및 반려동물 아이콘
+// ========================================
+
+// 강아지 라인 아이콘
+const dog = `
+  <path
+    d="
+      M7 6
+      Q12 3 17 6
+      L21 8
+      V14
+      Q21 17 17 14
+      V9
+      M7 6
+      L3 8
+      V14
+      Q3 17 7 14
+      V9
+      M6 15
+      Q6 21 12 21
+      T18 15
+      M10 12h.1
+      M14 12h.1
+      M11 16h2l-1 1z
+    "
+  />
+`;
+
+// 고양이 라인 아이콘
+const cat = `
+  <path
+    d="
+      M4 11
+      V4
+      l5 3
+      q3-1 6 0
+      l5-3
+      v7
+      C24 23 0 23 4 11
+      Z
+      M9 12h.1
+      M15 12h.1
+      M11 15h2l-1 1z
+      M6 15l-4-1
+      m4 3-4 1
+      m16-3 4-1
+      m-4 3 4 1
+    "
+  />
+`;
+
+// 필터 항목 순서
+const labels = [
+  "전체",
+  "초보자 추천",
+  "반그늘",
+  "물 주기 가끔",
+  "강아지와 함께",
+  "고양이와 함께"
+];
+
+// 필터 버튼 및 안내 영역 생성
+searchRow.insertAdjacentHTML(
+
+  "afterend",
+
+  `
+    <div
+      id="choice"
+      role="group"
+      aria-label="식물 조건 여러 개 선택 가능"
+    >
+
+      ${labels.map((label, i) => `
+
+        <button
+          type="button"
+          aria-pressed="${i === 0}"
+        >
+
+          <span>
+
+            ${
+              i < 4
+                ? ""
+                : `
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    ${i === 4 ? dog : cat}
+                  </svg>
+                `
+            }
+
+            ${label}
+
+          </span>
+
+        </button>
+
+      `).join("")}
+
+    </div>
+
+    <div
+      id="petHint"
+      role="status"
+      aria-live="polite"
+    ></div>
+
+  `
+
+);
         $("choice")
           .querySelectorAll("button")
           .forEach((btn, j) => (btn.onclick = () => choose(j)));
@@ -1933,65 +2156,538 @@ if (best.length === 0) {
 
   let emptyBadge = "추천 결과 0종";
 
-  let emptyDescription =
-    "선택하신 조건을 모두 만족하는 식물을 찾지 못했어요.";
+  // ========================================
+// 맞춤 추천 결과 없음
+// 조건별 실제 추천 가능 종수 계산
+// ========================================
 
-  let guideTitle = "이렇게 바꿔보세요";
+const changes = [];
 
-  let guideText =
-    "희망하는 식물의 크기나 관리 난이도를 조금 조정하면 더 다양한 식물을 추천받을 수 있어요.";
+// 기타 반려동물 또는 데이터 오류가 아닌 경우
+if (!isOtherPet && !petLoadError) {
 
-  // 회원이 선택한 조건에 따라
-  // 실제 수정 가능한 항목을 안내
-  const suggestions = [];
+  // [질문 번호, 변경할 답변 번호]
+  //
+  // 1 = 놓을 곳
+  // 2 = 물 관리
+  // 5 = 희망 크기
+  // 7 = 관리 난이도
+  //
+  // 반려동물 조건(4)은 변경하지 않음
 
-  if (answers[5] !== 3) {
+  const trials = [
 
-    suggestions.push(
-      "식물 크기를 ‘크기는 상관없어요’로 변경해 보세요."
-    );
+    // 크기 제한 해제
+    [5, 3],
+
+    // 관리 난이도 확대
+    [7, 1],
+    [7, 2],
+
+    // 물 관리 빈도 변경
+    [2, 1],
+
+    // 놓을 곳 변경
+    [1, 0],
+    [1, 1],
+    [1, 2],
+    [1, 3]
+
+  ];
+
+  for (const [step, value] of trials) {
+
+    // 현재 답변과 동일하면 제외
+    if (answers[step] === value) {
+      continue;
+    }
+
+    // 관리 난이도는 기존보다
+    // 관리 범위를 넓힐 때만 제안
+    if (
+      step === 7 &&
+      value <= answers[7]
+    ) {
+      continue;
+    }
+
+    // 물 관리 변경은 가끔만 관리할 수
+    // 있다고 답한 사용자에게만 제안
+    if (
+      step === 2 &&
+      answers[2] !== 2
+    ) {
+      continue;
+    }
+
+    // 동일 질문에 대한 중복 제안 방지
+    if (
+      changes.some(
+        change => change.step === step
+      )
+    ) {
+      continue;
+    }
+
+    // 기존 답변 복사
+    const next = answers.slice();
+
+    // 한 가지 조건만 변경
+    next[step] = value;
+
+    // 실제 추천 알고리즘으로 재계산
+    const count = rankPlants(next).length;
+
+    // 실제 추천 후보가 증가하는 경우만 표시
+    if (count > all.length) {
+
+      changes.push({
+
+        step,
+        value,
+        count
+
+      });
+
+    }
 
   }
 
-  if (answers[7] === 0) {
+}
 
-    suggestions.push(
-      "기본적인 관리가 가능하다면 관리 노력의 범위를 넓혀 보세요."
-    );
+// ========================================
+// 결과 없음 화면 문구
+// ========================================
 
+let emptyDescription = changes.length
+
+  ? "한 가지 조건만 바꿔도 추천받을 수 있어요."
+
+  : "한 가지 조건만 바꿔서는 추천할 식물을 찾기 어려워요.";
+
+let guideTitle = changes.length
+
+  ? "어떤 조건을 바꿔볼까요?"
+
+  : "내 답변을 확인해 주세요";
+
+let guideText = changes.length
+
+  ? "각 버튼을 누르면 해당 답변만 변경돼요. 전체 후보 중 최대 3종을 보여드려요."
+
+  : "아래에서 실제 환경에 맞게 답변을 다시 선택해 주세요.";
+
+// ========================================
+// 조건 변경 버튼 생성
+// ========================================
+
+const quick = changes.map(
+
+  ({ step, value, count }) =>
+
+    `
+      <button
+
+        type="button"
+
+        class="qSwap"
+
+        onclick="qstep=${step};quizPick(${value})"
+
+        aria-label="${esc(quizSteps[step][0])} 조건을 ${esc(quizSteps[step][3][value])}로 변경하면 후보 ${count}종"
+
+      >
+
+        <span>
+
+          <small>
+            ${esc(quizSteps[step][0])}
+          </small>
+
+          ${esc(quizSteps[step][3][value])}
+
+        </span>
+
+        <b>
+          후보 ${count}종 ›
+        </
+
+좋습니다. **앞서 수정하기로 했던 기능까지 모두 포함해서 이번에 한 번에 적용**하겠습니다.
+
+이전 코드는 따로 적용하지 않으셔도 됩니다. 현재 배포된 v33 버전을 기준으로 아래 작업만 진행하세요.
+
+# 1. 이번 개선사항
+
+## ① 식물도감 필터 개선
+
+기존 디자인을 유지하면서 강아지와 고양이 얼굴을 직접 그린 SVG 라인 아이콘을 추가합니다.
+
+| 전체 | 초보자 추천 | 반그늘 |
+|---|---|---|
+| 물 주기 가끔 | 🐶 강아지와 함께 | 🐱 고양이와 함께 |
+
+※ 실제 코드에서는 이모지 대신 단색 라인 아이콘이 적용됩니다.
+
+- PC에서는 기존 가로형 필터 유지
+- 모바일에서는 3열 2행으로 균일하게 배치
+- 선택 시 아이콘과 글자가 함께 흰색으로 변경
+- 기존 조건과 중복 선택 가능
+- 전체 선택 시 모든 조건 초기화
+
+## ② 반려동물 선택 시 안내 문구
+
+선택한 필터에 따라서만 안내 영역이 나타납니다.
+
+| 선택 조건 | 안내 문구 |
+|---|---|
+| 미선택 | 안내 영역 미노출 |
+| 강아지와 함께 | 강아지에게 비독성으로 확인된 추천 대상만 보여드려요. |
+| 고양이와 함께 | 고양이에게 비독성으로 확인된 추천 대상만 보여드려요. |
+| 두 가지 모두 | 강아지와 고양이 모두에게 비독성으로 확인된 추천 대상만 보여드려요. |
+
+## ③ 맞춤 추천 결과 없음 화면 개선
+
+- 반복되는 안내 문구 제거
+- 조건 변경 시 예상 추천 후보 수 계산
+- 실제 결과가 증가하는 조건만 노출
+- 클릭 한 번으로 조건 변경 및 재추천
+- 다른 7개 답변 유지
+- 반려동물 안전 조건 유지
+
+예상 화면은 다음과 같습니다.
+
+> ### 조건에 맞는 식물이 없어요
+>
+> **추천 결과 0종**
+>
+> 한 가지 조건만 바꿔도 추천받을 수 있어요.
+>
+> **어떤 조건을 바꿔볼까요?**
+>
+> 각 버튼을 누르면 해당 답변만 변경돼요. 전체 후보 중 최대 3종을 보여드려요.
+>
+> | 변경 조건 | 예상 결과 |
+> |---|---:|
+> | 크기 · 크기는 상관없어요 | **후보 7종 ›** |
+> | 관리 난이도 · 기본적인 관리는 할 수 있어요 | **후보 3종 ›** |
+> | 놓을 곳 · 거실 바닥 | **후보 5종 ›** |
+
+종수는 예시이며 실제 사용자 답변에 따라 계산됩니다.
+
+---
+
+# 2. GitHub 수정 파일
+
+이번에도 **기존 파일 2개만 수정**합니다.
+
+| 파일 | 작업 |
+|---|---|
+| `v33/css/site.css` | CSS 추가 |
+| `v33/js/screens.js` | 필터 및 추천 기능 수정 |
+| `v33/css/mobile.css` | 수정 없음 |
+| `v33/data/pets.json` | 수정 없음 |
+| `v33/js/app.js` | 수정 없음 |
+| GitHub Actions | 수정 없음 |
+
+신규 파일 생성이나 기존 파일 삭제도 필요 없습니다.
+
+---
+
+# STEP 1. site.css 수정
+
+**[GitHub site.css 바로가기](https://github.com/roomplantlab/roomplantlab-web/blob/main/v33/css/site.css)**
+
+우측 상단 연필 아이콘을 클릭한 후 **파일 맨 마지막 줄에 아래 코드 전체를 추가**하세요.
+
+기존 코드는 삭제하지 않습니다.
+
+```css
+/* ========================================
+   식물도감 반려동물 필터
+======================================== */
+
+#screen #choice button span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+#screen #choice svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  color: inherit;
+  vertical-align: middle;
+}
+
+/* 반려동물 필터 선택 안내 */
+
+#screen #petHint:empty {
+  display: none;
+}
+
+#screen #petHint:not(:empty) {
+  display: block;
+
+  margin: 8px 0 12px;
+  padding: 10px 14px;
+
+  background: #eff6ff;
+  border-radius: 10px;
+
+  color: #234e89;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.55;
+  letter-spacing: -0.025em;
+
+  word-break: keep-all;
+}
+
+/* PC 마우스 환경 */
+
+@media (hover: hover) and (pointer: fine) {
+
+  #screen #choice button:hover span {
+    background: #e8f3ff;
+    color: #1b64da;
   }
 
-  if (answers[2] === 2) {
-
-    suggestions.push(
-      "물 주기를 더 자주 챙길 수 있다면 해당 답변을 조정해 보세요."
-    );
-
+  #screen #choice button[aria-pressed="true"]:hover span {
+    background: #175fcb;
+    color: #ffffff;
   }
 
-  if (
-    answers[1] === 1 ||
-    answers[1] === 3
-  ) {
+}
 
-    suggestions.push(
-      "화분을 놓을 수 있는 다른 공간도 살펴보세요."
-    );
+/* 터치 기기의 호버 잔상 방지 */
 
+@media (hover: none) {
+
+  #screen #choice button[aria-pressed="false"]:hover span {
+    background: #f2f4f7;
+    color: #47566a;
   }
 
-  if (suggestions.length > 0) {
-
-    guideText = suggestions
-      .slice(0, 2)
-      .join("<br>");
-
-  } else {
-
-    guideText =
-      "식물을 놓을 공간과 채광 조건을 다시 확인해 보세요. 다른 공간이 있다면 그 환경에 맞춰 추천받을 수도 있어요.";
-
+  #screen #choice button[aria-pressed="true"] span {
+    background: #175fcb;
+    color: #ffffff;
   }
+
+}
+
+/* 모바일 필터 3열 2행 */
+
+@media (max-width: 520px) {
+
+  #screen #choice {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px 4px;
+    margin-top: 12px;
+  }
+
+  #screen #choice button {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+  }
+
+  #screen #choice button span {
+    width: 100%;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 8px 2px;
+
+    gap: 2px;
+
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: -0.035em;
+
+    white-space: nowrap;
+  }
+
+  #screen #choice svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  #screen #petHint:not(:empty) {
+    margin-top: 8px;
+    margin-bottom: 12px;
+
+    padding: 11px 13px;
+
+    font-size: 13px;
+    line-height: 1.55;
+  }
+
+}
+
+/* ========================================
+   맞춤 추천 조건 변경 버튼
+======================================== */
+
+.quizEmpty .qSwap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  width: 100%;
+  min-height: 68px;
+
+  margin-top: 10px;
+  padding: 13px 15px;
+
+  background: #ffffff;
+  border: 1px solid #cddff9;
+  border-radius: 12px;
+
+  color: #191f28;
+  text-align: left;
+
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+
+  cursor: pointer;
+  word-break: keep-all;
+
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease,
+    transform 0.12s ease;
+}
+
+.quizEmpty .qSwap:first-of-type {
+  margin-top: 16px;
+}
+
+.quizEmpty .qSwap span {
+  flex: 1;
+  min-width: 0;
+
+  color: #191f28;
+  text-align: left;
+  line-height: 1.5;
+}
+
+.quizEmpty .qSwap small {
+  display: block;
+  margin-bottom: 4px;
+
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+
+  color: #52647d;
+}
+
+.quizEmpty .qSwap b {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+  white-space: nowrap;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  color: #1b64da;
+}
+
+.quizEmpty .qSwap:focus-visible {
+  outline: 3px solid #8ac0ff;
+  outline-offset: 3px;
+}
+
+/* PC 마우스 환경 */
+
+@media (hover: hover) and (pointer: fine) {
+
+  .quizEmpty .qSwap:hover {
+    background: #f8fbff;
+    border-color: #3182f6;
+  }
+
+  .quizEmpty .qSwap:hover b {
+    color: #1254c1;
+  }
+
+}
+
+/* 모바일 터치 */
+
+.quizEmpty .qSwap:active {
+  background: #e8f3ff;
+  transform: scale(0.985);
+}
+
+/* 모바일 크기 최적화 */
+
+@media (max-width: 720px) {
+
+  .quizEmpty .qSwap {
+    min-height: 64px;
+    padding: 12px 14px;
+    gap: 10px;
+    border-radius: 12px;
+    font-size: 14px;
+  }
+
+  .quizEmpty .qSwap small {
+    font-size: 12px;
+    margin-bottom: 3px;
+  }
+
+  .quizEmpty .qSwap b {
+    font-size: 13px;
+  }
+
+}
+
+/* 작은 모바일 화면 */
+
+@media (max-width: 360px) {
+
+  .quizEmpty .qSwap {
+    padding: 12px;
+    gap: 8px;
+  }
+
+  .quizEmpty .qSwap b {
+    font-size: 12px;
+  }
+
+}
+
+/* 모션 감소 설정 */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .quizEmpty .qSwap {
+    transition: none;
+  }
+
+  .quizEmpty .qSwap:active {
+    transform: none;
+  }
+
+}
 
   // 기타 반려동물
   if (isOtherPet) {
