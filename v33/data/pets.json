@@ -1,0 +1,1275 @@
+{
+  "monstera": {
+    "name": "몬스테라",
+    "latin": "Monstera deliciosa",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "학명 일치",
+    "sourceName": "Monstera deliciosa",
+    "note": "",
+    "urls": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/ceriman"
+    ],
+    "reviewed": null
+  },
+  "pothos": {
+    "name": "스킨답서스",
+    "latin": "Epipremnum aureum",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "학명 일치",
+    "sourceName": "Epipremnum aureum",
+    "note": "",
+    "urls": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/devils-ivy"
+    ],
+    "reviewed": null
+  },
+  "rubber": {
+    "name": "인도고무나무",
+    "latin": "Ficus elastica",
+    "dog": "C",
+    "cat": "C",
+    "recommend": false,
+    "basis": "섭취 주의 참고 자료",
+    "sourceName": "",
+    "note": "잎과 줄기의 수액이 입과 위장을 자극할 수 있어요. 반려동물 일반 자료예요. 청페페와는 다른 식물이에요.",
+    "urls": [
+      "https://www.petpoisonhelpline.com/poison/rubber-tree-plant/"
+    ],
+    "reviewed": "2026-12-23"
+  },
+  "snake": {
+    "name": "산세베리아",
+    "latin": "Dracaena trifasciata",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "다른 학명으로 등재",
+    "sourceName": "Sansevieria trifasciata",
+    "note": "",
+    "urls": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/golden-birds-nest"
+    ],
+    "reviewed": null
+  },
+  "peace": {
+    "name": "스파티필름",
+    "latin": "Spathiphyllum spp.",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "속 단위",
+    "sourceName": "Spathiphyllum",
+    "note": "",
+    "urls": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mauna-loa-peace-lily"
+    ],
+    "reviewed": null
+  },
+  "zz": {
+    "name": "금전수",
+    "latin": "Zamioculcas zamiifolia",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "속 단위",
+    "sourceName": "Zamioculcas spp.",
+    "note": "",
+    "urls": [
+      "https://www.aspca.org/news/these-houseplants-can-cause-trouble-your-pets"
+    ],
+    "reviewed": null
+  },
+  "spider": {
+    "name": "나비란",
+    "latin": "Chlorophytum comosum",
+    "dog": "X",
+    "cat": "X",
+    "recommend": false,
+    "basis": "학명 일치",
+    "sourceName": "Chlorophytum comosum",
+    "note": "잎을 먹으면 구토나 설사가 생길 수 있어요. ASPCA 목록은 비독성으로 분류하지만 2019년 안내 글은 약한 독성을 언급해 반려동물 추천에서 제외했어요.",
+    "urls": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/spider-plant",
+      "https://www.aspca.org/news/houseplant-safe-your-pets"
+    ],
+    "reviewed": null
+  },
+  "palm": {
+    "name": "테이블야자",
+    "latin": "Chamaedorea elegans",
+    "dog": "N",
+    "cat": "N",
+    "recommend": true,
+    "basis": "학명 일치",
+    "sourceName": "Chamaedorea elegans",
+    "note": "",
+    "urls": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/parlor-palm"
+    ],
+    "reviewed": null
+  },
+  "areca": {
+    "name": "아레카야자",
+    "latin": "Chrysalidocarpus lutescens",
+    "dog": "N",
+    "cat": "N",
+    "recommend": true,
+    "basis": "다른 학명으로 등재",
+    "sourceName": "Dypsis lutescens, chrysalidocarpus lutescens (alternate scientific name)",
+    "note": "",
+    "urls": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cane-palm"
+    ],
+    "reviewed": null
+  },
+  "kentia": {
+    "name": "켄차야자",
+    "latin": "Howea forsteriana",
+    "dog": "N",
+    "cat": "N",
+    "recommend": true,
+    "basis": "학명 일치",
+    "sourceName": "Howea forsteriana",
+    "note": "",
+    "urls": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/kentia-palm"
+    ],
+    "reviewed": null
+  },
+    "lady": {
+    "name": "관음죽",
+    "latin": "Rhapis excelsa",
+    "dog": "N",
+    "cat": "N",
+    "recommend": true,
+    "basis": "다른 학명으로 등재",
+    "sourceName": "Rhapis flabelliformis",
+    "note": "",
+    "urls": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/fan-tufted-palm"
+    ],
+    "reviewed": null
+  },
+  "bird": {
+    "name": "극락조화",
+    "latin": "Strelitzia reginae",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "학명 일치",
+    "sourceName": "Strelitzia reginae",
+    "note": "",
+    "urls": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bird-paradise-flower"
+    ],
+    "reviewed": null
+  },
+  "whitebird": {
+    "name": "니콜라이 극락조",
+    "latin": "Strelitzia nicolai",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "동물별 위험 명시",
+    "sourceName": "",
+    "note": "특히 열매와 씨앗을 먹지 못하게 해 주세요. 구토나 설사를 일으킬 수 있어요.",
+    "urls": [
+      "https://plants.ces.ncsu.edu/plants/strelitzia-nicolai/"
+    ],
+    "reviewed": "2026-12-23"
+  },
+  "traveller": {
+    "name": "여인초",
+    "latin": "Ravenala madagascariensis",
+    "dog": "U",
+    "cat": "U",
+    "recommend": false,
+    "basis": "개별 등급 보류",
+    "sourceName": "",
+    "note": "여인초와 닮은 극락조의 독성 등급을 여인초에 적용하지 않았어요.",
+    "urls": [
+      "https://www.rhs.org.uk/plants/14404/ravenala-madagascariensis/details"
+    ],
+    "reviewed": "2026-12-23"
+  },
+  "bengal": {
+    "name": "뱅갈고무나무",
+    "latin": "Ficus benghalensis",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "동물별 위험 명시",
+    "sourceName": "",
+    "note": "먹으면 침을 많이 흘리거나 구토할 수 있어요. 가지를 자를 때 나오는 수액도 피해주세요.",
+    "urls": [
+      "https://plants.ces.ncsu.edu/plants/ficus-benghalensis/"
+    ],
+    "reviewed": "2026-12-23"
+  },
+  "lyrata": {
+    "name": "떡갈고무나무",
+    "latin": "Ficus lyrata",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "ASPCA 안내 글",
+    "sourceName": "Fiddle Leaf Fig (Ficus lyrate)",
+    "note": "",
+    "urls": [
+      "https://www.aspca.org/news/houseplant-safe-your-pets"
+    ],
+    "reviewed": null
+  },
+  "benjamin": {
+    "name": "벤자민고무나무",
+    "latin": "Ficus benjamina",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "학명 일치",
+    "sourceName": "Ficus benjamina",
+    "note": "",
+    "urls": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/fig"
+    ],
+    "reviewed": null
+  },
+  "microcarpa": {
+    "name": "인삼벤자민",
+    "latin": "Ficus microcarpa",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "동물별 위험 명시",
+    "sourceName": "",
+    "note": "NC주립대는 골든게이트 품종 설명에서 Ficus microcarpa의 반려동물 독성을 명시해요. 수액 접촉과 섭취를 피해 주세요.",
+    "urls": [
+      "https://plants.ces.ncsu.edu/plants/ficus-microcarpa-golden-gate/"
+    ],
+    "reviewed": "2026-12-23"
+  },
+  "schefflera": {
+    "name": "홍콩야자",
+    "latin": "Heptapleurum arboricola",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "동물별 위험 명시",
+    "sourceName": "",
+    "note": "잎을 씹으면 입과 목에 자극이 생길 수 있어요. 떨어진 잎도 치워 주세요.",
+    "urls": [
+      "https://plants.ces.ncsu.edu/plants/heptapleurum-arboricola/"
+    ],
+    "reviewed": "2026-12-23"
+  },
+  "pachira": {
+    "name": "파키라",
+    "latin": "Pachira aquatica",
+    "dog": "N",
+    "cat": "N",
+    "recommend": true,
+    "basis": "학명 일치",
+    "sourceName": "Pachira aquatica",
+    "note": "",
+    "urls": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/money-tree"
+    ],
+    "reviewed": null
+  },
+    "olive": {
+    "name": "올리브나무",
+    "latin": "Olea europaea",
+    "dog": "U",
+    "cat": "U",
+    "recommend": false,
+    "basis": "개별 등급 보류",
+    "sourceName": "",
+    "note": "올리브 열매 관련 정보만으로 나무의 잎과 가지까지 안전하다고 판단할 수 없어요.",
+    "urls": [
+      "https://www.rhs.org.uk/plants/11735/olea-europaea-f/details"
+    ],
+    "reviewed": "2026-12-23"
+  },
+  "eucalyptus": {
+    "name": "유칼립투스",
+    "latin": "Eucalyptus gunnii",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "속 단위",
+    "sourceName": "Eucalyptus species",
+    "note": "",
+    "urls": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/eucalyptus"
+    ],
+    "reviewed": null
+  },
+  "lemon": {
+    "name": "레몬나무",
+    "latin": "Citrus × limon",
+    "dog": "C",
+    "cat": "C",
+    "recommend": false,
+    "basis": "섭취 주의 참고 자료",
+    "sourceName": "",
+    "note": "ASPCA가 경고한 레몬은 Citrus limonia로 도감과 학명이 달라요. 같은 등급으로 확정하지 않고 잎과 껍질 섭취를 주의하도록 안내해요.",
+    "urls": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lemon"
+    ],
+    "reviewed": "2026-12-23"
+  },
+  "coffee": {
+    "name": "커피나무",
+    "latin": "Coffea arabica",
+    "dog": "C",
+    "cat": "C",
+    "recommend": false,
+    "basis": "섭취 주의 참고 자료",
+    "sourceName": "",
+    "note": "커피 원두와 커피 찌꺼기의 카페인은 개와 고양이에게 위험해요. 잎과 줄기까지 같은 등급으로 판단하지 않았어요.",
+    "urls": [
+      "https://www.petpoisonhelpline.com/poison/caffeine/"
+    ],
+    "reviewed": "2026-12-23"
+  },
+  "aralia": {
+    "name": "아랄리아",
+    "latin": "Polyscias fruticosa",
+    "dog": "C",
+    "cat": "C",
+    "recommend": false,
+    "basis": "섭취 주의 참고 자료",
+    "sourceName": "",
+    "note": "같은 속인 Polyscias 자료에 개와 고양이의 섭취 위험이 나와요. 개별 종의 독성 정도는 확인하지 못했어요.",
+    "urls": [
+      "https://plants.ces.ncsu.edu/plants/polyscias/"
+    ],
+    "reviewed": "2026-12-23"
+  },
+  "aspidistra": {
+    "name": "엽란",
+    "latin": "Aspidistra elatior",
+    "dog": "N",
+    "cat": "N",
+    "recommend": true,
+    "basis": "학명 일치",
+    "sourceName": "Aspidistra elatior",
+    "note": "",
+    "urls": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cast-iron-plant"
+    ],
+    "reviewed": null
+  },
+  "corn": {
+    "name": "행운목",
+    "latin": "Dracaena fragrans",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "학명 일치",
+    "sourceName": "Dracaena fragrans",
+    "note": "",
+    "urls": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/corn-plant"
+    ],
+    "reviewed": null
+  },
+  "margin": {
+    "name": "드라세나 마지나타",
+    "latin": "Dracaena reflexa var. angustifolia",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "다른 학명으로 등재",
+    "sourceName": "Dracaena marginata",
+    "note": "",
+    "urls": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/madagascar-dragon-tree"
+    ],
+    "reviewed": null
+  },
+  "lucky": {
+    "name": "개운죽",
+    "latin": "Dracaena sanderiana",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "속 단위",
+    "sourceName": "Dracaena spp.",
+    "note": "",
+    "urls": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dracaena"
+    ],
+    "reviewed": null
+  },
+  "yucca": {
+    "name": "유카",
+    "latin": "Yucca gigantea",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "속 단위",
+    "sourceName": "Yucca spp.",
+    "note": "",
+    "urls": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/yucca"
+    ],
+    "reviewed": null
+  },
+    "nolina": {
+    "name": "덕구리난",
+    "latin": "Beaucarnea recurvata",
+    "dog": "N",
+    "cat": "N",
+    "recommend": true,
+    "basis": "학명 일치",
+    "sourceName": "Beaucarnea recurvata",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/pony-tail"],
+    "reviewed": null
+  },
+  "croton": {
+    "name": "크로톤",
+    "latin": "Codiaeum variegatum",
+    "dog": "C",
+    "cat": "C",
+    "recommend": false,
+    "basis": "섭취 주의 참고 자료",
+    "sourceName": "",
+    "note": "입이나 위장을 자극할 수 있고 수액이 피부에 닿으면 자극이 생길 수 있어요. 반려동물 일반 자료예요.",
+    "urls": ["https://www.petpoisonhelpline.com/poison/croton/"],
+    "reviewed": "2026-12-23"
+  },
+  "aglaonema": {
+    "name": "아글라오네마",
+    "latin": "Aglaonema commutatum",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "속 단위",
+    "sourceName": "Aglaonema spp.",
+    "note": "",
+    "urls": ["https://www.aspca.org/news/these-houseplants-can-cause-trouble-your-pets"],
+    "reviewed": null
+  },
+  "dieff": {
+    "name": "디펜바키아",
+    "latin": "Dieffenbachia seguine",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "속 단위",
+    "sourceName": "Dieffenbachia",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dieffenbachia"],
+    "reviewed": null
+  },
+  "adanson": {
+    "name": "몬스테라 아단소니",
+    "latin": "Monstera adansonii",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "속 단위",
+    "sourceName": "Monstera spp.",
+    "note": "",
+    "urls": ["https://www.aspca.org/news/these-houseplants-can-cause-trouble-your-pets"],
+    "reviewed": null
+  },
+  "mini": {
+    "name": "히메몬스테라",
+    "latin": "Rhaphidophora tetrasperma",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "동물별 위험 명시",
+    "sourceName": "",
+    "note": "개와 고양이에게 위험한 식물로 분류돼요. 잎과 줄기를 씹지 못하게 하세요.",
+    "urls": ["https://plants.ces.ncsu.edu/plants/rhaphidophora-tetrasperma/"],
+    "reviewed": "2026-12-23"
+  },
+  "silver": {
+    "name": "픽투스 스킨답서스",
+    "latin": "Scindapsus pictus",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "학명 일치",
+    "sourceName": "Scindapsus pictus",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/satin-pothos"],
+    "reviewed": null
+  },
+  "heart": {
+    "name": "필로덴드론 헤데라세움",
+    "latin": "Philodendron hederaceum",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "학명 일치",
+    "sourceName": "Philodendron hederaceum",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/heartleaf-philodendron"],
+    "reviewed": null
+  },
+  "pink": {
+    "name": "필로덴드론 에루베스켄스",
+    "latin": "Philodendron erubescens",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "속 단위",
+    "sourceName": "Philodendron spp",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/philodendron-pertusum"],
+    "reviewed": null
+  },
+  "selloum": {
+    "name": "셀렘",
+    "latin": "Thaumatophyllum bipinnatifidum",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "다른 학명으로 등재",
+    "sourceName": "Philodendron selloum",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lacy-tree-philodendron"],
+    "reviewed": null
+  },
+  "xanadu": {
+    "name": "제나두",
+    "latin": "Thaumatophyllum xanadu",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "동물별 위험 명시",
+    "sourceName": "",
+    "note": "NC주립대는 도감의 학명을 이전 이름으로 함께 싣고 개와 고양이에게 위험하다고 안내해요.",
+    "urls": ["https://plants.ces.ncsu.edu/plants/philodendron-xanadu/"],
+    "reviewed": "2026-12-23"
+  },
+  "syngo": {
+    "name": "싱고니움",
+    "latin": "Syngonium podophyllum",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "학명 일치",
+    "sourceName": "Syngonium podophyllum",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/arrow-head-vine"],
+    "reviewed": null
+  },
+  "alocasia": {
+    "name": "알로카시아 오도라",
+    "latin": "Alocasia odora",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "속 단위",
+    "sourceName": "Alocasia spp.",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/alocasia"],
+    "reviewed": null
+  },
+  "amazon": {
+    "name": "거북알로카시아",
+    "latin": "Alocasia × amazonica",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "속 단위",
+    "sourceName": "Alocasia spp.",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/alocasia"],
+    "reviewed": null
+  },
+  "zebrina": {
+    "name": "알로카시아 제브리나",
+    "latin": "Alocasia zebrina",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "속 단위",
+    "sourceName": "Alocasia spp.",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/alocasia"],
+    "reviewed": null
+  },
+  "anthurium": {
+    "name": "안스리움",
+    "latin": "Anthurium andraeanum",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "속 단위",
+    "sourceName": "Anthurium spp.",
+    "note": "",
+    "urls": ["https://www.aspca.org/news/these-houseplants-can-cause-trouble-your-pets"],
+    "reviewed": null
+  },
+  "orbifolia": {
+    "name": "칼라데아 오르비폴리아",
+    "latin": "Goeppertia orbifolia",
+    "dog": "U",
+    "cat": "N",
+    "recommend": true,
+    "basis": "고양이 자료만 확인",
+    "sourceName": "",
+    "note": "Cats Protection은 이전 학명 Calathea orbifolia로 고양이에게 안전한 식물에 포함해요. 강아지에 대해서는 판단을 보류했어요.",
+    "urls": [
+      "https://plants.ces.ncsu.edu/plants/goeppertia-orbifolia/",
+      "https://www.cats.org.uk/media/9597/cats-and-indoor-plants.pdf"
+    ],
+    "reviewed": "2026-12-23"
+  },
+  "peacock": {
+    "name": "칼라데아 마코야나",
+    "latin": "Goeppertia makoyana",
+    "dog": "U",
+    "cat": "U",
+    "recommend": false,
+    "basis": "개별 등급 보류",
+    "sourceName": "",
+    "note": "공작초라는 영문 별칭이 같아도 ASPCA가 안내한 Calathea insignis와는 다른 식물이에요.",
+    "urls": [
+      "https://plants.ces.ncsu.edu/plants/goeppertia-makoyana/common-name/peacock-plant/",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/prayer-plant"
+    ],
+    "reviewed": "2026-12-23"
+  },
+  "rattle": {
+    "name": "칼라데아 란시폴리아",
+    "latin": "Goeppertia insignis",
+    "dog": "N",
+    "cat": "N",
+    "recommend": true,
+    "basis": "다른 학명으로 등재",
+    "sourceName": "Calathea insignis",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/caeroba"],
+    "reviewed": null
+  },
+  "maranta": {
+    "name": "마란타",
+    "latin": "Maranta leuconeura",
+    "dog": "U",
+    "cat": "U",
+    "recommend": false,
+    "basis": "개별 등급 보류",
+    "sourceName": "",
+    "note": "ASPCA에서 Maranta라는 별칭으로 찾은 식물은 Calathea insignis예요. 이 도감의 마란타와 학명이 달라요.",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/prayer-plant"],
+    "reviewed": "2026-12-23"
+  },
+  "triostar": {
+    "name": "스트로만테 트리오스타",
+    "latin": "Stromanthe thalia 'Triostar'",
+    "dog": "U",
+    "cat": "U",
+    "recommend": false,
+    "basis": "개별 등급 보류",
+    "sourceName": "",
+    "note": "같은 과의 다른 식물 자료를 트리오스타 품종에 그대로 적용하지 않았어요.",
+    "urls": ["https://plants.ces.ncsu.edu/plants/stromanthe-thalia/common-name/stromanthe/"],
+    "reviewed": "2026-12-23"
+  },
+  "fittonia": {
+    "name": "피토니아",
+    "latin": "Fittonia albivenis",
+    "dog": "N",
+    "cat": "N",
+    "recommend": true,
+    "basis": "다른 학명으로 등재",
+    "sourceName": "Fittonia verschaffeltii",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/nerve-plant"],
+    "reviewed": null
+  },
+  "pilea": {
+    "name": "필레아 페페로미오이데스",
+    "latin": "Pilea peperomioides",
+    "dog": "U",
+    "cat": "U",
+    "recommend": false,
+    "basis": "개별 등급 보류",
+    "sourceName": "",
+    "note": "NC주립대는 반려동물에게 안전하다고 설명하지만 개와 고양이를 구분하지 않아 개별 등급은 보류했어요.",
+    "urls": ["https://plants.ces.ncsu.edu/plants/pilea-peperomioides/"],
+    "reviewed": "2026-12-23"
+  },
+  "peperomia": {
+    "name": "청페페",
+    "latin": "Peperomia obtusifolia",
+    "dog": "N",
+    "cat": "N",
+    "recommend": true,
+    "basis": "학명 일치",
+    "sourceName": "Peperomia obtusifolia",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/american-rubber-plant"],
+    "reviewed": null
+  },
+  "melon": {
+    "name": "수박페페",
+    "latin": "Peperomia argyraea",
+    "dog": "N",
+    "cat": "N",
+    "recommend": true,
+    "basis": "학명 철자 차이",
+    "sourceName": "Peperomia argyreia",
+    "note": "도감의 학명과 ASPCA에 적힌 학명의 철자가 달라요.",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/watermelon-begonia"],
+    "reviewed": null
+  },
+  "wrinkle": {
+    "name": "주름페페",
+    "latin": "Peperomia caperata",
+    "dog": "N",
+    "cat": "N",
+    "recommend": true,
+    "basis": "학명 일치",
+    "sourceName": "Peperomia caperata",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/emerald-ripple-peperomia"],
+    "reviewed": null
+  },
+  "hoya": {
+    "name": "호야",
+    "latin": "Hoya carnosa",
+    "dog": "N",
+    "cat": "N",
+    "recommend": true,
+    "basis": "학명 일치",
+    "sourceName": "Hoya carnosa",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/honey-plant"],
+    "reviewed": null
+  },
+  "hoyakerrii": {
+    "name": "하트호야",
+    "latin": "Hoya kerrii",
+    "dog": "N",
+    "cat": "N",
+    "recommend": true,
+    "basis": "학명 일치",
+    "sourceName": "Hoya kerrii",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sweetheart-hoya"],
+    "reviewed": null
+  },
+  "ivy": {
+    "name": "아이비",
+    "latin": "Hedera helix",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "학명 일치",
+    "sourceName": "Hedera helix",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/branching-ivy"],
+    "reviewed": null
+  },
+  "dischidia": {
+    "name": "디시디아",
+    "latin": "Dischidia nummularia",
+    "dog": "U",
+    "cat": "U",
+    "recommend": false,
+    "basis": "개별 등급 보류",
+    "sourceName": "",
+    "note": "이 학명에 해당하는 강아지와 고양이의 독성 분류를 확인하지 못했어요.",
+    "urls": ["https://www.rhs.org.uk/plants/304072/dischidia-nummularia/details"],
+    "reviewed": "2026-12-23"
+  },
+  "tradescantia": {
+    "name": "달개비 제브리나",
+    "latin": "Tradescantia zebrina",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "동물별 위험 명시",
+    "sourceName": "",
+    "note": "섭취하면 입과 위가 자극될 수 있어요. 수액과 피부의 접촉도 피해주세요.",
+    "urls": ["https://plants.ces.ncsu.edu/plants/tradescantia-zebrina/common-name/zebra-plant/"],
+    "reviewed": "2026-12-23"
+  },
+  "string": {
+    "name": "러브체인",
+    "latin": "Ceropegia woodii",
+    "dog": "U",
+    "cat": "N",
+    "recommend": true,
+    "basis": "고양이 자료만 확인",
+    "sourceName": "",
+    "note": "Cats Protection은 고양이에게 안전한 식물에 포함해요. 강아지에 대해서는 판단을 보류했어요.",
+    "urls": ["https://www.cats.org.uk/media/9597/cats-and-indoor-plants.pdf"],
+    "reviewed": "2026-12-23"
+  },
+  "boston": {
+    "name": "보스턴고사리",
+    "latin": "Nephrolepis exaltata",
+    "dog": "N",
+    "cat": "N",
+    "recommend": true,
+    "basis": "학명 일치",
+    "sourceName": "Nephrolepis exaltata",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/feather-palm"],
+    "reviewed": null
+  },
+  "asplenium": {
+    "name": "아비스고사리",
+    "latin": "Asplenium nidus",
+    "dog": "U",
+    "cat": "U",
+    "recommend": false,
+    "basis": "개별 등급 보류",
+    "sourceName": "",
+    "note": "클렘슨대는 고사리류를 반려동물에게 비독성으로 설명해요. 이 종에 대한 동물별 판단은 보류했어요.",
+    "urls": ["https://hgic.clemson.edu/how-to-grow-and-care-for-birds-nest-fern-asplenium-nidus/"],
+    "reviewed": "2026-12-23"
+  },
+  "maiden": {
+    "name": "아디안텀",
+    "latin": "Adiantum raddianum",
+    "dog": "U",
+    "cat": "U",
+    "recommend": false,
+    "basis": "개별 등급 보류",
+    "sourceName": "",
+    "note": "고양이 자료에 아디안텀류가 나오지만 이 학명을 특정한 동물별 근거가 부족해요.",
+    "urls": [
+      "https://plants.ces.ncsu.edu/plants/adiantum-raddianum/common-name/delta-maidenhair/",
+      "https://www.cats.org.uk/media/9597/cats-and-indoor-plants.pdf"
+    ],
+    "reviewed": "2026-12-23"
+  },
+  "stag": {
+    "name": "박쥐란",
+    "latin": "Platycerium bifurcatum",
+    "dog": "N",
+    "cat": "N",
+    "recommend": true,
+    "basis": "학명 일치",
+    "sourceName": "Platycerium bifurcatum",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/common-staghorn-fern"],
+    "reviewed": null
+  },
+  "bluefern": {
+    "name": "블루스타고사리",
+    "latin": "Phlebodium aureum",
+    "dog": "U",
+    "cat": "N",
+    "recommend": true,
+    "basis": "고양이 자료만 확인",
+    "sourceName": "",
+    "note": "Cats Protection은 고양이에게 안전한 식물에 포함해요. 강아지에 대해서는 판단을 보류했어요.",
+    "urls": [
+      "https://plants.ces.ncsu.edu/plants/phlebodium-aureum/",
+      "https://www.cats.org.uk/media/9597/cats-and-indoor-plants.pdf"
+    ],
+    "reviewed": "2026-12-23"
+  },
+  "asparagus": {
+    "name": "아스파라거스 나누스",
+    "latin": "Asparagus setaceus",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "동물별 위험 명시",
+    "sourceName": "",
+    "note": "특히 열매를 먹으면 구토와 설사가 생길 수 있어요. 가시에도 주의해 주세요.",
+    "urls": ["https://plants.ces.ncsu.edu/plants/asparagus-setaceus/"],
+    "reviewed": "2026-12-23"
+  },
+  "begonia": {
+    "name": "베고니아 마큘라타",
+    "latin": "Begonia maculata",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "속 단위",
+    "sourceName": "Begonia spp.",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/begonia"],
+    "reviewed": null
+  },
+  "rex": {
+    "name": "렉스베고니아",
+    "latin": "Begonia rex",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "학명 일치",
+    "sourceName": "Begonia rex",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rex-begonia"],
+    "reviewed": null
+  },
+  "violet": {
+    "name": "아프리칸바이올렛",
+    "latin": "Streptocarpus ionanthus",
+    "dog": "N",
+    "cat": "N",
+    "recommend": false,
+    "basis": "속 단위",
+    "sourceName": "Saintpaulia spp.",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/african-violet"],
+    "reviewed": null
+  },
+  "orchid": {
+    "name": "호접란",
+    "latin": "Phalaenopsis spp.",
+    "dog": "N",
+    "cat": "N",
+    "recommend": false,
+    "basis": "속 단위",
+    "sourceName": "Phalaenopsis sp.",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/phalaenopsis-orchid"],
+    "reviewed": null
+  },
+  "dendro": {
+    "name": "덴드로비움 노빌레",
+    "latin": "Dendrobium nobile",
+    "dog": "U",
+    "cat": "U",
+    "recommend": false,
+    "basis": "개별 등급 보류",
+    "sourceName": "",
+    "note": "난초류의 일반적인 안내만으로 덴드로비움 노빌레의 개별 등급을 확정하지 않았어요.",
+    "urls": ["https://www.cats.org.uk/media/9597/cats-and-indoor-plants.pdf"],
+    "reviewed": "2026-12-23"
+  },
+  "guzmania": {
+    "name": "구즈마니아",
+    "latin": "Guzmania lingulata",
+    "dog": "U",
+    "cat": "U",
+    "recommend": false,
+    "basis": "개별 등급 보류",
+    "sourceName": "",
+    "note": "ASPCA가 비독성으로 분류한 자료는 Guzmania lingulata minor예요. 도감의 종 전체로 확대하지 않았어요.",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/orange-star"],
+    "reviewed": "2026-12-23"
+  },
+  "clivia": {
+    "name": "군자란",
+    "latin": "Clivia miniata",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "속 단위",
+    "sourceName": "Clivia spp.",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/clivia-lily"],
+    "reviewed": null
+  },
+  "jasmine": {
+    "name": "아라비안자스민",
+    "latin": "Jasminum sambac",
+    "dog": "N",
+    "cat": "N",
+    "recommend": false,
+    "basis": "속 단위",
+    "sourceName": "Jasminum species",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/jasmine"],
+    "reviewed": null
+  },
+  "gardenia": {
+    "name": "치자나무",
+    "latin": "Gardenia jasminoides",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "학명 일치",
+    "sourceName": "Gardenia jasminoides",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cape-jasmine"],
+    "reviewed": null
+  },
+  "hibiscus": {
+    "name": "하와이무궁화",
+    "latin": "Hibiscus rosa-sinensis",
+    "dog": "U",
+    "cat": "U",
+    "recommend": false,
+    "basis": "개별 등급 보류",
+    "sourceName": "",
+    "note": "무궁화에 대한 정보를 하와이무궁화에 적용하지 않았어요. 종을 구분한 근거가 더 필요해요.",
+    "urls": ["https://www.rhs.org.uk/plants/8738/hibiscus-%C3%97-rosa-sinensis/details"],
+    "reviewed": "2026-12-23"
+  },
+  "poinsettia": {
+    "name": "포인세티아",
+    "latin": "Euphorbia pulcherrima",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "학명 일치",
+    "sourceName": "Euphorbia pulcherrima",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/poinsettia"],
+    "reviewed": null
+  },
+  "kalanchoe": {
+    "name": "칼랑코에",
+    "latin": "Kalanchoe blossfeldiana",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "속 단위",
+    "sourceName": "Kalanchoe spp",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/kalanchoe"],
+    "reviewed": null
+  },
+  "schlum": {
+    "name": "게발선인장",
+    "latin": "Schlumbergera truncata",
+    "dog": "N",
+    "cat": "N",
+    "recommend": true,
+    "basis": "개와 고양이 대상 안내",
+    "sourceName": "",
+    "note": "클렘슨대의 개와 고양이용 비독성 식물 안내에 이 종이 포함돼요. 잎을 먹으면 배탈이 날 수 있어요.",
+    "urls": ["https://hgic.clemson.edu/pet-safe-indoor-houseplants-whats-safe-for-cats-and-dogs/"],
+    "reviewed": "2026-12-23"
+  },
+  "aloe": {
+    "name": "알로에 베라",
+    "latin": "Aloe vera",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "학명 일치",
+    "sourceName": "Aloe vera",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/aloe"],
+    "reviewed": null
+  },
+  "jade": {
+    "name": "염좌",
+    "latin": "Crassula ovata",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "다른 학명으로 등재",
+    "sourceName": "Crassula argentea",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/jade-plant"],
+    "reviewed": null
+  },
+  "echeveria": {
+    "name": "에케베리아 엘레강스",
+    "latin": "Echeveria elegans",
+    "dog": "N",
+    "cat": "N",
+    "recommend": true,
+    "basis": "학명 일치",
+    "sourceName": "Echeveria elegans",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chickens-and-hens"],
+    "reviewed": null
+  },
+  "haworthia": {
+    "name": "십이지권",
+    "latin": "Haworthiopsis attenuata",
+    "dog": "U",
+    "cat": "U",
+    "recommend": false,
+    "basis": "개별 등급 보류",
+    "sourceName": "",
+    "note": "NC주립대는 반려동물에게 비독성이라고 설명하지만 개와 고양이를 구분하지 않아 개별 등급은 보류했어요.",
+    "urls": ["https://plants.ces.ncsu.edu/plants/haworthiopsis-attenuata/common-name/zebra-haworthia/"],
+    "reviewed": "2026-12-23"
+  },
+  "pearl": {
+    "name": "녹영",
+    "latin": "Curio rowleyanus",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "동물별 위험 명시",
+    "sourceName": "",
+    "note": "NC주립대가 개와 고양이에게 위험하다고 안내해요. 늘어진 줄기와 떨어진 잎이 닿지 않게 해 주세요.",
+    "urls": ["https://plants.ces.ncsu.edu/plants/curio-rowleyanus/common-name/senecio-rowleyanus/"],
+    "reviewed": "2026-12-23"
+  },
+  "donkey": {
+    "name": "청옥",
+    "latin": "Sedum morganianum",
+    "dog": "N",
+    "cat": "N",
+    "recommend": true,
+    "basis": "학명 일치",
+    "sourceName": "Sedum morganianum",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/burros-tail"],
+    "reviewed": null
+  },
+  "agave": {
+    "name": "용설란",
+    "latin": "Agave americana",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "동물별 위험 명시",
+    "sourceName": "",
+    "note": "영국 왕립원예학회는 강아지와 고양이가 먹으면 해로울 수 있다고 안내해요. 날카로운 잎에도 주의하세요.",
+    "urls": ["https://www.rhs.org.uk/plants/95075/agave-americana/details"],
+    "reviewed": "2026-12-23"
+  },
+  "barrel": {
+    "name": "금호선인장",
+    "latin": "Echinocactus grusonii",
+    "dog": "U",
+    "cat": "U",
+    "recommend": false,
+    "basis": "개별 등급 보류",
+    "sourceName": "",
+    "note": "독성 등급은 확인하지 못했어요. 독성과 별개로 가시에 찔리지 않도록 주의하세요.",
+    "urls": ["https://www.rhs.org.uk/plants/6253/echinocactus-grusonii/details"],
+    "reviewed": "2026-12-23"
+  },
+  "bunny": {
+    "name": "백도선",
+    "latin": "Opuntia microdasys",
+    "dog": "N",
+    "cat": "N",
+    "recommend": false,
+    "basis": "속 단위",
+    "sourceName": "Opuntia species",
+    "note": "작은 가시가 입이나 피부에 박힐 수 있어 추천에서 제외했어요.",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/tree-cactus"],
+    "reviewed": null
+  },
+  "crown": {
+    "name": "꽃기린",
+    "latin": "Euphorbia milii",
+    "dog": "C",
+    "cat": "C",
+    "recommend": false,
+    "basis": "섭취 주의 참고 자료",
+    "sourceName": "",
+    "note": "수액이 눈과 피부에 자극을 줄 수 있고 먹으면 구토할 수 있어요. 가시에도 주의하세요.",
+    "urls": ["https://www.petpoisonhelpline.com/poison/crown-of-thorns/"],
+    "reviewed": "2026-12-23"
+  },
+  "desert": {
+    "name": "석화",
+    "latin": "Adenium obesum",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "학명 일치",
+    "sourceName": "Adenium obesum",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/desert-azalea"],
+    "reviewed": null
+  },
+  "basil": {
+    "name": "바질",
+    "latin": "Ocimum basilicum",
+    "dog": "N",
+    "cat": "N",
+    "recommend": true,
+    "basis": "학명 일치",
+    "sourceName": "Ocimum basilicum",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/basil"],
+    "reviewed": null
+  },
+  "mint": {
+    "name": "스피어민트",
+    "latin": "Mentha spicata",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "속 단위",
+    "sourceName": "Mentha sp.",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mint"],
+    "reviewed": null
+  },
+  "rosemary": {
+    "name": "로즈마리",
+    "latin": "Salvia rosmarinus",
+    "dog": "N",
+    "cat": "N",
+    "recommend": true,
+    "basis": "다른 학명으로 등재",
+    "sourceName": "Rosmarinus officinalis",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rosemary"],
+    "reviewed": null
+  },
+  "thyme": {
+    "name": "타임",
+    "latin": "Thymus vulgaris",
+    "dog": "N",
+    "cat": "N",
+    "recommend": true,
+    "basis": "학명 일치",
+    "sourceName": "Thymus vulgaris",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/thyme"],
+    "reviewed": null
+  },
+  "lavender": {
+    "name": "잉글리시라벤더",
+    "latin": "Lavandula angustifolia",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "학명 철자 차이",
+    "sourceName": "Lavendula angustifolia",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lavender"],
+    "reviewed": null
+  },
+  "oregano": {
+    "name": "오레가노",
+    "latin": "Origanum vulgare",
+    "dog": "C",
+    "cat": "C",
+    "recommend": false,
+    "basis": "섭취 주의 참고 자료",
+    "sourceName": "",
+    "note": "ASPCA는 Origanum vulgare hirtum을 독성으로 분류해요. 도감의 오레가노 전체로 확대하지 않고 섭취 주의로 표시해요.",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/oregano"],
+    "reviewed": "2026-12-23"
+  },
+  "parsley": {
+    "name": "파슬리",
+    "latin": "Petroselinum crispum",
+    "dog": "T",
+    "cat": "T",
+    "recommend": false,
+    "basis": "학명 일치",
+    "sourceName": "Petroselinum crispum",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/parsley"],
+    "reviewed": null
+  },
+  "balm": {
+    "name": "레몬밤",
+    "latin": "Melissa officinalis",
+    "dog": "N",
+    "cat": "N",
+    "recommend": true,
+    "basis": "학명 일치",
+    "sourceName": "Melissa officinalis",
+    "note": "",
+    "urls": ["https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lemon-balm"],
+    "reviewed": null
+  }
+}
