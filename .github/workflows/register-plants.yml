@@ -1,0 +1,378 @@
+name: RoomPlantLab Register Plants
+
+on:
+
+  workflow_dispatch:
+
+    inputs:
+
+      mode:
+
+        description: '신규 식물 등록 모드'
+
+        required: true
+
+        type: choice
+
+        default: demo
+
+        options:
+
+          - demo
+
+          - register
+
+permissions:
+
+  contents: write
+
+concurrency:
+
+  group: roomplantlab-register-plants
+
+  cancel-in-progress: false
+
+jobs:
+
+  register:
+
+    name: Register and Validate Plants
+
+    runs-on: ubuntu-latest
+
+    timeout-minutes: 10
+
+    steps:
+
+      - name: Checkout repository
+
+        uses: actions/checkout@v6
+
+        with:
+
+          ref: main
+
+          fetch-depth: 0
+
+      - name: Check required files
+
+        run: |
+          set -euo pipefail
+
+          test -f _tools/register_plants.py
+
+          test -f _tools/check_catalog.py
+
+          test -f _tools/build_v33.py
+
+          test -f v33/data/plants.json
+
+          test -f v33/data/pets.json
+
+          test -f v33/data/content.json
+
+          test -f v33/data/manifest.json
+
+          echo "필수 파일 확인 완료"
+
+      - name: Create registration branch
+
+        if: inputs.mode == 'register'
+
+        run: |
+          set -euo pipefail
+
+          BRANCH="feature/register-plants-${GITHUB_RUN_ID}"
+
+          git switch -c "$BRANCH"
+
+          echo "BRANCH=$BRANCH" >> "$GITHUB_ENV"
+
+      - name: Register new plants
+
+        env:
+
+          MODE: ${{ inputs.mode }}
+
+        run: |
+          set -euo pipefail
+
+          python3 _tools/register_plants.py "$MODE"
+
+      - name: Validate catalog quality
+
+        run: |
+          set -euo pipefail
+
+          python3 _tools/check_catalog.py
+
+      - name: Test website build
+
+        run: |
+          set -euo pipefail
+
+          mkdir -p _site
+
+          cp -R v33 _site/
+
+          python3 _tools/build_v33.py
+
+          node --check _site/v33/js/screens.js
+
+          node --check _site/v33/js/app.js
+
+      - name: Verify registration results
+
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          def read(path):
+
+              return json.loads(
+
+                  Path(path).read_text(
+                      encoding="utf-8"
+                  )
+
+              )
+
+          report = read(
+              "plant-registration-report.json"
+          )
+
+          plants = read(
+              "_site/v33/data/plants.json"
+          )
+
+          pets = read(
+              "_site/v33/data/pets.json"
+          )
+
+          content = read(
+              "_site/v33/data/content.json"
+          )
+
+          ids = {
+
+              p["id"]
+
+              for p in plants
+
+          }
+
+          search_keys = {
+
+              item["key"]
+
+              for item in content["entries"]
+
+          }
+
+          if len(plants) != report["after"]:
+
+              raise ValueError(
+                  "최종 식물 수량 불일치"
+              )
+
+          for row in report["registered"]:
+
+              pid = row["id"]
+
+              if pid not in ids:
+
+                  raise ValueError(
+                      "식물 등록 실패 " + pid
+                  )
+
+              if pid not in pets:
+
+                  raise ValueError(
+                      "반려동물 정보 누락 " + pid
+                  )
+
+              if pets[pid]["recommend"] is not False:
+
+                  raise ValueError(
+                      "미검토 식물 추천 오류 " + pid
+                  )
+
+              if "plant-" + pid not in search_keys:
+
+                  raise ValueError(
+                      "검색 정보 누락 " + pid
+                  )
+
+              image = Path(
+
+                  "_site/v33/images/"
+
+                  + pid
+
+                  + ".webp"
+
+              )
+
+              if not image.is_file():
+
+                  raise ValueError(
+                      "대표 이미지 누락 " + pid
+                  )
+
+              print(
+                  "등록 데이터 검증 완료:",
+                  row["name"]
+              )
+
+          print("Registration Test PASS")
+
+          PY
+
+      - name: Commit registration branch
+
+        if: inputs.mode == 'register'
+
+        run: |
+          set -euo pipefail
+
+          git config user.name "github-actions[bot]"
+
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add v33/data/plants.json
+
+          git add v33/data/pets.json
+
+          git add v33/data/content.json
+
+          git add v33/data/manifest.json
+
+          git add v33/images
+
+          git add -A -- plant-inbox
+
+          git diff --cached --stat
+
+          git commit -m "신규 식물도감 데이터 및 대표 이미지 자동 등록"
+
+          git push origin "$BRANCH"
+
+      - name: Create registration summary
+
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+
+          from pathlib import Path
+
+          report = json.loads(
+
+              Path(
+
+                  "plant-registration-report.json"
+
+              ).read_text(
+                  encoding="utf-8"
+              )
+
+          )
+
+          with open(
+
+              os.environ["GITHUB_STEP_SUMMARY"],
+
+              "a",
+
+              encoding="utf-8"
+
+          ) as f:
+
+              print(
+                  "## 🌱 신규 식물 등록 결과",
+                  file=f
+              )
+
+              print("", file=f)
+
+              print("| 항목 | 결과 |", file=f)
+
+              print("|---|---:|", file=f)
+
+              print(
+                  f"| 기존 식물 | {report['before']}종 |",
+                  file=f
+              )
+
+              print(
+                  f"| 추가 식물 | {report['added']}종 |",
+                  file=f
+              )
+
+              print(
+                  f"| 등록 후 | {report['after']}종 |",
+                  file=f
+              )
+
+              print("", file=f)
+
+              if report["mode"] == "demo":
+
+                  print(
+                      "✅ 테스트 완료 · 실제 서비스 변경 없음",
+                      file=f
+                  )
+
+              else:
+
+                  print(
+                      "✅ 신규 등록 검수 완료",
+                      file=f
+                  )
+
+                  repo = os.environ["GITHUB_REPOSITORY"]
+
+                  branch = os.environ["BRANCH"]
+
+                  print(
+
+                      f"[등록 내용 검토 및 병합](https://github.com/{repo}/compare/main...{branch}?expand=1)",
+
+                      file=f
+
+                  )
+
+              print("", file=f)
+
+              print("### 등록 식물", file=f)
+
+              for item in report["registered"]:
+
+                  print(
+
+                      f"- {item['name']} ({item['latin']})",
+
+                      file=f
+
+                  )
+
+          PY
+
+      - name: Save registration report
+
+        if: always()
+
+        uses: actions/upload-artifact@v6
+
+        with:
+
+          name: plant-registration-report
+
+          path: |
+            plant-registration-report.json
+            catalog-quality-report.json
+
+          retention-days: 14
+
+          if-no-files-found: warn
