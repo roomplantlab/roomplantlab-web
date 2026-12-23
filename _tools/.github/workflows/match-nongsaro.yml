@@ -1,0 +1,275 @@
+name: RoomPlantLab Nongsaro Matching Test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+
+  matching:
+
+    name: Plant Taxonomy and Matching Test
+
+    runs-on: ubuntu-latest
+
+    timeout-minutes: 10
+
+    steps:
+
+      - name: Checkout repository
+
+        uses: actions/checkout@v6
+
+        with:
+          persist-credentials: false
+
+      - name: Check required files
+
+        run: |
+          set -euo pipefail
+
+          test -f v33/data/plants.json
+
+          test -f _tools/taxonomy.py
+
+          test -f _tools/match_nongsaro.py
+
+          echo "필수 파일 확인 완료"
+
+      - name: Download Kew WCVP
+
+        run: |
+          set -euo pipefail
+
+          echo "Kew WCVP 원본 다운로드 시작"
+
+          curl -fsSL \
+            --retry 3 \
+            --max-time 180 \
+            https://sftp.kew.org/pub/data-repositories/WCVP/wcvp.zip \
+            -o wcvp.zip
+
+          echo "원본 다운로드 완료"
+
+          ls -lh wcvp.zip
+
+      - name: Build dictionary and test
+
+        run: |
+          set -euo pipefail
+
+          python3 _tools/match_nongsaro.py
+
+      - name: Validate matching report
+
+        run: |
+          python3 - <<'PY'
+          import json
+          from collections import Counter
+          from pathlib import Path
+
+          data = json.loads(
+              Path("taxonomy.json").read_text(
+                  encoding="utf-8"
+              )
+          )
+
+          report = json.loads(
+              Path("match-report.json").read_text(
+                  encoding="utf-8"
+              )
+          )
+
+          plants = data["plants"]
+
+          results = report["plants"]
+
+          if not report["demo"]:
+              raise ValueError(
+                  "샘플 모드 확인 실패"
+              )
+
+          if len(plants) < 100:
+              raise ValueError(
+                  "기존 식물도감 누락"
+              )
+
+          if set(plants) != set(results):
+              raise ValueError(
+                  "매칭 결과 ID 불일치"
+              )
+
+          aliases = sum(
+              len(x["synonyms"])
+              for x in plants.values()
+          )
+
+          print("기존 도감:", len(plants))
+
+          print("이명 수:", aliases)
+
+          print(
+              "전체 상태:",
+              Counter(
+                  x["status"]
+                  for x in results.values()
+              )
+          )
+
+          print("Taxonomy Test PASS")
+
+          PY
+
+      - name: Create matching summary
+
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+
+          from pathlib import Path
+          from collections import Counter
+
+          taxonomy = json.loads(
+              Path("taxonomy.json").read_text(
+                  encoding="utf-8"
+              )
+          )
+
+          report = json.loads(
+              Path("match-report.json").read_text(
+                  encoding="utf-8"
+              )
+          )
+
+          plants = taxonomy["plants"]
+
+          results = report["plants"]
+
+          stats = Counter(
+              x["status"]
+              for x in results.values()
+          )
+
+          aliases = sum(
+              len(x["synonyms"])
+              for x in plants.values()
+          )
+
+          eligible = sum(
+              1
+              for x in plants.values()
+              if x["auto"]
+          )
+
+          with open(
+              os.environ["GITHUB_STEP_SUMMARY"],
+              "a",
+              encoding="utf-8"
+          ) as f:
+
+              print(
+                  "## 🌱 RoomPlantLab 학명 사전",
+                  file=f
+              )
+
+              print("", file=f)
+
+              print(
+                  "Royal Botanic Gardens, Kew · WCVP",
+                  file=f
+              )
+
+              print("", file=f)
+
+              print("| 항목 | 결과 |", file=f)
+
+              print("|---|---:|", file=f)
+
+              print(
+                  f"| 전체 식물 | {len(plants)}종 |",
+                  file=f
+              )
+
+              print(
+                  f"| 확보한 이명 | {aliases}개 |",
+                  file=f
+              )
+
+              print(
+                  f"| 자동 매칭 대상 | {eligible}종 |",
+                  file=f
+              )
+
+              print(
+                  f"| 자동 연결 보류 | {len(plants)-eligible}종 |",
+                  file=f
+              )
+
+              print("", file=f)
+
+              print(
+                  "## 샘플 매칭 테스트",
+                  file=f
+              )
+
+              print("", file=f)
+
+              print("| 항목 | 결과 |", file=f)
+
+              print("|---|---:|", file=f)
+
+              labels = {
+
+                  "exact": "학명 일치",
+
+                  "synonym": "이명 매칭",
+
+                  "review_name": "학명 검수",
+
+                  "review_duplicate": "중복 후보",
+
+                  "unmatched": "미매칭"
+
+              }
+
+              for key, label in labels.items():
+
+                  print(
+                      f"| {label} | {stats[key]}종 |",
+                      file=f
+                  )
+
+              print("", file=f)
+
+              print(
+                  "✅ 학명 사전 및 자동 매칭 검증 완료",
+                  file=f
+              )
+
+              print("", file=f)
+
+              print(
+                  "※ 실제 농사로 매칭률이 아닌 샘플 테스트입니다.",
+                  file=f
+              )
+
+          PY
+
+      - name: Save taxonomy and matching report
+
+        uses: actions/upload-artifact@v6
+
+        with:
+
+          name: taxonomy-review
+
+          path: |
+            taxonomy.json
+            match-report.json
+
+          retention-days: 14
+
+          if-no-files-found: error
