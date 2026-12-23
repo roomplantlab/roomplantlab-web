@@ -119,7 +119,131 @@ head, javascript, tail = parts
 # 06. 식물 및 콘텐츠 데이터 추출
 # ==========================================
 
-# 식물 데이터 선언 위치 검색
+import ast
+
+print("V33 데이터 변환을 시작합니다.")
+
+
+# ------------------------------------------
+# JavaScript 객체 데이터 읽기
+# ------------------------------------------
+
+def read_data(text, start):
+
+    token = re.compile(
+        r"""\s+|[A-Za-z_$][\w$]*|.""",
+        re.S
+    )
+
+    parts = []
+
+    depth = 0
+
+    i = start
+
+    while i < len(text):
+
+        # 문자열 내부의 문장과 HTML 보존
+
+        if text[i] in ('"', "'"):
+
+            quote = text[i]
+
+            j = i + 1
+
+            while (
+                j < len(text)
+                and text[j] != quote
+            ):
+
+                j += (
+                    2
+                    if text[j] == '\\'
+                    else 1
+                )
+
+            if j >= len(text):
+
+                raise ValueError(
+                    f"문자열 종료 누락 {i}"
+                )
+
+            value = text[i:j + 1]
+
+            # 작은따옴표 문자열 변환
+
+            if quote == "'":
+
+                value = json.dumps(
+                    ast.literal_eval(value),
+                    ensure_ascii=False
+                )
+
+            parts.append(value)
+
+            i = j + 1
+
+            continue
+
+        # 일반 데이터 읽기
+
+        m = token.match(text, i)
+
+        t = m.group()
+
+        i = m.end()
+
+        # 불필요한 공백 제거
+
+        if t.isspace():
+
+            continue
+
+        # 객체 및 배열 시작
+
+        if t in ('{', '['):
+
+            depth += 1
+
+        # 객체 및 배열 종료
+
+        elif t in ('}', ']'):
+
+            # 마지막 쉼표 제거
+
+            if parts and parts[-1] == ',':
+
+                parts.pop()
+
+            depth -= 1
+
+        # 따옴표 없는 속성명 변환
+
+        elif (
+            t.isidentifier()
+            and re.compile(r'\s*:').match(text, i)
+        ):
+
+            t = json.dumps(t)
+
+        parts.append(t)
+
+        # 최상위 객체 종료 시 반환
+
+        if depth == 0:
+
+            return json.loads(
+                ''.join(parts)
+            ), i
+
+    raise ValueError(
+        "데이터 끝을 찾지 못했습니다."
+    )
+
+
+# ------------------------------------------
+# 데이터 선언 위치 검색
+# ------------------------------------------
 
 data_pattern = re.compile(
     r"(?:const|let|var)\s*"
@@ -136,44 +260,52 @@ if match is None:
         "식물 데이터 선언 위치를 찾을 수 없습니다."
     )
 
-# 공백과 줄바꿈을 제외한 실제 데이터 시작 위치
-
 start = match.end()
 
 print(f"데이터 시작 위치 확인 {start}")
 
-# JSON 데이터 추출
+
+# ------------------------------------------
+# 데이터 변환 실행
+# ------------------------------------------
 
 try:
 
-    data, end = json.JSONDecoder().raw_decode(
+    data, end = read_data(
         javascript,
         start
     )
 
-except json.JSONDecodeError as error:
+except Exception as error:
 
-    print("JSON 데이터 추출 실패")
-    print(f"오류 위치 {error.pos}")
-    print(f"오류 행 {error.lineno}")
-    print(f"오류 열 {error.colno}")
+    print("데이터 변환 실패")
 
-    print(
-        "데이터 시작 부분",
-        repr(javascript[start:start + 100])
-    )
+    print(f"오류 내용 {error}")
 
     raise
 
-# 데이터 형식 검증
+
+# ------------------------------------------
+# 데이터 유효성 확인
+# ------------------------------------------
 
 if not isinstance(data, dict):
 
     raise ValueError(
-        "추출한 데이터가 JSON 객체 형식이 아닙니다."
+        "추출한 데이터가 객체 형식이 아닙니다."
     )
 
-print("JSON 데이터 추출 성공")
+print("JavaScript 데이터 변환 성공")
+
+print(
+    "확인된 데이터 항목",
+    list(data.keys())
+)
+
+
+# ------------------------------------------
+# 필수 데이터 확인
+# ------------------------------------------
 
 required_keys = [
     "plants",
@@ -192,6 +324,11 @@ for key in required_keys:
             f"필수 데이터가 없습니다. {key}"
         )
 
+
+# ------------------------------------------
+# 식물 데이터 분리
+# ------------------------------------------
+
 plants = data.pop("plants")
 
 if len(plants) < 100:
@@ -199,6 +336,11 @@ if len(plants) < 100:
     raise ValueError(
         f"식물 데이터가 부족합니다. {len(plants)}종"
     )
+
+
+# ------------------------------------------
+# JSON 파일 생성
+# ------------------------------------------
 
 save_json(
     "data/plants.json",
@@ -210,9 +352,27 @@ save_json(
     data
 )
 
+
+# ------------------------------------------
+# 생성 결과
+# ------------------------------------------
+
+print("--------------------------------")
+
 print(f"식물 데이터 {len(plants)}종")
-print(f"콘텐츠 데이터 {len(data['entries'])}개")
-print(f"사진 데이터 {len(data['photos'])}개")
+
+print(
+    f"콘텐츠 데이터 {len(data['entries'])}개"
+)
+
+print(
+    f"사진 데이터 {len(data['photos'])}개"
+)
+
+print("V33 데이터 분리 완료")
+
+print("--------------------------------")
+
 
 
 # ==========================================
