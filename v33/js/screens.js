@@ -1,5 +1,26 @@
     
     const { entries, plants, care, questions, credits, photos } = window.rplData;
+
+    const guideStart = plants.length;
+
+    const bookStart =
+      guideStart + Object.keys(questions).length;
+
+    const filmStart =
+      entries.findIndex(
+        e => e.key === "story-growth"
+      );
+
+    const hydraIndex = -1;
+
+    // 기존 HTML 자료와 저장된 영상 연결 유지
+
+    const originalIndex = i =>
+      i < 100
+        ? i
+        : i < guideStart
+          ? -1
+          : i - guideStart + 100;
     const clean = (q) =>
       q
         .normalize("NFC")
@@ -102,6 +123,16 @@
       "parsley",
       "balm",
     ]);
+    for (const p of plants) {
+
+      if (p.categories?.includes("허브")) {
+
+        herbIds.add(p.id);
+
+      }
+
+    }
+
     const herbs = plants.flatMap((p, i) => (herbIds.has(p.id) ? [i] : []));
     const categories = [
       [
@@ -144,6 +175,20 @@
       terms: [label, ...aliases.split("|")],
       ids: new Set(ids.split(" ")),
     }));
+    for (const p of plants) {
+
+      for (const label of p.categories || []) {
+
+        categories.find(
+
+          c => c.label === label
+
+        )?.ids.add(p.id);
+
+      }
+
+    }
+
     const categoryIndex = new Map(
       categories.flatMap((c) => c.terms.map((t) => [t, c]))
     );
@@ -255,7 +300,7 @@
       logs = [];
     const nameAt = (i) => plants[i]?.name || entries[i].title.split(" |")[0],
       thumb = (i) =>
-        i < 100
+        i < guideStart
           ? '<img alt="" class="thumb" src="' +
             (i < 8 ? pics[i] : photos[i - 8]) +
             '">'
@@ -268,10 +313,10 @@
         ')">' +
         thumb(i) +
         "<span>" +
-        (i >= 150 && i < 155
-          ? "<b>" + (i - 149) + "장</b>　" + nameAt(i)
+        (i >= bookStart && i < filmStart
+          ? "<b>" + (i - (guideStart + 49)) + "장</b>　" + nameAt(i)
           : nameAt(i) +
-            (entries[i].group === "증상 가이드" || (i >= 155 && i <= 158)
+            (entries[i].group === "증상 가이드" || (i >= filmStart && i <= (filmStart + 3))
               ? ""
               : "<small>" +
                 (plants[i]?.latin || entries[i].group) +
@@ -330,7 +375,7 @@
       series: "",
       sort: "series",
     };
-    const labSamples = [155, 156, 157, 158].map((n, j) => ({
+    const labSamples = [filmStart, (filmStart + 1), (filmStart + 2), (filmStart + 3)].map((n, j) => ({
       id: "sample" + j,
       n,
       plant: 0,
@@ -341,7 +386,7 @@
       series: "몬스테라 2년 성장기",
       episode: j + 1,
       topic: labTopics[[0, 1, 1, 2][j]],
-      guide: [123, 100, 103, 103][j],
+      guide: [(guideStart + 23), guideStart, (guideStart + 3), (guideStart + 3)][j],
       views: [2200, 2800, 12000, 1800][j],
     }));
     function labItems() {
@@ -541,7 +586,7 @@
       update();
     }
     function labDetail(i) {
-      const v = labSamples[i - 155];
+      const v = labSamples[i - filmStart];
       show(
         v.title,
         `<div class="labDetail"><img src="${
@@ -566,7 +611,7 @@
       );
     }
 
-    issues.innerHTML = [100, 101, 102, 104].map(line).join("");
+    issues.innerHTML = [guideStart, (guideStart + 1), (guideStart + 2), (guideStart + 4)].map(line).join("");
     try {
       for (const id of JSON.parse(
         localStorage.getItem("preview32-hearts") || "[]"
@@ -658,10 +703,10 @@
         tiles = base.querySelector(".tiles"),
         month = new Date().getMonth() + 1;
       const [season, topic, ids] = [
-        ["겨울", "찬 창가와 젖은 흙을 살펴보세요", [127, 114, 121]],
-        ["봄", "새잎과 분갈이 시기를 살펴보세요", [105, 103, 134]],
-        ["여름", "강한 햇빛과 흙 마름을 확인하세요", [107, 128, 102]],
-        ["가을", "빛의 변화와 잎 상태를 살펴보세요", [100, 118, 121]],
+        ["겨울", "찬 창가와 젖은 흙을 살펴보세요", [(guideStart + 27), (guideStart + 14), (guideStart + 21)]],
+        ["봄", "새잎과 분갈이 시기를 살펴보세요", [(guideStart + 5), (guideStart + 3), (guideStart + 34)]],
+        ["여름", "강한 햇빛과 흙 마름을 확인하세요", [(guideStart + 7), (guideStart + 28), (guideStart + 2)]],
+        ["가을", "빛의 변화와 잎 상태를 살펴보세요", [guideStart, (guideStart + 18), (guideStart + 21)]],
       ][Math.floor((month % 12) / 3)];
       base.querySelector(".hero h1").innerHTML =
         "우리 집 식물,<br>무엇이 궁금하세요?";
@@ -716,16 +761,16 @@
           out = [[], [], [], [], [], []];
         const has = (t) => clean(String(t || "")).includes(k);
         if (k) {
-          entries.slice(0, 155).forEach((e, i) => {
-            const cat = i < 100 ? 1 : i < 150 ? 2 : 4;
+          entries.slice(0, filmStart).forEach((e, i) => {
+            const cat = i < guideStart ? 1 : i < bookStart ? 2 : 4;
             const direct = has(e.title) || plantIndex.get(e.key)?.includes(k);
             const match =
-              group && i < 100
+              group && i < guideStart
                 ? group.ids.has(plants[i].id)
                 : direct || has(e.text) || has(e.group);
             if (match) out[cat].push({ i, rank: direct ? 0 : 1 });
             if (
-              i < 100 &&
+              i < guideStart &&
               (types[i] || i === 20) &&
               (direct ||
                 types[i]?.[3].some((x) => has(x[0])) ||
@@ -886,7 +931,7 @@
           : '<input id="find" class="field" placeholder="이름, 별칭 또는 증상 검색" aria-label="검색어"><small id="count"></small><div id="results"></div>'
       );
       if (mode === 3) {
-        $("body").innerHTML += [150, 151, 152, 153, 154].map(line).join("");
+        $("body").innerHTML += [bookStart, (bookStart + 1), (bookStart + 2), (bookStart + 3), (bookStart + 4)].map(line).join("");
         return;
       }
       let f = $("find");
@@ -1042,11 +1087,11 @@
               )
             );
         entries.forEach((e, i) => {
-          if ((mode === 1 && i >= 100) || (mode === 2 && (i < 100 || i >= 150)))
+          if ((mode === 1 && i >= guideStart) || (mode === 2 && (i < guideStart || i >= bookStart)))
             return;
           if (mode === 1 && !eligible(i)) return;
           let direct =
-            group && i < 100
+            group && i < guideStart
               ? group.ids.has(plants[i].id)
               : (types[i] &&
                   types[i][3].some((x) => clean(x[0]).includes(k))) ||
@@ -1054,7 +1099,7 @@
                 plantIndex.get(e.key)?.includes(k);
           if (
             direct ||
-            (!mode && (!group || i >= 100) && clean(e.text).includes(k))
+            (!mode && (!group || i >= guideStart) && clean(e.text).includes(k))
           )
             out.push([i, direct ? 0 : 1]);
         });
@@ -1399,26 +1444,26 @@ searchRow.insertAdjacentHTML(
     }
 
     function related32(i) {
-      if (i === 0) return [123, 124, 103];
-      if (i === 71) return [149, 118, 147];
-      if (i === 34 || i === 35) return [110, 118, 119];
+      if (i === 0) return [(guideStart + 23), (guideStart + 24), (guideStart + 3)];
+      if (i === 71) return [(guideStart + 49), (guideStart + 18), (guideStart + 47)];
+      if (i === 34 || i === 35) return [(guideStart + 10), (guideStart + 18), (guideStart + 19)];
       if (
         [7, 8, 9, 10, 27, 46, 47, 48, 49, 50, 51, 62, 63, 64, 65, 66].includes(
           i
         )
       )
-        return [101, 106, 137];
+        return [(guideStart + 1), (guideStart + 6), (guideStart + 37)];
       if (
         [
           11, 20, 22, 23, 45, 56, 57, 68, 70, 72, 73, 74, 75, 76, 77, 78, 79,
           80,
         ].includes(i)
       )
-        return [146, 147, 148];
-      if (plants[i].dry) return [125, 127, 135];
-      if (i >= 92) return [121, 141, 102];
-      if ([31, 36, 60, 69].includes(i)) return [117, 107, 116];
-      return [100, 102, 103];
+        return [(guideStart + 46), (guideStart + 47), (guideStart + 48)];
+      if (plants[i].dry) return [(guideStart + 25), (guideStart + 27), (guideStart + 35)];
+      if (i >= 92 && i < 100) return [(guideStart + 21), (guideStart + 41), (guideStart + 2)];
+      if ([31, 36, 60, 69].includes(i)) return [(guideStart + 17), (guideStart + 7), (guideStart + 16)];
+      return [guideStart, (guideStart + 2), (guideStart + 3)];
     }
     function answerSummary32(a, qs) {
       const tips = new Set(),
@@ -1858,7 +1903,7 @@ function petCard(p) {
           .join("")}</div><div class="qFoot">${
           qstep
             ? '<button onclick="qstep--;quizDraw()">← 이전 질문</button>'
-            : "<small>식물 도감 100종에서 찾아드려요</small>"
+            : "<small>식물 도감 " + plants.length + "종에서 찾아드려요</small>"
         }${
           answers.length === 8
             ? '<button onclick="qstep=8;quizDraw()">추천 결과로 돌아가기</button>'
@@ -2946,7 +2991,7 @@ let guideText = changes.length
         } else a.remove();
       }
       if (index >= 0) {
-        let stored = $("rd" + index)?.querySelector(".sources");
+        let stored = $("rd" + originalIndex(index))?.querySelector(".sources");
         if (stored) {
           const box = stored.cloneNode(true);
           const seen32 = new Set();
@@ -3145,14 +3190,14 @@ let guideText = changes.length
           ? 0
           : path.startsWith("seed")
           ? 2
-          : path === "list2" || (entryIndex >= 100 && entryIndex < 150)
+          : path === "list2" || (entryIndex >= guideStart && entryIndex < bookStart)
           ? 3
-          : path === "list3" || (entryIndex >= 150 && entryIndex < 155)
+          : path === "list3" || (entryIndex >= bookStart && entryIndex < filmStart)
           ? 5
-          : entryIndex >= 155 || path.startsWith("film") || path === "studio"
+          : entryIndex >= filmStart || path.startsWith("film") || path === "studio"
           ? 4
           : ["list1", "compare", "hydra", "quiz", "saved"].includes(path) ||
-            (entryIndex >= 0 && entryIndex < 100)
+            (entryIndex >= 0 && entryIndex < guideStart)
           ? 1
           : -1;
       function currentMenu(selector, n) {
@@ -3204,9 +3249,9 @@ let guideText = changes.length
           '<img class="hydPlant" alt="수국의 꽃과 잎" src="' +
             hydPic +
             '">' +
-            traitPanel(100)
+            traitPanel(hydraIndex)
         );
-        narrow(100);
+        narrow(hydraIndex);
         $("body").insertAdjacentHTML(
           "beforeend",
           '<details class="sources"><summary>참고 자료 및 저작권 안내 (3)</summary><div><b>식물 사진</b>kishimoto_toshio · <a href="https://commons.wikimedia.org/wiki/File:(Natural)_Hydrangea_macrophylla,_Oshima,_Shizuoka,_Japan_07.jpg" rel="noopener noreferrer" target="_blank">File:(Natural)_Hydrangea_macrophylla,_Oshima,_Shizuoka,_Japan_07.jpg ↗</a> · <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener noreferrer" target="_blank">CC BY 4.0 ↗</a><small>WebP 변환 및 크기 조정 · 목록에서 일부 잘림</small></div><div><b>외형 비교 · 식물 특징</b><a href="https://gardeningsolutions.ifas.ufl.edu/plants/ornamentals/hydrangeas/" target="_blank" rel="noopener noreferrer">gardeningsolutions.ifas.ufl.edu ↗</a></div><div><b>외형 비교 · 식물 특징</b><a href="https://www.extension.umd.edu/resource/pruning-hydrangeas" target="_blank" rel="noopener noreferrer">www.extension.umd.edu ↗</a></div></details>'
@@ -3233,14 +3278,14 @@ let guideText = changes.length
       if (path.startsWith("film-")) return film(path.slice(5));
       let i = entries.findIndex((x) => x.key === path);
       if (i < 0) return home();
-      if (i >= 100 && i < 150) {
+      if (i >= guideStart && i < bookStart) {
         check(i, []);
         $("body").innerHTML += feed(null, i);
         return;
       }
       let n = nameAt(i);
-      if (i >= 150 && i < 155) return chapter(i - 150);
-      if (i >= 155) return labDetail(i);
+      if (i >= bookStart && i < filmStart) return chapter(i - bookStart);
+      if (i >= filmStart) return labDetail(i);
       let p = plants[i],
         c = care[i];
       show(
@@ -3286,7 +3331,7 @@ let guideText = changes.length
           related32(i).map(line).join("") +
           (i === 0
             ? "<h2>몬스테라 성장 기록</h2>" +
-              [155, 156, 157, 158].map(line).join("")
+              [filmStart, (filmStart + 1), (filmStart + 2), (filmStart + 3)].map(line).join("")
             : "")
       );
       $("body")
@@ -3307,7 +3352,7 @@ let guideText = changes.length
                 .join("") +
               "</div>"
           );
-      const story = $("rd" + i)
+      const story = $("rd" + originalIndex(i))
         ?.querySelector(".harvest")
         ?.cloneNode(true);
       if (story) {
@@ -3618,7 +3663,7 @@ let guideText = changes.length
             : p === null
             ? g === null
               ? x.front
-              : x.guide === g
+              : x.guide === originalIndex(g)
             : x.plant === p)
       );
       if (!v.length) return "";
@@ -3673,7 +3718,7 @@ let guideText = changes.length
             : "") +
           "</div></div></div>" +
           line(x.plant) +
-          (x.guide >= 100 ? line(x.guide) : "")
+          (x.guide >= 100 ? line(guideStart + x.guide - 100) : "")
       );
     }
     function studio() {
@@ -3761,7 +3806,7 @@ let guideText = changes.length
             .join("") +
           '</select></label><label>관련 증상<select class="field" id="vg"><option value="-1">없음</option>' +
           entries
-            .slice(100, 150)
+            .slice(guideStart, bookStart)
             .map(
               (e, i) =>
                 '<option value="' +
@@ -4444,7 +4489,7 @@ let guideText = changes.length
       marked = {};
     function chapter(j) {
       const c = bookData[j],
-        rows = entries[j + 150].read.slice(0, -1);
+        rows = entries[j + bookStart].read.slice(0, -1);
       show(
         c.title,
         "<b>첫 화분을 들인 날부터 · " +
@@ -4472,12 +4517,12 @@ let guideText = changes.length
             .join("") +
           '</section><div class="actions">' +
           (j
-            ? '<button onclick="view(' + (149 + j) + ')">← 이전 장</button>'
+            ? '<button onclick="view(' + ((guideStart + 49) + j) + ')">← 이전 장</button>'
             : "") +
           '<button onclick="browse(3)">목차 보기</button>' +
           (j < 4
             ? '<button class="active" onclick="view(' +
-              (151 + j) +
+              ((bookStart + 1) + j) +
               ')">다음 장 →</button>'
             : "") +
           "</div>"
@@ -4727,7 +4772,7 @@ let guideText = changes.length
           ],
         ],
       ],
-      100: [
+      [hydraIndex]: [
         "수국",
         "잎 모양",
         "꽃 전체의 윤곽",
@@ -4937,7 +4982,7 @@ let guideText = changes.length
           "햇빛이 잘 드는 자리에 두고 성장기 위주로 비료를 주세요. 겨울에 생장이 느려지면 흙이 마르는 시간을 다시 확인하세요.",
         ],
       ],
-      100: [
+      [hydraIndex]: [
         [
           "종 · 떡갈잎수국",
           "갈라진 잎과 원뿔 모양 꽃송이를 함께 확인해요.",
@@ -5007,7 +5052,7 @@ let guideText = changes.length
         "</p><b>관리할 때</b><p>" +
         action +
         "</p>" +
-        (i === 100
+        (i === hydraIndex
           ? ""
           : '<div class="kcommon"><small>' +
             types[i][0] +
@@ -5178,7 +5223,7 @@ let guideText = changes.length
                 '<button class="line" onclick="openTrait(' +
                 i +
                 ')">' +
-                (i === 100
+                (i === hydraIndex
                   ? '<img class="thumb" alt="" src="' + hydPic + '">'
                   : thumb(i)) +
                 "<span>" +
@@ -5198,7 +5243,7 @@ let guideText = changes.length
       );
     }
     function openTrait(i) {
-      if (i === 100) go("hydra");
+      if (i === hydraIndex) go("hydra");
       else view(i);
       if (i === 20) document.querySelector(".finder").open = true;
       document.querySelector("#body .olivebox").scrollIntoView();
