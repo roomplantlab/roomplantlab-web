@@ -101,6 +101,30 @@ jobs:
 
           echo "Website generated successfully."
 
+          echo "Generating RoomPlantLab V33..."
+
+          python3 _tools/build_v33.py
+
+          echo "Validating RoomPlantLab V33..."
+
+          test -s _site/v33/index.html
+
+          test -s _site/v33/css/site.css
+          test -s _site/v33/css/mobile.css
+          test -s _site/v33/css/home.css
+          test -s _site/v33/css/screens.css
+
+          test -s _site/v33/js/app.js
+          test -s _site/v33/js/screens.js
+
+          test -s _site/v33/data/plants.json
+          test -s _site/v33/data/content.json
+
+          node --check _site/v33/js/app.js
+          node --check _site/v33/js/screens.js
+
+          echo "RoomPlantLab V33 validation passed."
+
       # 자동화 관리용 파일을 배포 대상에서 제외
       - name: Remove build tools from public website
         shell: bash
