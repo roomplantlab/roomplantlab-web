@@ -2831,7 +2831,7 @@ const quick = changes.map(
           <p>
             ${guideText}
           </p>
-
+          ${quick}
           ${safetyNote}
 
         </div>
