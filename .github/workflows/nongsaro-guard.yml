@@ -1,0 +1,288 @@
+name: RoomPlantLab Nongsaro Data Guard
+
+on:
+
+  workflow_dispatch:
+
+  push:
+
+    branches:
+      - main
+
+    paths:
+      - '_tools/nongsaro_guard.py'
+      - '.github/workflows/nongsaro-guard.yml'
+
+permissions:
+
+  contents: read
+
+concurrency:
+
+  group: roomplantlab-nongsaro-guard
+
+  cancel-in-progress: true
+
+jobs:
+
+  validate-backup:
+
+    name: Validate Backup and Restore
+
+    runs-on: ubuntu-latest
+
+    timeout-minutes: 5
+
+    steps:
+
+      - name: Checkout repository
+
+        uses: actions/checkout@v6
+
+        with:
+
+          persist-credentials: false
+
+      - name: Check required files
+
+        run: |
+          set -euo pipefail
+
+          test -f _tools/nongsaro_guard.py
+
+          test -f v33/data/plants.json
+
+          echo "필수 파일 확인 완료"
+
+      - name: Validate Python syntax
+
+        run: |
+          set -euo pipefail
+
+          python3 -m py_compile _tools/nongsaro_guard.py
+
+          echo "Python 문법 검사 완료"
+
+      - name: Test data validation and backup
+
+        run: |
+          set -euo pipefail
+
+          python3 _tools/nongsaro_guard.py
+
+      - name: Verify backup files
+
+        run: |
+          python3 - <<'PY'
+          import json
+          import hashlib
+
+          from pathlib import Path
+
+          root = Path("guard-demo")
+
+          backup_dir = root / "backups"
+
+          files = list(
+              backup_dir.glob("*.json")
+          )
+
+          if len(files) != 2:
+
+              raise ValueError(
+                  "백업 파일 수량 오류"
+              )
+
+          for file in files:
+
+              raw = file.read_bytes()
+
+              checksum = hashlib.sha256(
+                  raw
+              ).hexdigest()
+
+              if checksum != file.stem:
+
+                  raise ValueError(
+                      "백업 파일 손상"
+                  )
+
+              data = json.loads(raw)
+
+              if len(data) < 100:
+
+                  raise ValueError(
+                      "백업 식물 데이터 누락"
+                  )
+
+              print(
+                  "백업 무결성 검사 PASS"
+              )
+
+          print(
+              "전체 백업 검사 완료"
+          )
+
+          PY
+
+      - name: Verify original catalog unchanged
+
+        run: |
+          set -euo pipefail
+
+          git diff --exit-code -- v33/data
+
+          git diff --exit-code -- v33/images
+
+          echo "기존 식물도감 원본 변경 없음"
+
+      - name: Create validation summary
+
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+
+          from pathlib import Path
+
+          report = json.loads(
+
+              Path(
+
+                  "guard-demo/report.json"
+
+              ).read_text(
+                  encoding="utf-8"
+              )
+
+          )
+
+          if report["blocked_count"] != 9:
+
+              raise ValueError(
+                  "오류 차단 테스트 수량 불일치"
+              )
+
+          if report["restore"] != "PASS":
+
+              raise ValueError(
+                  "데이터 복구 실패"
+              )
+
+          with open(
+
+              os.environ["GITHUB_STEP_SUMMARY"],
+
+              "a",
+
+              encoding="utf-8"
+
+          ) as f:
+
+              print(
+                  "## 🌱 RoomPlantLab 공공데이터 보호 시스템",
+                  file=f
+              )
+
+              print("", file=f)
+
+              print(
+                  "> 농사로 API 승인 전 모의 데이터 테스트입니다.",
+                  file=f
+              )
+
+              print("", file=f)
+
+              print("| 검수 항목 | 결과 |", file=f)
+
+              print("|---|---:|", file=f)
+
+              print(
+
+                  f"| 검수 대상 | {report['plant_count']}종 |",
+
+                  file=f
+
+              )
+
+              print(
+
+                  f"| 오류 데이터 차단 | {report['blocked_count']}건 |",
+
+                  file=f
+
+              )
+
+              print(
+
+                  f"| 백업 파일 | {report['backup_count']}개 |",
+
+                  file=f
+
+              )
+
+              print(
+                  "| 정상 데이터 갱신 | PASS |",
+                  file=f
+              )
+
+              print(
+                  "| 백업 무결성 검사 | PASS |",
+                  file=f
+              )
+
+              print(
+                  "| 데이터 복구 | PASS |",
+                  file=f
+              )
+
+              print(
+                  "| 기존 도감 보호 | PASS |",
+                  file=f
+              )
+
+              print("", file=f)
+
+              print(
+                  "### 오류 데이터 차단 상세",
+                  file=f
+              )
+
+              print("", file=f)
+
+              for item in report["tests"]:
+
+                  print(
+
+                      f"- ✅ {item['name']} 차단 성공",
+
+                      file=f
+
+                  )
+
+              print("", file=f)
+
+              print(
+                  "✅ 전체 모의 검증 완료",
+                  file=f
+              )
+
+          PY
+
+      - name: Save validation report
+
+        if: always()
+
+        uses: actions/upload-artifact@v6
+
+        with:
+
+          name: nongsaro-guard-demo
+
+          path: |
+            guard-demo/report.json
+            guard-demo/backups/*.json
+
+          retention-days: 14
+
+          if-no-files-found: warn
