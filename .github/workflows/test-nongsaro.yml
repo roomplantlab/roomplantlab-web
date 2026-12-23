@@ -134,7 +134,7 @@ jobs:
 
       - name: Test Nongsaro Garden API
 
-                if: inputs.live_test && steps.config.outputs.ready == 'true'
+        if: inputs.live_test && steps.config.outputs.ready == 'true'
 
         env:
           NONGSARO_API_KEY: ${{ secrets.NONGSARO_API_KEY }}
@@ -289,7 +289,7 @@ jobs:
 
           PY
 
-            - name: Test summary
+      - name: Test summary
 
         if: always()
 
