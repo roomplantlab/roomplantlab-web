@@ -1,0 +1,106 @@
+name: RoomPlantLab Catalog Quality Check
+
+on:
+
+  workflow_dispatch:
+
+  push:
+
+    branches:
+      - main
+
+    paths:
+      - 'v33/data/**'
+      - 'v33/images/**'
+      - 'v33/js/**'
+      - '_tools/check_catalog.py'
+      - '.github/workflows/catalog-quality.yml'
+
+  pull_request:
+
+    branches:
+      - main
+
+    paths:
+      - 'v33/data/**'
+      - 'v33/images/**'
+      - 'v33/js/**'
+      - '_tools/check_catalog.py'
+      - '.github/workflows/catalog-quality.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+
+  group: catalog-quality-${{ github.ref }}
+
+  cancel-in-progress: true
+
+jobs:
+
+  catalog-quality:
+
+    name: Plant Catalog Quality Validation
+
+    runs-on: ubuntu-latest
+
+    timeout-minutes: 5
+
+    steps:
+
+      - name: Checkout repository
+
+        uses: actions/checkout@v6
+
+        with:
+          persist-credentials: false
+
+      - name: Check required files
+
+        run: |
+          set -euo pipefail
+
+          echo "필수 파일 확인 시작"
+
+          test -f v33/data/plants.json
+
+          test -f v33/data/pets.json
+
+          test -f v33/data/content.json
+
+          test -f v33/data/manifest.json
+
+          test -f v33/js/screens.js
+
+          test -d v33/images
+
+          test -f _tools/check_catalog.py
+
+          echo "필수 파일 확인 완료"
+
+      - name: Validate Python syntax
+
+        run: |
+          python3 -m py_compile _tools/check_catalog.py
+
+      - name: Run catalog quality check
+
+        run: |
+          python3 _tools/check_catalog.py
+
+      - name: Save quality report
+
+        if: always()
+
+        uses: actions/upload-artifact@v6
+
+        with:
+
+          name: catalog-quality-report
+
+          path: catalog-quality-report.json
+
+          retention-days: 14
+
+          if-no-files-found: warn
