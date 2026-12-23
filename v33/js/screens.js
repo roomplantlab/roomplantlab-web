@@ -1915,7 +1915,301 @@ function quizResults() {
 
   ).join("");
 
+    // ========================================
+// 맞춤 추천 결과 없음 전용 화면
+// ========================================
+
+if (best.length === 0) {
+
+  const isOtherPet = pet === 4;
+
+  const hasPet =
+    pet === 1 ||
+    pet === 2 ||
+    pet === 3;
+
+  // 결과 상태별 화면 구성
+  let emptyTitle = "조건에 맞는 식물이 없어요";
+
+  let emptyBadge = "추천 결과 0종";
+
+  let emptyDescription =
+    "선택하신 조건을 모두 만족하는 식물을 찾지 못했어요.";
+
+  let guideTitle = "이렇게 바꿔보세요";
+
+  let guideText =
+    "희망하는 식물의 크기나 관리 난이도를 조금 조정하면 더 다양한 식물을 추천받을 수 있어요.";
+
+  // 회원이 선택한 조건에 따라
+  // 실제 수정 가능한 항목을 안내
+  const suggestions = [];
+
+  if (answers[5] !== 3) {
+
+    suggestions.push(
+      "식물 크기를 ‘크기는 상관없어요’로 변경해 보세요."
+    );
+
+  }
+
+  if (answers[7] === 0) {
+
+    suggestions.push(
+      "기본적인 관리가 가능하다면 관리 노력의 범위를 넓혀 보세요."
+    );
+
+  }
+
+  if (answers[2] === 2) {
+
+    suggestions.push(
+      "물 주기를 더 자주 챙길 수 있다면 해당 답변을 조정해 보세요."
+    );
+
+  }
+
+  if (
+    answers[1] === 1 ||
+    answers[1] === 3
+  ) {
+
+    suggestions.push(
+      "화분을 놓을 수 있는 다른 공간도 살펴보세요."
+    );
+
+  }
+
+  if (suggestions.length > 0) {
+
+    guideText = suggestions
+      .slice(0, 2)
+      .join("<br>");
+
+  } else {
+
+    guideText =
+      "식물을 놓을 공간과 채광 조건을 다시 확인해 보세요. 다른 공간이 있다면 그 환경에 맞춰 추천받을 수도 있어요.";
+
+  }
+
+  // 기타 반려동물
+  if (isOtherPet) {
+
+    emptyTitle =
+      "아직 추천하기 어려워요";
+
+    emptyBadge =
+      "반려동물 정보 안내";
+
+    emptyDescription =
+      "현재는 강아지와 고양이에 대한 독성 정보만 제공하고 있어요.";
+
+    guideTitle =
+      "다른 반려동물과 함께 지내시나요?";
+
+    guideText =
+      "반려동물의 종류에 따라 식물에 대한 반응이 다를 수 있어요. 식물을 들이기 전 해당 동물을 진료하는 수의사에게 안전성을 확인해 주세요.";
+
+  }
+
+  // 반려동물 데이터 로딩 실패
+  if (petLoadError) {
+
+    emptyTitle =
+      "추천 정보를 불러오지 못했어요";
+
+    emptyBadge =
+      "일시적인 오류";
+
+    emptyDescription =
+      "반려동물의 안전 정보를 확인할 수 없어 추천을 잠시 멈췄어요.";
+
+    guideTitle =
+      "잠시 후 다시 시도해 주세요";
+
+    guideText =
+      "네트워크 연결 상태를 확인한 뒤 페이지를 새로고침해 주세요.";
+
+  }
+
+  // 검색 결과 없음 아이콘
+  const emptyIcon = `
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      aria-hidden="true"
+    >
+      <circle cx="10.5" cy="10.5" r="7.5"/>
+      <path d="m16 16 5 5"/>
+      <path d="M8 10.5h5"/>
+    </svg>
+  `;
+
+  // 안내 아이콘
+  const infoIcon = `
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      aria-hidden="true"
+    >
+      <circle cx="12" cy="12" r="9"/>
+      <path d="M12 11v5"/>
+      <path d="M12 7h.01"/>
+    </svg>
+  `;
+
+  // 다시 시작 아이콘
+  const restartIcon = `
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/>
+      <path d="M3 3v5h5"/>
+    </svg>
+  `;
+
+  // 반려동물 조건을 유지하도록 안내
+  const safetyNote =
+    hasPet && !petLoadError
+      ? `
+        <p class="emptyPetNote">
+          반려동물의 안전을 위해
+          ${esc(animalLabels[pet])}에게
+          비독성으로 확인된 식물만 추천하고 있어요.
+        </p>
+      `
+      : "";
+
+  // 결과 없음 화면 출력
+  show(
+
+    emptyTitle,
+
+    `
+      <div class="qPanel quizEmpty">
+
+        <div class="emptyStatus" role="status">
+
+          ${
+            isOtherPet || petLoadError
+              ? infoIcon
+              : emptyIcon
+          }
+
+          ${esc(emptyBadge)}
+
+        </div>
+
+        <p class="emptyDescription">
+          ${esc(emptyDescription)}
+        </p>
+
+        <div class="emptyGuide">
+
+          <div class="emptyGuideTitle">
+
+            ${infoIcon}
+
+            ${esc(guideTitle)}
+
+          </div>
+
+          <p>
+            ${guideText}
+          </p>
+
+          ${safetyNote}
+
+        </div>
+
+        <details class="qEdit" open>
+
+          <summary>
+            내 답변 확인 및 수정
+          </summary>
+
+          <div class="edit31">
+            ${summary}
+          </div>
+
+        </details>
+
+        <div class="emptyActions">
+
+          ${
+            petLoadError
+              ? `
+                <button
+                  type="button"
+                  class="emptyRetry"
+                  onclick="location.reload()"
+                >
+                  새로고침
+                </button>
+              `
+              : ""
+          }
+
+          <button
+            type="button"
+            class="emptyRestart"
+            onclick="quizStart()"
+          >
+
+            ${restartIcon}
+
+            처음부터 다시 하기
+
+          </button>
+
+        </div>
+
+      </div>
+    `
+
+  );
+
+  // 결과 제목으로 포커스 이동
+  const resultTitle =
+    document.getElementById("title");
+
+  if (resultTitle) {
+
+    resultTitle.setAttribute(
+      "tabindex",
+      "-1"
+    );
+
+    resultTitle.focus({
+      preventScroll: true
+    });
+
+  }
+
+  return;
+
+}
+    
   // 추천 식물 카드 생성
+    
   const cards = best.map(
 
     ({
