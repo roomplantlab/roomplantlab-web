@@ -119,12 +119,61 @@ head, javascript, tail = parts
 # 06. 식물 및 콘텐츠 데이터 추출
 # ==========================================
 
-start = javascript.index("=") + 1
+# 식물 데이터 선언 위치 검색
 
-data, end = json.JSONDecoder().raw_decode(
-    javascript,
-    start
+data_pattern = re.compile(
+    r"(?:const|let|var)\s*"
+    r"\{[^{}]*\bplants\b[^{}]*\}"
+    r"\s*=\s*",
+    re.S
 )
+
+match = data_pattern.search(javascript)
+
+if match is None:
+
+    raise ValueError(
+        "식물 데이터 선언 위치를 찾을 수 없습니다."
+    )
+
+# 공백과 줄바꿈을 제외한 실제 데이터 시작 위치
+
+start = match.end()
+
+print(f"데이터 시작 위치 확인 {start}")
+
+# JSON 데이터 추출
+
+try:
+
+    data, end = json.JSONDecoder().raw_decode(
+        javascript,
+        start
+    )
+
+except json.JSONDecodeError as error:
+
+    print("JSON 데이터 추출 실패")
+    print(f"오류 위치 {error.pos}")
+    print(f"오류 행 {error.lineno}")
+    print(f"오류 열 {error.colno}")
+
+    print(
+        "데이터 시작 부분",
+        repr(javascript[start:start + 100])
+    )
+
+    raise
+
+# 데이터 형식 검증
+
+if not isinstance(data, dict):
+
+    raise ValueError(
+        "추출한 데이터가 JSON 객체 형식이 아닙니다."
+    )
+
+print("JSON 데이터 추출 성공")
 
 required_keys = [
     "plants",
