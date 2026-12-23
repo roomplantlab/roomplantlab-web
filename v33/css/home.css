@@ -1,0 +1,416 @@
+/* ==========================================
+   ROOMPLANTLAB V33
+   홈 화면 및 공통 UI 보완
+   v33/css/home.css
+========================================== */
+
+:root {
+  --home-blue: #3182f6;
+  --home-blue-dark: #155bc5;
+  --home-blue-light: #eaf3ff;
+  --home-title: #191f28;
+  --home-body: #333d4b;
+  --home-muted: #58697d;
+  --home-border: #e5e8eb;
+  --home-surface: #f5f7fa;
+}
+
+/* 로딩 안내 */
+
+#v33Loading {
+  max-width: 600px;
+  margin: 80px auto;
+  padding: 32px 20px;
+  text-align: center;
+  color: var(--home-muted);
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+#v33Loading strong {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--home-title);
+  font-size: 20px;
+}
+
+body.ready #v33Loading {
+  display: none;
+}
+
+body:not(.ready) #reader {
+  display: none;
+}
+
+body.v33-error #reader {
+  display: block;
+}
+
+/* 홈 화면 */
+
+#base {
+  width: min(1120px, 91%);
+  margin-inline: auto;
+}
+
+#base .hero {
+  position: relative;
+  overflow: hidden;
+  border-radius: 24px;
+}
+
+#base .hero h1 {
+  font-weight: 750;
+  letter-spacing: -1.2px;
+  line-height: 1.3;
+  word-break: keep-all;
+}
+
+#base .hero p {
+  line-height: 1.65;
+  word-break: keep-all;
+}
+
+#base .eyebrow {
+  font-size: 13px;
+  font-weight: 650;
+  letter-spacing: 0.4px;
+}
+
+/* 검색창 */
+
+#query {
+  font-family: inherit;
+  font-size: 16px;
+  outline: none;
+}
+
+#query::placeholder {
+  color: #758397;
+  opacity: 1;
+}
+
+#query:focus-visible {
+  outline: 2px solid #8abaff;
+  outline-offset: 3px;
+}
+
+/* 홈 주요 메뉴 */
+
+#base .tiles button {
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  transition:
+    background-color 0.18s ease,
+    transform 0.18s ease;
+}
+
+#base .tiles button strong {
+  font-weight: 700;
+  letter-spacing: -0.4px;
+}
+
+#base .tiles button p {
+  line-height: 1.55;
+}
+
+/* 섹션 제목 */
+
+#base h2 {
+  font-weight: 700;
+  letter-spacing: -0.65px;
+  line-height: 1.4;
+}
+
+#base h3 {
+  letter-spacing: -0.35px;
+  line-height: 1.45;
+}
+
+#base section {
+  scroll-margin-top: 90px;
+}
+
+/* 전체 메뉴 */
+
+#menuLinks h3 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 24px 0 10px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #53667e;
+}
+
+#menuLinks h3::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #e2e8ef;
+}
+
+#menuLinks > div {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+#menuLinks button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 50px;
+  padding: 12px 14px;
+  gap: 6px;
+  border-radius: 13px;
+  background: #f3f6fa;
+  color: #202e41;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  word-break: keep-all;
+}
+
+#menuLinks button[aria-current="page"] {
+  background: #e6f1ff;
+  color: #155bc5;
+  box-shadow: inset 0 0 0 1px #aacdfb;
+}
+
+#menuLinks > div:last-child {
+  display: flex;
+  flex-wrap: wrap;
+  padding-bottom: 28px;
+}
+
+#menuLinks > div:last-child button {
+  min-height: 40px;
+  padding: 8px 12px;
+  border: 1px solid #dae2ec;
+  border-radius: 22px;
+  background: #fff;
+  font-size: 13px;
+}
+
+#menuLinks > div:last-child
+button:not([aria-current])::after {
+  display: none;
+}
+
+/* PC에서 전체 메뉴 영역 */
+
+@media (min-width: 961px) {
+
+  #allNav {
+    inset: 0 0 0 auto;
+    width: min(92vw, 420px);
+    height: 100dvh;
+    margin: 0;
+    border: 0;
+  }
+
+  .mobile {
+    display: none;
+  }
+
+  #base .hero h1 {
+    font-size: clamp(34px, 3.2vw, 46px);
+  }
+
+}
+
+/* 마우스 사용자용 인터랙션 */
+
+@media (hover: hover) and (pointer: fine) {
+
+  #base .tiles button:hover {
+    transform: translateY(-3px);
+  }
+
+  #menuLinks button:not([aria-current]):hover {
+    background: #eaf3ff;
+    color: #155bc5;
+  }
+
+  .qOptions button.mouseOver,
+  .qa29 div button.mouseOver {
+    background: #eaf3ff;
+    border-color: #a9ceff;
+    color: #155bc5;
+  }
+
+}
+
+/* 하단 탭바 상태 */
+
+.mobile button:not([aria-current="page"]) {
+  color: #637083;
+}
+
+.mobile button[aria-current="page"] {
+  color: #155bc5;
+  font-weight: 700;
+}
+
+.mobile button svg {
+  color: inherit;
+  stroke: currentColor;
+}
+
+.mobile button span {
+  color: inherit;
+}
+
+/* 추천 질문 선택 상태 */
+
+.qOptions button[aria-pressed="false"]:not(.mouseOver) {
+  background: #fff;
+  border-color: #dce4ed;
+  color: #253448;
+}
+
+.qOptions button[aria-pressed="true"] {
+  background: #eaf3ff;
+  border-color: #9ec8ff;
+  color: #155bc5;
+}
+
+/* 터치 기기 */
+
+@media (hover: none), (pointer: coarse) {
+
+  .mobile button,
+  .qOptions button,
+  .qa29 div button,
+  #menuLinks button {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .mobile button:not([aria-current="page"]):hover {
+    background: transparent;
+    color: #637083;
+  }
+
+  .qOptions button[aria-pressed="false"]:hover {
+    background: #fff;
+    border-color: #dce4ed;
+    color: #253448;
+  }
+
+  .qa29 div button:not([aria-pressed="true"]):hover {
+    background: #fff;
+    border-color: #dce4ed;
+    color: #253448;
+  }
+
+  #base .tiles button:hover {
+    transform: none;
+  }
+
+  #base .tiles button:active {
+    transform: scale(0.98);
+  }
+
+}
+
+/* 모바일 홈 화면 */
+
+@media (max-width: 960px) {
+
+  #base {
+    width: calc(100% - 40px);
+    max-width: 760px;
+  }
+
+  #base .hero {
+    border-radius: 20px;
+  }
+
+  #base .hero h1 {
+    font-size: 29px;
+    line-height: 1.35;
+    letter-spacing: -0.9px;
+  }
+
+  #base .hero p {
+    font-size: 15px;
+  }
+
+  #base .eyebrow {
+    font-size: 12px;
+  }
+
+  #base h2 {
+    font-size: 22px;
+  }
+
+  #base .tiles button {
+    border-radius: 16px;
+  }
+
+  #query {
+    font-size: 16px;
+  }
+
+  #menuLinks button {
+    min-height: 50px;
+  }
+
+  .mobile {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    justify-content: initial;
+  }
+
+  .mobile button {
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+  }
+
+  #allToggle {
+    display: inline-flex;
+  }
+
+  header nav {
+    display: none;
+  }
+
+}
+
+/* 작은 모바일 */
+
+@media (max-width: 374px) {
+
+  #base {
+    width: calc(100% - 32px);
+  }
+
+  #base .hero h1 {
+    font-size: 25px;
+  }
+
+  #base h2 {
+    font-size: 20px;
+  }
+
+  #menuLinks button {
+    font-size: 13px;
+    padding: 12px 10px;
+  }
+
+}
+
+/* 접근성 */
+
+@media (prefers-reduced-motion: reduce) {
+
+  #base .tiles button {
+    transition: none;
+    transform: none;
+  }
+
+}
