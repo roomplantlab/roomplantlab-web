@@ -1,0 +1,2242 @@
+[
+  {
+    "name": "몬스테라",
+    "id": "monstera",
+    "latin": "Monstera deliciosa",
+    "level": "보통",
+    "shade": false,
+    "dry": false,
+    "alias": "델리시오사 · Swiss cheese plant",
+    "light": "밝은 간접광",
+    "water": "흙 위쪽 ¼~⅓이 마르면",
+    "tip": "잎에 갈라짐이 적어도 어린 잎이라면 자연스러울 수 있어요.",
+    "feed": "<section class=\"feeding\"><small>농사로 원문 기준</small><h2>몬스테라 비료 관리</h2><p>비료를 보통 요구함(봄, 여름에 수용성 비료를 2주에 한번 줌)</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=16449&menuId=PS00376\">시비 기준 · 농촌진흥청 농사로 ↗</a></section><section class=\"ng\"><small>농촌진흥청 · 농사로</small><h2>몬스테라 재배 정보</h2><dl><dt>잘 자라는 온도</dt><dd>16~20℃</dd><dt>겨울 최저 온도</dt><dd>13℃ 이상</dd><dt>습도</dt><dd>70% 이상</dd><dt>필요한 빛의 양</dt><dd>중간 광도(800~1,500 Lux),높은 광도(1,500~10,000 Lux)</dd><dt>성장 속도</dt><dd>보통</dd></dl><details open class=seasonWater><summary>계절별 물 주기</summary><dl><dt>봄</dt><dd>흙을 촉촉하게 유지함(물에 잠기지 않도록 주의)</dd><dt>여름</dt><dd>흙을 촉촉하게 유지함(물에 잠기지 않도록 주의)</dd><dt>가을</dt><dd>흙을 촉촉하게 유지함(물에 잠기지 않도록 주의)</dd><dt>겨울</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd></dl></details><details><summary>번식과 생장 특성</summary><dl><dt>원산지</dt><dd>멕시코남부, 파나마, 중앙 아메리카(과테말라)</dd><dt>생육형태</dt><dd>덩굴성, 풀모양</dd><dt>생장높이(cm)</dt><dd>150</dd><dt>생장너비(cm)</dt><dd>100</dd><dt>꽃색</dt><dd>흰색</dd><dt>열매맺는 계절</dt><dd>봄,여름</dd><dt>번식방법</dt><dd>파종,삽목</dd><dt>번식시기</dt><dd>여름</dd><dt>토양</dt><dd>산성, 중성 / 양질토, 모래</dd><dt>병충해</dt><dd>응애,깍지벌레</dd></dl></details><a href=\"https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=16449&menuId=PS00376\" target=\"_blank\" rel=\"noopener\">농사로 원문 보기 ↗</a></section>",
+    "_search": {
+      "key": "plant-monstera",
+      "group": "식물 도감",
+      "title": "몬스테라 키우기",
+      "img": "assets/plant-0.webp",
+      "text": "델리시오사 · Swiss cheese plant 흙 위쪽 ¼~⅓이 마르면 밝은 간접광 물주기 보통 첫 찢잎 기다리기 큰 잎 받쳐 주기 물 주기 전 확인 Monstera deliciosa · 잎에 갈라짐이 적어도 어린 잎이라면 자연스러울 수 있어요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    },
+    "_care": {
+      "id": "monstera",
+      "name": "몬스테라",
+      "latin": "Monstera deliciosa",
+      "alias": "몬스테라 델리시오사 · 찢잎",
+      "light": "밝은 간접광",
+      "water": "흙 위쪽 ¼~⅓이 마르면",
+      "tip": "잎에 갈라짐이 적어도 어린 잎이라면 자연스러울 수 있어요.",
+      "level": "보통",
+      "care": [
+        {
+          "title": "첫 찢잎 기다리기",
+          "text": "어린 잎은 가장자리가 매끈해요. 몇 번째 잎인지 세기보다 새로 펼쳐지는 잎의 크기와 모양을 비교해 보세요."
+        },
+        {
+          "title": "큰 잎 받쳐 주기",
+          "text": "줄기가 한쪽으로 기울면 튼튼한 지지대를 세워 주세요. 잎자루는 움직이도록 두고 굵은 줄기를 느슨하게 묶어요."
+        },
+        {
+          "title": "물 주기 전 확인",
+          "text": "흙 윗부분이 말랐다면 화분 전체에 천천히 물을 주고 받침의 물은 비워요. 공중에 난 기근만 보고 분갈이를 결정하지 마세요."
+        }
+      ],
+      "issues": [
+        "yellow",
+        "roots",
+        "growth"
+      ],
+      "source": "https://plants.ces.ncsu.edu/plants/monstera-deliciosa/"
+    }
+  },
+  {
+    "name": "스킨답서스",
+    "id": "pothos",
+    "latin": "Epipremnum aureum",
+    "level": "쉬움",
+    "shade": true,
+    "dry": false,
+    "alias": "골든 포토스 · 황금갈",
+    "light": "밝은 간접광, 반그늘도 가능",
+    "water": "흙이 충분히 마르면",
+    "tip": "덩굴 끝에만 잎이 모이면 마디 바로 위를 잘라 풍성하게 가꿔 보세요.",
+    "feed": "<section class=\"feeding\"><small>식물별 기준</small><h2>스킨답서스 비료 관리</h2><p>겨울에 생장을 쉬는 동안은 건너뛰고, 새 덩굴이 뻗는 생장기에는 두 달에 한 번이 참고 간격이에요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://plants.ces.ncsu.edu/plants/epipremnum-aureum/common-name/pothos/\">시비 기준 · plants.ces.ncsu.edu ↗</a></section><section class=\"ng\"><small>농촌진흥청 · 농사로</small><h2>스킨답서스 재배 정보</h2><dl><dt>잘 자라는 온도</dt><dd>21~25℃</dd><dt>겨울 최저 온도</dt><dd>13℃ 이상</dd><dt>습도</dt><dd>40 ~ 70%</dd><dt>필요한 빛의 양</dt><dd>낮은 광도(300~800 Lux),중간 광도(800~1,500 Lux),높은 광도(1,500~10,000 Lux)</dd></dl><details open class=seasonWater><summary>계절별 물 주기</summary><dl><dt>봄</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>여름</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>가을</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>겨울</dt><dd>화분 흙 대부분 말랐을때 충분히 관수함</dd></dl></details><details><summary>번식과 생장 특성</summary><dl><dt>원산지</dt><dd>솔로몬군도, 인도네시아(자바 섬)</dd><dt>생육형태</dt><dd>덩굴성</dd><dt>생장높이(cm)</dt><dd>20</dd><dt>생장너비(cm)</dt><dd>30</dd><dt>번식방법</dt><dd>삽목</dd><dt>토양</dt><dd>포름알데히드</dd><dt>병충해</dt><dd>응애,깍지벌레</dd></dl></details><p>비료 · 비료를 보통 요구함</p><a href=\"https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=19716&menuId=PS00376\" target=\"_blank\" rel=\"noopener\">농사로 원문 보기 ↗</a></section>",
+    "_search": {
+      "key": "plant-pothos",
+      "group": "식물 도감",
+      "title": "스킨답서스 키우기",
+      "img": "assets/plant-1.webp",
+      "text": "골든 포토스 · 황금갈 흙이 충분히 마르면 밝은 간접광, 반그늘도 가능 물주기 쉬움 무늬 살피기 늘어뜨리거나 올리기 마디로 번식하기 Epipremnum aureum · 덩굴 끝에만 잎이 모이면 마디 바로 위를 잘라 풍성하게 가꿔 보세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    },
+    "_care": {
+      "id": "pothos",
+      "name": "스킨답서스",
+      "latin": "Epipremnum aureum",
+      "alias": "골든 포토스 · 황금갈",
+      "light": "밝은 간접광, 반그늘도 가능",
+      "water": "흙이 충분히 마르면",
+      "tip": "덩굴 끝에만 잎이 모이면 마디 바로 위를 잘라 풍성하게 가꿔 보세요.",
+      "level": "쉬움",
+      "care": [
+        {
+          "title": "무늬 살피기",
+          "text": "빛이 적은 실내에서도 자라지만 잎의 밝은 무늬가 옅어질 수 있어요. 다음 잎의 무늬를 보며 조금씩 밝은 곳으로 옮겨 보세요."
+        },
+        {
+          "title": "늘어뜨리거나 올리기",
+          "text": "선반 끝에서 아래로 늘어뜨리면 줄기의 흐름이 돋보여요. 더 큰 잎을 보고 싶다면 밝은 자리에 지지대를 두고 줄기를 올려 보세요."
+        },
+        {
+          "title": "마디로 번식하기",
+          "text": "줄기를 정리할 때 잎과 줄기가 만나는 마디를 남겨 두세요. 잎은 물 밖으로 나오게 하고 마디를 물에 담가 뿌리가 나오는지 관찰해요."
+        }
+      ],
+      "issues": [
+        "yellow",
+        "growth",
+        "pests"
+      ],
+      "source": "https://plants.ces.ncsu.edu/plants/epipremnum-aureum/"
+    }
+  },
+  {
+    "name": "인도고무나무",
+    "id": "rubber",
+    "latin": "Ficus elastica",
+    "level": "보통",
+    "shade": false,
+    "dry": false,
+    "alias": "고무나무 · 피쿠스 엘라스티카",
+    "light": "강한 오후 햇빛을 피한 창가",
+    "water": "겉흙이 마르고 속흙이 덜 축축할 때",
+    "tip": "아래 잎이 한 장 떨어지면 다른 잎까지 변하는지 먼저 지켜보세요.",
+    "feed": "<section class=\"feeding\"><small>식물별 기준</small><h2>인도고무나무 비료 관리</h2><p>봄과 여름, 붉은 잎집에서 새잎이 나며 자랄 때 실내용 수용성 비료를 사용해요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://hgic.clemson.edu/factsheet/rubber-plant/\">시비 기준 · hgic.clemson.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-rubber",
+      "group": "식물 도감",
+      "title": "인도고무나무 키우기",
+      "img": "assets/plant-2.webp",
+      "text": "고무나무 · 피쿠스 엘라스티카 겉흙이 마르고 속흙이 덜 축축할 때 강한 오후 햇빛을 피한 창가 물주기 보통 자리 정하기 낙엽 원인 좁히기 잎 뒷면 점검 Ficus elastica · 아래 잎이 한 장 떨어지면 다른 잎까지 변하는지 먼저 지켜보세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    },
+    "_care": {
+      "id": "rubber",
+      "name": "인도고무나무",
+      "latin": "Ficus elastica",
+      "alias": "고무나무 · 피쿠스 엘라스티카",
+      "light": "강한 오후 햇빛을 피한 창가",
+      "water": "겉흙이 마르고 속흙이 덜 축축할 때",
+      "tip": "아래 잎이 한 장 떨어지면 다른 잎까지 변하는지 먼저 지켜보세요.",
+      "level": "보통",
+      "care": [
+        {
+          "title": "자리 정하기",
+          "text": "햇빛이 은은하게 들어오고 찬바람이 직접 닿지 않는 위치를 골라요. 겨울에는 밤에 창가가 얼마나 차가워지는지도 확인해 주세요."
+        },
+        {
+          "title": "낙엽 원인 좁히기",
+          "text": "오래된 아래 잎은 자연스럽게 떨어지기도 해요. 여러 장이 동시에 떨어지면 흙이 계속 젖어 있었는지, 갑자기 추워졌는지 살펴보세요."
+        },
+        {
+          "title": "잎 뒷면 점검",
+          "text": "넓은 잎의 먼지를 부드러운 천으로 닦으며 잎맥과 줄기 사이를 살펴요. 작은 돌기나 가느다란 거미줄이 보이면 다른 화분과 잠시 떨어뜨려 두세요."
+        }
+      ],
+      "issues": [
+        "yellow",
+        "pests",
+        "droop"
+      ],
+      "source": "https://plants.ces.ncsu.edu/plants/ficus-elastica/"
+    }
+  },
+  {
+    "name": "산세베리아",
+    "id": "snake",
+    "latin": "Dracaena trifasciata",
+    "level": "쉬움",
+    "shade": true,
+    "dry": true,
+    "alias": "산세비에리아 · Sansevieria trifasciata",
+    "light": "밝은 간접광, 반그늘도 가능",
+    "water": "속흙까지 마르면",
+    "tip": "겉흙만 보고 물을 주기 쉬우니 화분 아래쪽까지 말랐는지 살펴보세요.",
+    "feed": "<section class=\"feeding\"><small>식물별 기준</small><h2>산세베리아 비료 관리</h2><p>생장기에 더 왕성한 성장을 원한다면 다목적 비료를 표시 농도의 절반으로 월 1회 주는 방법이 있어요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://extension.psu.edu/snake-plants-as-houseplants\">시비 기준 · extension.psu.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-snake",
+      "group": "식물 도감",
+      "title": "산세베리아 키우기",
+      "img": "assets/plant-3.webp",
+      "text": "산세비에리아 · Sansevieria trifasciata 속흙까지 마르면 밝은 간접광, 반그늘도 가능 물주기 쉬움 빛에 적응시키기 배수 확인하기 밑동 살피기 Dracaena trifasciata · 겉흙만 보고 물을 주기 쉬우니 화분 아래쪽까지 말랐는지 살펴보세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    },
+    "_care": {
+      "id": "snake",
+      "name": "산세베리아",
+      "latin": "Dracaena trifasciata",
+      "alias": "산세비에리아 · Sansevieria trifasciata",
+      "light": "밝은 간접광, 반그늘도 가능",
+      "water": "속흙까지 마르면",
+      "tip": "겉흙만 보고 물을 주기 쉬우니 화분 아래쪽까지 말랐는지 살펴보세요.",
+      "level": "쉬움",
+      "care": [
+        {
+          "title": "빛에 적응시키기",
+          "text": "어두운 곳도 견디지만 더 밝은 자리로 옮길 때는 강한 햇빛에 갑자기 노출되지 않도록 해요."
+        },
+        {
+          "title": "배수 확인하기",
+          "text": "바닥에 구멍이 있는 화분과 물 빠짐이 좋은 흙을 사용해요. 장식용 겉화분에 물이 고여 있지 않은지 확인하세요."
+        },
+        {
+          "title": "밑동 살피기",
+          "text": "잎이 밖으로 기울면 밑동의 단단함부터 확인해요. 밑동이 물러지고 흙도 축축하다면 추가로 물을 주기 전에 뿌리를 살펴보세요."
+        }
+      ],
+      "issues": [
+        "droop",
+        "yellow",
+        "pests"
+      ],
+      "source": "https://plants.ces.ncsu.edu/plants/dracaena-trifasciata/"
+    }
+  },
+  {
+    "name": "스파티필름",
+    "id": "peace",
+    "latin": "Spathiphyllum spp.",
+    "level": "보통",
+    "shade": true,
+    "dry": false,
+    "alias": "스파티필룸 · 피스 릴리",
+    "light": "직사광선 없는 부드러운 빛",
+    "water": "겉흙이 살짝 마르면",
+    "tip": "잎이 처졌을 때는 흙이 마른 경우와 젖은 경우를 나눠 살펴보세요.",
+    "feed": "<section class=\"feeding\"><small>식물별 기준</small><h2>스파티필름 비료 관리</h2><p>봄과 여름에 새잎이 자랄 때만 소량 주세요. 클렘슨대는 균형형 액체비료를 제품 권장 농도의 ¼로 희석해 6~8주 간격으로 주는 방법을 안내해요. 잎끝이 갈색으로 변했다면 비료를 너무 많이 주지 않았는지 확인하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://hgic.clemson.edu/factsheet/peace-lily/\">시비 기준 · hgic.clemson.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-peace",
+      "group": "식물 도감",
+      "title": "스파티필름 키우기",
+      "img": "assets/plant-4.webp",
+      "text": "스파티필룸 · 피스 릴리 겉흙이 살짝 마르면 직사광선 없는 부드러운 빛 물주기 보통 수분 균형 잡기 잎끝 변색 줄이기 환기할 때 주의하기 Spathiphyllum spp. · 잎이 처졌을 때는 흙이 마른 경우와 젖은 경우를 나눠 살펴보세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    },
+    "_care": {
+      "id": "peace",
+      "name": "스파티필름",
+      "latin": "Spathiphyllum spp.",
+      "alias": "스파티필룸 · 피스 릴리",
+      "light": "직사광선 없는 부드러운 빛",
+      "water": "겉흙이 살짝 마르면",
+      "tip": "잎이 처졌을 때는 흙이 마른 경우와 젖은 경우를 나눠 살펴보세요.",
+      "level": "보통",
+      "care": [
+        {
+          "title": "수분 균형 잡기",
+          "text": "흙 전체가 바싹 마르기 전에 수분을 확인해요. 속흙이 축축하고 받침에 물이 있다면 받침부터 비워 주세요."
+        },
+        {
+          "title": "잎끝 변색 줄이기",
+          "text": "잎끝이 갈색이라면 강한 햇빛과 건조한 바람, 최근 비료 사용량을 확인해요. 한 가지씩 조정하면서 새잎을 살펴보세요."
+        },
+        {
+          "title": "환기할 때 주의하기",
+          "text": "찬바람이 바로 닿으면 생장이 느려질 수 있어요. 겨울철에 창문을 열 때는 찬 공기가 직접 닿지 않는 위치로 옮겨 두세요."
+        }
+      ],
+      "issues": [
+        "droop",
+        "brown",
+        "growth"
+      ],
+      "source": "https://plants.ces.ncsu.edu/plants/spathiphyllum/"
+    }
+  },
+  {
+    "name": "금전수",
+    "id": "zz",
+    "latin": "Zamioculcas zamiifolia",
+    "level": "쉬움",
+    "shade": true,
+    "dry": true,
+    "alias": "자미오쿨카스 · ZZ plant",
+    "light": "밝은 간접광, 반그늘도 가능",
+    "water": "화분 속 흙이 다 마르면",
+    "tip": "도톰한 땅속줄기에 물을 저장해 흙이 마른 뒤에도 한동안 견뎌요.",
+    "feed": "<section class=\"feeding\"><small>식물별 기준</small><h2>금전수 비료 관리</h2><p>성장 속도가 느려요. 균형형 비료를 생장기 전체에 걸쳐 한두 번만 주는 것으로 충분할 수 있습니다.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://hgic.clemson.edu/factsheet/zz-plant-zamioculcas-zamiifolia-indoor-care-growing-tips-plant-guide/\">시비 기준 · hgic.clemson.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-zz",
+      "group": "식물 도감",
+      "title": "금전수 키우기",
+      "img": "assets/plant-5.webp",
+      "text": "자미오쿨카스 · ZZ plant 화분 속 흙이 다 마르면 밝은 간접광, 반그늘도 가능 물주기 쉬움 느린 성장 관찰 물 주기 조절 잎이 타는 자리 피하기 Zamioculcas zamiifolia · 도톰한 땅속줄기에 물을 저장해 흙이 마른 뒤에도 한동안 견뎌요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    },
+    "_care": {
+      "id": "zz",
+      "name": "금전수",
+      "latin": "Zamioculcas zamiifolia",
+      "alias": "자미오쿨카스 · ZZ plant",
+      "light": "밝은 간접광, 반그늘도 가능",
+      "water": "화분 속 흙이 다 마르면",
+      "tip": "도톰한 땅속줄기에 물을 저장해 흙이 마른 뒤에도 한동안 견뎌요.",
+      "level": "쉬움",
+      "care": [
+        {
+          "title": "느린 성장 관찰",
+          "text": "새순이 한동안 보이지 않아도 잎이 단단하고 색이 고르면 서둘러 비료를 주지 마세요. 같은 각도에서 사진을 찍어 줄기 높이를 비교해 보세요."
+        },
+        {
+          "title": "물 주기 조절",
+          "text": "흙이 완전히 마르는 데 걸리는 시간은 계절과 화분 크기에 따라 달라져요. 특히 성장이 느려질 때는 속흙이 젖어 있는지 먼저 확인하세요."
+        },
+        {
+          "title": "잎이 타는 자리 피하기",
+          "text": "직사광선이 오래 닿으면 잎이 갈색으로 변할 수 있어요. 햇빛이 드는 면만 변했다면 얇은 커튼으로 빛을 걸러 보세요."
+        }
+      ],
+      "issues": [
+        "yellow",
+        "growth",
+        "brown"
+      ],
+      "source": "https://plants.ces.ncsu.edu/plants/zamioculcas-zamiifolia/"
+    }
+  },
+  {
+    "name": "나비란",
+    "id": "spider",
+    "latin": "Chlorophytum comosum",
+    "level": "쉬움",
+    "shade": false,
+    "dry": false,
+    "alias": "접란 · 접란초 · 거미식물 · 클로로피텀 · 스파이더 플랜트 · Spider plant",
+    "light": "직사광선을 피한 밝은 곳",
+    "water": "겉흙이 살짝 마르면",
+    "tip": "길게 뻗은 줄기 끝에 작은 잎 무리가 달리면 새 포기로 키울 수 있어요.",
+    "feed": "<section class=\"feeding\"><small>식물별 기준</small><h2>나비란 비료 관리</h2><p>보통 3~4개월에 한 번이면 충분해요. 새끼 포기가 달렸다고 급하게 비료를 늘리지 마세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://hort.extension.wisc.edu/articles/spider-plant-chlorophytum-comosum/\">시비 기준 · hort.extension.wisc.edu ↗</a></section><section class=\"ng\"><small>농촌진흥청 · 농사로</small><h2>접란 재배 정보</h2><dl><dt>잘 자라는 온도</dt><dd>16~20℃</dd><dt>겨울 최저 온도</dt><dd>10℃</dd><dt>습도</dt><dd>40 ~ 70%</dd><dt>필요한 빛의 양</dt><dd>중간 광도(800~1,500 Lux),높은 광도(1,500~10,000 Lux)</dd></dl><details open class=seasonWater><summary>계절별 물 주기</summary><dl><dt>봄</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>여름</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>가을</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>겨울</dt><dd>화분 흙 대부분 말랐을때 충분히 관수함</dd></dl></details><details><summary>번식과 생장 특성</summary><dl><dt>원산지</dt><dd>아프리카</dd><dt>생육형태</dt><dd>풀모양, 로제트형</dd><dt>생장높이(cm)</dt><dd>30</dd><dt>생장너비(cm)</dt><dd>30</dd><dt>번식방법</dt><dd>분주</dd><dt>병충해</dt><dd>응애,온실가루이</dd></dl></details><p>비료 · 비료를 보통 요구함</p><a href=\"https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=16447&menuId=PS00376\" target=\"_blank\" rel=\"noopener\">농사로 원문 보기 ↗</a></section>",
+    "_search": {
+      "key": "plant-spider",
+      "group": "식물 도감",
+      "title": "나비란 (접란) 키우기",
+      "img": "assets/plant-6.webp",
+      "text": "접란 · 접란초 · 거미식물 · 클로로피텀 · 스파이더 플랜트 · Spider plant 겉흙이 살짝 마르면 직사광선을 피한 밝은 곳 물주기 쉬움 길게 늘어지는 잎 잎끝 마름 살피기 아기 포기 키우기 Chlorophytum comosum · 길게 뻗은 줄기 끝에 작은 잎 무리가 달리면 새 포기로 키울 수 있어요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    },
+    "_care": {
+      "id": "spider",
+      "name": "접란",
+      "latin": "Chlorophytum comosum",
+      "alias": "접란초 · 거미식물 · 스파이더 플랜트",
+      "light": "직사광선을 피한 밝은 곳",
+      "water": "겉흙이 살짝 마르면",
+      "tip": "길게 뻗은 줄기 끝에 작은 잎 무리가 달리면 새 포기로 키울 수 있어요.",
+      "level": "쉬움",
+      "care": [
+        {
+          "title": "길게 늘어지는 잎",
+          "text": "잎이 자연스럽게 휘어질 수 있도록 선반 끝에 놓아 보세요. 강한 햇빛에 바로 노출되지 않게 빛을 걸러 주세요."
+        },
+        {
+          "title": "잎끝 마름 살피기",
+          "text": "물 주는 간격과 실내 건조함을 먼저 확인해요. 그래도 새잎 끝이 계속 타면 물속 불소 등에 민감할 수 있어 한동안 증류수로 바꿔 관찰해 보세요."
+        },
+        {
+          "title": "아기 포기 키우기",
+          "text": "새끼 포기 아래에 작은 흙 화분을 받치고 뿌리가 나올 부분이 흙에 닿게 두세요. 뿌리가 자리 잡은 뒤 연결 줄기를 잘라 독립시켜요."
+        }
+      ],
+      "issues": [
+        "brown",
+        "roots",
+        "growth"
+      ],
+      "source": "https://plants.ces.ncsu.edu/plants/chlorophytum-comosum/"
+    }
+  },
+  {
+    "name": "테이블야자",
+    "id": "palm",
+    "latin": "Chamaedorea elegans",
+    "level": "보통",
+    "shade": true,
+    "dry": false,
+    "alias": "카마이도레아 · Parlor palm",
+    "light": "은은한 빛이 드는 창가",
+    "water": "흙 윗부분이 살짝 마르면",
+    "tip": "잎이 겹쳐 있는 안쪽까지 들여다보며 작은 반점이나 거미줄을 확인해요.",
+    "feed": "<section class=\"feeding\"><small>실내 야자류 기준</small><h2>테이블야자 비료 관리</h2><b>주는 시기</b><p>봄과 여름에 새잎이 자랄 때만 주세요. 성장이 멈췄다면 새잎이 다시 자랄 때까지 기다리세요.</p><b>비료 선택</b><p>철·망간·아연 등 미량원소가 든 야자용 완효성 비료를 고르세요. 포장에 적힌 N-P-K 비율 예시는 12-4-12 또는 8-2-12입니다.</p><b>횟수와 주의점</b><p>생장기에만 주고, 1년에 2~3회 정도를 기준으로 삼으세요. 제품의 효과가 남아 있으면 추가하지 마세요. 잎끝이 갈색으로 변했다면 비료가 과했을 가능성도 있어요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://hgic.clemson.edu/factsheet/indoor-palms/\">클렘슨대 실내 야자 가이드 ↗</a></section><section class=\"ng\"><small>농촌진흥청 · 농사로</small><h2>테이블야자 재배 정보</h2><dl><dt>잘 자라는 온도</dt><dd>21~25℃</dd><dt>겨울 최저 온도</dt><dd>13℃ 이상</dd><dt>습도</dt><dd>40 ~ 70%</dd><dt>필요한 빛의 양</dt><dd>중간 광도(800~1,500 Lux),높은 광도(1,500~10,000 Lux)</dd><dt>성장 속도</dt><dd>보통</dd></dl><details open class=seasonWater><summary>계절별 물 주기</summary><dl><dt>봄</dt><dd>흙을 촉촉하게 유지함(물에 잠기지 않도록 주의)</dd><dt>여름</dt><dd>흙을 촉촉하게 유지함(물에 잠기지 않도록 주의)</dd><dt>가을</dt><dd>흙을 촉촉하게 유지함(물에 잠기지 않도록 주의)</dd><dt>겨울</dt><dd>화분 흙 대부분 말랐을때 충분히 관수함</dd></dl></details><details><summary>번식과 생장 특성</summary><dl><dt>원산지</dt><dd>멕시코 과테말라</dd><dt>생육형태</dt><dd>직립형</dd><dt>생장높이(cm)</dt><dd>200</dd><dt>생장너비(cm)</dt><dd>50</dd><dt>번식방법</dt><dd>파종,분주,기타</dd><dt>토양</dt><dd>포름알데히드, 벤젠, 톨루엔, 트리클로로 에틸렌, 암모니아</dd><dt>병충해</dt><dd>응애,깍지벌레</dd></dl></details><p>비료 · 비료를 보통 요구함</p><a href=\"https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=13002&menuId=PS00376\" target=\"_blank\" rel=\"noopener\">농사로 원문 보기 ↗</a></section>",
+    "_search": {
+      "key": "plant-palm",
+      "group": "식물 도감",
+      "title": "테이블야자 키우기",
+      "img": "assets/plant-7.webp",
+      "text": "카마이도레아 · Parlor palm 흙 윗부분이 살짝 마르면 은은한 빛이 드는 창가 물주기 보통 자리 고르기 촉촉함 유지하기 줄기별로 살피기 Chamaedorea elegans · 잎이 겹쳐 있는 안쪽까지 들여다보며 작은 반점이나 거미줄을 확인해요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    },
+    "_care": {
+      "id": "palm",
+      "name": "테이블야자",
+      "latin": "Chamaedorea elegans",
+      "alias": "카마이도레아 · Parlor palm",
+      "light": "은은한 빛이 드는 창가",
+      "water": "흙 윗부분이 살짝 마르면",
+      "tip": "잎이 겹쳐 있는 안쪽까지 들여다보며 작은 반점이나 거미줄을 확인해요.",
+      "level": "보통",
+      "care": [
+        {
+          "title": "자리 고르기",
+          "text": "직사광선이 강하지 않은 동향이나 북향 창가가 잘 맞아요. 어두운 곳도 견디지만 새잎이 작아진다면 더 밝은 위치를 검토해 보세요."
+        },
+        {
+          "title": "촉촉함 유지하기",
+          "text": "겉흙이 살짝 마르면 물을 주고 남은 물은 충분히 빼 주세요. 계속 물에 잠긴 상태가 되지 않도록 겉화분도 확인해요."
+        },
+        {
+          "title": "줄기별로 살피기",
+          "text": "한 화분에 여러 포기를 모아 심은 경우가 흔해요. 한 줄기만 약해지는지, 여러 포기에서 동시에 잎이 변하는지 구별해 보세요."
+        }
+      ],
+      "issues": [
+        "brown",
+        "pests",
+        "yellow"
+      ],
+      "source": "https://plants.ces.ncsu.edu/plants/chamaedorea-elegans/"
+    }
+  },
+  {
+    "name": "아레카야자",
+    "id": "areca",
+    "latin": "Chrysalidocarpus lutescens",
+    "level": "보통",
+    "shade": false,
+    "dry": false,
+    "alias": "황야자, Dypsis lutescens",
+    "light": "밝은 간접광",
+    "water": "겉흙이 마르기 시작할 때, 생장기에는 속흙이 마르지 않게",
+    "tip": "잎끝이 마르면 난방 바람이 직접 닿는지 확인하세요.",
+    "feed": "<section class=\"feeding\"><small>실내 야자류 기준</small><h2>아레카야자 비료 관리</h2><b>주는 시기</b><p>봄과 여름에 새잎이 자랄 때만 주세요. 성장이 멈췄다면 새잎이 다시 자랄 때까지 기다리세요.</p><b>비료 선택</b><p>철·망간·아연 등 미량원소가 든 야자용 완효성 비료를 고르세요. 포장에 적힌 N-P-K 비율 예시는 12-4-12 또는 8-2-12입니다.</p><b>횟수와 주의점</b><p>생장기에만 주고, 1년에 2~3회 정도를 기준으로 삼으세요. 제품의 효과가 남아 있으면 추가하지 마세요. 잎끝이 갈색으로 변했다면 비료가 과했을 가능성도 있어요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://hgic.clemson.edu/factsheet/indoor-palms/\">클렘슨대 실내 야자 가이드 ↗</a></section><section class=\"ng\"><small>농촌진흥청 · 농사로</small><h2>아레카야자 재배 정보</h2><dl><dt>잘 자라는 온도</dt><dd>21~25℃</dd><dt>겨울 최저 온도</dt><dd>13℃ 이상</dd><dt>습도</dt><dd>40 ~ 70%</dd><dt>필요한 빛의 양</dt><dd>중간 광도(800~1,500 Lux),높은 광도(1,500~10,000 Lux)</dd><dt>성장 속도</dt><dd>빠름</dd></dl><details open class=seasonWater><summary>계절별 물 주기</summary><dl><dt>봄</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>여름</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>가을</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>겨울</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd></dl></details><details><summary>번식과 생장 특성</summary><dl><dt>원산지</dt><dd>인도 마다가스카르</dd><dt>생육형태</dt><dd>직립형, 관목형</dd><dt>생장높이(cm)</dt><dd>200</dd><dt>생장너비(cm)</dt><dd>100</dd><dt>번식방법</dt><dd>파종</dd><dt>토양</dt><dd>증산율이 높기 때문에 수경재배나 지하관수로도 키울 수 있다. 수경재배나 지하관수를 하면</dd><dt>병충해</dt><dd>응애,깍지벌레</dd></dl></details><p>비료 · 비료를 많이 요구함</p><a href=\"https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=19465&menuId=PS00376\" target=\"_blank\" rel=\"noopener\">농사로 원문 보기 ↗</a></section>",
+    "_search": {
+      "key": "plant-areca",
+      "group": "식물 도감",
+      "title": "아레카야자 키우기",
+      "img": "assets/photos/areca.webp",
+      "text": "황야자, Dypsis lutescens 겉흙이 마르기 시작할 때, 생장기에는 속흙이 마르지 않게 밝은 간접광 물주기 보통 관엽 관리 물 주기 전 변화 확인 Chrysalidocarpus lutescens · 잎끝이 마르면 난방 바람이 직접 닿는지 확인하세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "켄차야자",
+    "id": "kentia",
+    "latin": "Howea forsteriana",
+    "level": "보통",
+    "shade": false,
+    "dry": false,
+    "alias": "켄티아야자",
+    "light": "밝은 간접광",
+    "water": "겉흙이 살짝 마르면, 속흙까지 바싹 마르기 전에",
+    "tip": "가운데 올라오는 창 모양 새잎을 자르지 마세요.",
+    "feed": "<section class=\"feeding\"><small>실내 야자류 기준</small><h2>켄차야자 비료 관리</h2><b>주는 시기</b><p>봄과 여름에 새잎이 자랄 때만 주세요. 성장이 멈췄다면 새잎이 다시 자랄 때까지 기다리세요.</p><b>비료 선택</b><p>철·망간·아연 등 미량원소가 든 야자용 완효성 비료를 고르세요. 포장에 적힌 N-P-K 비율 예시는 12-4-12 또는 8-2-12입니다.</p><b>횟수와 주의점</b><p>생장기에만 주고, 1년에 2~3회 정도를 기준으로 삼으세요. 제품의 효과가 남아 있으면 추가하지 마세요. 잎끝이 갈색으로 변했다면 비료가 과했을 가능성도 있어요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://hgic.clemson.edu/factsheet/indoor-palms/\">클렘슨대 실내 야자 가이드 ↗</a></section>",
+    "_search": {
+      "key": "plant-kentia",
+      "group": "식물 도감",
+      "title": "켄차야자 키우기",
+      "img": "assets/photos/kentia.webp",
+      "text": "켄티아야자 겉흙이 살짝 마르면, 속흙까지 바싹 마르기 전에 밝은 간접광 물주기 보통 관엽 관리 물 주기 전 변화 확인 Howea forsteriana · 가운데 올라오는 창 모양 새잎을 자르지 마세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "관음죽",
+    "id": "lady",
+    "latin": "Rhapis excelsa",
+    "level": "쉬움",
+    "shade": true,
+    "dry": false,
+    "alias": "레이디팜",
+    "light": "간접광 또는 밝은 반그늘",
+    "water": "위쪽 흙이 마르면",
+    "tip": "부채꼴 잎 사이에 먼지나 깍지벌레가 없는지 살펴보세요.",
+    "feed": "<section class=\"feeding\"><small>실내 야자류 기준</small><h2>관음죽 비료 관리</h2><b>주는 시기</b><p>봄과 여름에 새잎이 자랄 때만 주세요. 성장이 멈췄다면 새잎이 다시 자랄 때까지 기다리세요.</p><b>비료 선택</b><p>철·망간·아연 등 미량원소가 든 야자용 완효성 비료를 고르세요. 포장에 적힌 N-P-K 비율 예시는 12-4-12 또는 8-2-12입니다.</p><b>횟수와 주의점</b><p>생장기에만 주고, 1년에 2~3회 정도를 기준으로 삼으세요. 제품의 효과가 남아 있으면 추가하지 마세요. 잎끝이 갈색으로 변했다면 비료가 과했을 가능성도 있어요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://hgic.clemson.edu/factsheet/indoor-palms/\">클렘슨대 실내 야자 가이드 ↗</a></section><section class=\"ng\"><small>농촌진흥청 · 농사로</small><h2>관음죽 재배 정보</h2><dl><dt>잘 자라는 온도</dt><dd>16~20℃</dd><dt>겨울 최저 온도</dt><dd>5℃</dd><dt>습도</dt><dd>40 ~ 70%</dd><dt>필요한 빛의 양</dt><dd>낮은 광도(300~800 Lux),중간 광도(800~1,500 Lux),높은 광도(1,500~10,000 Lux)</dd><dt>성장 속도</dt><dd>느림</dd></dl><details open class=seasonWater><summary>계절별 물 주기</summary><dl><dt>봄</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>여름</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>가을</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>겨울</dt><dd>화분 흙 대부분 말랐을때 충분히 관수함</dd></dl></details><details><summary>번식과 생장 특성</summary><dl><dt>원산지</dt><dd>한국, 일본, 중국남부</dd><dt>생육형태</dt><dd>관목형</dd><dt>생장높이(cm)</dt><dd>200</dd><dt>생장너비(cm)</dt><dd>70</dd><dt>번식방법</dt><dd>파종,분주</dd><dt>토양</dt><dd>중성,산성 / 배수 잘 됨 / 타입-Loam, Sand</dd><dt>병충해</dt><dd>응애,깍지벌레</dd></dl></details><p>비료 · 비료를 보통 요구함</p><a href=\"https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=12963&menuId=PS00376\" target=\"_blank\" rel=\"noopener\">농사로 원문 보기 ↗</a></section>",
+    "_search": {
+      "key": "plant-lady",
+      "group": "식물 도감",
+      "title": "관음죽 키우기",
+      "img": "assets/photos/lady.webp",
+      "text": "레이디팜 위쪽 흙이 마르면 간접광 또는 밝은 반그늘 물주기 쉬움 반그늘 적응 관리 물 주기 전 변화 확인 Rhapis excelsa · 부채꼴 잎 사이에 먼지나 깍지벌레가 없는지 살펴보세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "극락조화",
+    "id": "bird",
+    "latin": "Strelitzia reginae",
+    "level": "보통",
+    "shade": false,
+    "dry": false,
+    "alias": "극락조",
+    "light": "아침 햇빛이 드는 밝은 창가",
+    "water": "겉흙이 마르면",
+    "tip": "꽃을 기대한다면 밝은 창가에서 조금씩 햇빛에 적응시키세요.",
+    "feed": "<section class=\"feeding\"><small>식물별 기준</small><h2>극락조화 비료 관리</h2><p>큰 잎이 새로 펼쳐지는 봄·여름이 시비 적기입니다. 겨울에는 봄과 같은 속도로 자라는지 먼저 확인하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://plants.ces.ncsu.edu/plants/strelitzia-reginae/\">시비 기준 · plants.ces.ncsu.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-bird",
+      "group": "식물 도감",
+      "title": "극락조화 키우기",
+      "img": "assets/photos/bird.webp",
+      "text": "극락조 겉흙이 마르면 아침 햇빛이 드는 밝은 창가 물주기 보통 밝은 창가 관리 물 주기 전 변화 확인 Strelitzia reginae · 꽃을 기대한다면 밝은 창가에서 조금씩 햇빛에 적응시키세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "니콜라이 극락조",
+    "id": "whitebird",
+    "latin": "Strelitzia nicolai",
+    "level": "보통",
+    "shade": false,
+    "dry": false,
+    "alias": "대형극락조, 여인초 유통명",
+    "light": "아침 햇빛이 드는 밝은 창가",
+    "water": "겉흙이 마르면",
+    "tip": "여인초와 비슷하지만 다른 종이에요. 구입할 때 라벨의 학명을 확인하세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>니콜라이 극락조 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>창 모양의 새잎이 펼쳐지는 속도를 비교하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-whitebird",
+      "group": "식물 도감",
+      "title": "니콜라이 극락조 키우기",
+      "img": "assets/photos/whitebird.webp",
+      "text": "대형극락조, 여인초 유통명 겉흙이 마르면 아침 햇빛이 드는 밝은 창가 물주기 보통 밝은 창가 관리 물 주기 전 변화 확인 Strelitzia nicolai · 여인초와 비슷하지만 다른 종이에요. 구입할 때 라벨의 학명을 확인하세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "여인초",
+    "id": "traveller",
+    "latin": "Ravenala madagascariensis",
+    "level": "보통",
+    "shade": false,
+    "dry": false,
+    "alias": "여행자나무",
+    "light": "아침 햇빛이 드는 밝은 창가",
+    "water": "겉흙이 마르면",
+    "tip": "잎이 부채꼴로 넓게 퍼져 벽에서 충분히 띄워 주세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>여인초 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>부채꼴 잎의 크기보다 가운데 새잎이 자라는지 살펴보세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-traveller",
+      "group": "식물 도감",
+      "title": "여인초 키우기",
+      "img": "assets/photos/traveller.webp",
+      "text": "여행자나무 겉흙이 마르면 아침 햇빛이 드는 밝은 창가 물주기 보통 밝은 창가 관리 물 주기 전 변화 확인 Ravenala madagascariensis · 잎이 부채꼴로 넓게 퍼져 벽에서 충분히 띄워 주세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "뱅갈고무나무",
+    "id": "bengal",
+    "latin": "Ficus benghalensis",
+    "level": "보통",
+    "shade": false,
+    "dry": false,
+    "alias": "벵갈고무나무, 오드리 고무나무",
+    "light": "아침 햇빛이 드는 밝은 창가",
+    "water": "겉흙이 마르면",
+    "tip": "벨벳 같은 잎에 쌓인 먼지는 부드러운 마른 솔로 털어 주세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>뱅갈고무나무 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>가지 끝의 새순을 살피세요. 잎 무늬를 바꾸려고 시비량을 늘리지 마세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-bengal",
+      "group": "식물 도감",
+      "title": "뱅갈고무나무 키우기",
+      "img": "assets/photos/bengal.webp",
+      "text": "벵갈고무나무, 오드리 고무나무 겉흙이 마르면 아침 햇빛이 드는 밝은 창가 물주기 보통 밝은 창가 관리 물 주기 전 변화 확인 Ficus benghalensis · 벨벳 같은 잎에 쌓인 먼지는 부드러운 마른 솔로 털어 주세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "떡갈고무나무",
+    "id": "lyrata",
+    "latin": "Ficus lyrata",
+    "level": "보통",
+    "shade": false,
+    "dry": false,
+    "alias": "떡갈잎고무나무",
+    "light": "아침 햇빛이 드는 밝은 창가",
+    "water": "겉흙이 마르면",
+    "tip": "큰 잎 한쪽에만 빛이 들면 화분을 조금씩 돌려 주세요.",
+    "feed": "<section class=\"feeding\"><small>농사로 원문 기준</small><h2>떡갈고무나무 비료 관리</h2><p>비료를 보통 요구함(봄과 여름 2주에 한번씩 수용성 비료 줌)</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=14911&menuId=PS00376\">시비 기준 · 농촌진흥청 농사로 ↗</a></section><section class=\"ng\"><small>농촌진흥청 · 농사로</small><h2>떡갈잎 고무나무 재배 정보</h2><dl><dt>잘 자라는 온도</dt><dd>16~20℃</dd><dt>겨울 최저 온도</dt><dd>13℃ 이상</dd><dt>습도</dt><dd>40 ~ 70%</dd><dt>필요한 빛의 양</dt><dd>중간 광도(800~1,500 Lux),높은 광도(1,500~10,000 Lux)</dd><dt>성장 속도</dt><dd>보통</dd></dl><details open class=seasonWater><summary>계절별 물 주기</summary><dl><dt>봄</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>여름</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>가을</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>겨울</dt><dd>화분 흙 대부분 말랐을때 충분히 관수함</dd></dl></details><details><summary>번식과 생장 특성</summary><dl><dt>원산지</dt><dd>서아프리카</dd><dt>생육형태</dt><dd>직립형, 관목형</dd><dt>생장높이(cm)</dt><dd>200</dd><dt>생장너비(cm)</dt><dd>70</dd><dt>번식방법</dt><dd>삽목,기타</dd><dt>번식시기</dt><dd>봄</dd><dt>토양</dt><dd>산성, 중성, 알칼리성 / 양질토, 모래</dd><dt>병충해</dt><dd>응애,깍지벌레</dd></dl></details><a href=\"https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=14911&menuId=PS00376\" target=\"_blank\" rel=\"noopener\">농사로 원문 보기 ↗</a></section>",
+    "_search": {
+      "key": "plant-lyrata",
+      "group": "식물 도감",
+      "title": "떡갈고무나무 키우기",
+      "img": "assets/photos/lyrata.webp",
+      "text": "떡갈잎고무나무 겉흙이 마르면 아침 햇빛이 드는 밝은 창가 물주기 보통 밝은 창가 관리 물 주기 전 변화 확인 Ficus lyrata · 큰 잎 한쪽에만 빛이 들면 화분을 조금씩 돌려 주세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "벤자민고무나무",
+    "id": "benjamin",
+    "latin": "Ficus benjamina",
+    "level": "보통",
+    "shade": false,
+    "dry": false,
+    "alias": "벤자민",
+    "light": "밝은 간접광",
+    "water": "겉흙이 마르면, 뿌리 주변까지 마르기 전에",
+    "tip": "장소를 옮긴 뒤 잎이 떨어지면 자리를 자주 바꾸지 마세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>벤자민고무나무 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>자리를 옮긴 직후 잎이 떨어지면 환경이 안정될 때까지 기다려요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section><section class=\"ng\"><small>농촌진흥청 · 농사로</small><h2>벤자민고무나무 재배 정보</h2><dl><dt>잘 자라는 온도</dt><dd>21~25℃</dd><dt>겨울 최저 온도</dt><dd>13℃ 이상</dd><dt>습도</dt><dd>40 ~ 70%</dd><dt>필요한 빛의 양</dt><dd>중간 광도(800~1,500 Lux),높은 광도(1,500~10,000 Lux)</dd></dl><details open class=seasonWater><summary>계절별 물 주기</summary><dl><dt>봄</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>여름</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>가을</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>겨울</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd></dl></details><details><summary>번식과 생장 특성</summary><dl><dt>원산지</dt><dd>히말라야 인도 미얀마 중국남부</dd><dt>생육형태</dt><dd>직립형, 관목형</dd><dt>생장높이(cm)</dt><dd>150</dd><dt>생장너비(cm)</dt><dd>100</dd><dt>번식방법</dt><dd>삽목</dd><dt>병충해</dt><dd>응애,깍지벌레</dd></dl></details><p>비료 · 비료를 보통 요구함</p><a href=\"https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=14919&menuId=PS00376\" target=\"_blank\" rel=\"noopener\">농사로 원문 보기 ↗</a></section>",
+    "_search": {
+      "key": "plant-benjamin",
+      "group": "식물 도감",
+      "title": "벤자민고무나무 키우기",
+      "img": "assets/photos/benjamin.webp",
+      "text": "벤자민 겉흙이 마르면, 뿌리 주변까지 마르기 전에 밝은 간접광 물주기 보통 관엽 관리 물 주기 전 변화 확인 Ficus benjamina · 장소를 옮긴 뒤 잎이 떨어지면 자리를 자주 바꾸지 마세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "인삼벤자민",
+    "id": "microcarpa",
+    "latin": "Ficus microcarpa",
+    "level": "보통",
+    "shade": false,
+    "dry": false,
+    "alias": "가주마루, 인삼팬더",
+    "light": "아침 햇빛이 드는 밝은 창가",
+    "water": "겉흙이 마르면",
+    "tip": "굵은 뿌리 위로 흙을 높이 쌓지 마세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>인삼벤자민 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>분재 화분은 흙의 양이 적어 큰 고무나무 화분과 같은 양을 주면 안 돼요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-microcarpa",
+      "group": "식물 도감",
+      "title": "인삼벤자민 키우기",
+      "img": "assets/photos/microcarpa.webp",
+      "text": "가주마루, 인삼팬더 겉흙이 마르면 아침 햇빛이 드는 밝은 창가 물주기 보통 밝은 창가 관리 물 주기 전 변화 확인 Ficus microcarpa · 굵은 뿌리 위로 흙을 높이 쌓지 마세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "홍콩야자",
+    "id": "schefflera",
+    "latin": "Heptapleurum arboricola",
+    "level": "쉬움",
+    "shade": true,
+    "dry": false,
+    "alias": "쉐플레라, Schefflera arboricola",
+    "light": "간접광 또는 밝은 반그늘",
+    "water": "흙이 마른 것을 확인한 뒤 충분히",
+    "tip": "가지 끝이 웃자라면 빛을 보완한 뒤 잎마디 위에서 다듬으세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>홍콩야자 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>우산처럼 펼쳐지는 잎 무리가 연달아 나오는지 확인하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-schefflera",
+      "group": "식물 도감",
+      "title": "홍콩야자 키우기",
+      "img": "assets/photos/schefflera.webp",
+      "text": "쉐플레라, Schefflera arboricola 흙이 마른 것을 확인한 뒤 충분히 간접광 또는 밝은 반그늘 물주기 쉬움 반그늘 적응 관리 물 주기 전 변화 확인 Heptapleurum arboricola · 가지 끝이 웃자라면 빛을 보완한 뒤 잎마디 위에서 다듬으세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "파키라",
+    "id": "pachira",
+    "latin": "Pachira aquatica",
+    "level": "보통",
+    "shade": false,
+    "dry": false,
+    "alias": "머니트리",
+    "light": "밝은 간접광",
+    "water": "겉흙이 마르면",
+    "tip": "꼬아 놓은 줄기 아래 묶음끈이 파고들지 않는지 확인하세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>파키라 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>굵은 밑동이 물렁하다면 시비를 미루고 배수부터 점검하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section><section class=\"ng\"><small>농촌진흥청 · 농사로</small><h2>파키라 재배 정보</h2><dl><dt>잘 자라는 온도</dt><dd>21~25℃</dd><dt>겨울 최저 온도</dt><dd>13℃ 이상</dd><dt>습도</dt><dd>40 ~ 70%</dd><dt>필요한 빛의 양</dt><dd>중간 광도(800~1,500 Lux),높은 광도(1,500~10,000 Lux)</dd></dl><details open class=seasonWater><summary>계절별 물 주기</summary><dl><dt>봄</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>여름</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>가을</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>겨울</dt><dd>화분 흙 대부분 말랐을때 충분히 관수함</dd></dl></details><details><summary>번식과 생장 특성</summary><dl><dt>원산지</dt><dd>중앙 아메리카</dd><dt>생육형태</dt><dd>직립형</dd><dt>생장높이(cm)</dt><dd>200</dd><dt>생장너비(cm)</dt><dd>50</dd><dt>번식방법</dt><dd>파종</dd><dt>병충해</dt><dd>응애,깍지벌레</dd></dl></details><p>비료 · 비료를 보통 요구함</p><a href=\"https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=13248&menuId=PS00376\" target=\"_blank\" rel=\"noopener\">농사로 원문 보기 ↗</a></section>",
+    "_search": {
+      "key": "plant-pachira",
+      "group": "식물 도감",
+      "title": "파키라 키우기",
+      "img": "assets/photos/pachira.webp",
+      "text": "머니트리 겉흙이 마르면 밝은 간접광 물주기 보통 관엽 관리 물 주기 전 변화 확인 Pachira aquatica · 꼬아 놓은 줄기 아래 묶음끈이 파고들지 않는지 확인하세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "올리브나무",
+    "id": "olive",
+    "latin": "Olea europaea",
+    "level": "세심한 관리",
+    "shade": false,
+    "dry": false,
+    "alias": "올리브",
+    "light": "일조량이 풍부한 창가나 야외",
+    "water": "겉흙이 마르기 시작하면 속흙의 수분도 확인하세요",
+    "tip": "실내 깊은 곳보다 햇빛이 오래 드는 통풍 좋은 자리를 확보하세요.",
+    "feed": "<section class=\"feeding\"><small>식물별 기준</small><h2>올리브나무 비료 관리</h2><p>화분에서 과실을 키우는 생장기에는 균형형 액체비료를 월 1회 사용하는 지침이 있어요. 꽃가루 부족은 비료로 해결되지 않아요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://www.rhs.org.uk/fruit/olives/grow-your-own\">시비 기준 · www.rhs.org.uk ↗</a></section>",
+    "_search": {
+      "key": "plant-olive",
+      "group": "식물 도감",
+      "title": "올리브나무 키우기",
+      "img": "assets/photos/olive.webp",
+      "text": "올리브 겉흙이 마르기 시작하면 속흙의 수분도 확인하세요 일조량이 풍부한 창가나 야외 물주기 세심한 관리 햇빛 선호 관리 물 주기 전 변화 확인 Olea europaea · 실내 깊은 곳보다 햇빛이 오래 드는 통풍 좋은 자리를 확보하세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "유칼립투스",
+    "id": "eucalyptus",
+    "latin": "Eucalyptus gunnii",
+    "level": "세심한 관리",
+    "shade": false,
+    "dry": false,
+    "alias": "구니 유칼립투스",
+    "light": "일조량이 풍부한 창가나 야외",
+    "water": "겉흙이 마르기 시작하면 속흙의 수분도 확인하세요",
+    "tip": "햇빛이 부족한 실내에서는 관리가 어려워 밝은 야외 공간이 유리해요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>유칼립투스 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>빛을 향해 줄기만 길게 자랐다면 먼저 햇빛이 충분한지 확인하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-eucalyptus",
+      "group": "식물 도감",
+      "title": "유칼립투스 키우기",
+      "img": "assets/photos/eucalyptus.webp",
+      "text": "구니 유칼립투스 겉흙이 마르기 시작하면 속흙의 수분도 확인하세요 일조량이 풍부한 창가나 야외 물주기 세심한 관리 햇빛 선호 관리 물 주기 전 변화 확인 Eucalyptus gunnii · 햇빛이 부족한 실내에서는 관리가 어려워 밝은 야외 공간이 유리해요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "레몬나무",
+    "id": "lemon",
+    "latin": "Citrus × limon",
+    "level": "세심한 관리",
+    "shade": false,
+    "dry": false,
+    "alias": "레몬트리",
+    "light": "일조량이 풍부한 창가나 야외",
+    "water": "겉흙이 마르기 시작하면 속흙의 수분도 확인하세요",
+    "tip": "열매 무게로 가지가 휘면 가는 지지대로 받쳐 주세요.",
+    "feed": "",
+    "_search": {
+      "key": "plant-lemon",
+      "group": "식물 도감",
+      "title": "레몬나무 키우기",
+      "img": "assets/photos/lemon.webp",
+      "text": "레몬트리 겉흙이 마르기 시작하면 속흙의 수분도 확인하세요 일조량이 풍부한 창가나 야외 물주기 세심한 관리 햇빛 선호 관리 물 주기 전 변화 확인 Citrus × limon · 열매 무게로 가지가 휘면 가는 지지대로 받쳐 주세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "커피나무",
+    "id": "coffee",
+    "latin": "Coffea arabica",
+    "level": "세심한 관리",
+    "shade": false,
+    "dry": false,
+    "alias": "아라비카 커피",
+    "light": "직사광을 피한 밝은 곳",
+    "water": "겉흙이 마르기 시작하면, 흙이 질지 않게",
+    "tip": "새로 펼쳐지는 연한 잎을 한낮 볕에서 보호하세요.",
+    "feed": "<section class=\"feeding\"><small>식물별 기준</small><h2>커피나무 비료 관리</h2><p>실내에서도 새 가지와 잎이 자라는 동안에 비료를 주세요. 커피 열매가 아직 없다는 이유만으로 양을 늘리지 마세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://plants.ces.ncsu.edu/plants/coffea-arabica/\">시비 기준 · plants.ces.ncsu.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-coffee",
+      "group": "식물 도감",
+      "title": "커피나무 키우기",
+      "img": "assets/photos/coffee.webp",
+      "text": "아라비카 커피 겉흙이 마르기 시작하면, 흙이 질지 않게 직사광을 피한 밝은 곳 물주기 세심한 관리 습도 선호 관리 물 주기 전 변화 확인 Coffea arabica · 새로 펼쳐지는 연한 잎을 한낮 볕에서 보호하세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "아랄리아",
+    "id": "aralia",
+    "latin": "Polyscias fruticosa",
+    "level": "보통",
+    "shade": false,
+    "dry": false,
+    "alias": "밍아랄리아",
+    "light": "밝은 간접광",
+    "water": "겉흙이 마르면",
+    "tip": "겨울에는 잔잎이 차가운 창문에 닿지 않게 하세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>아랄리아 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>잘게 갈라진 새잎 끝이 마르면 뿌리와 습도부터 확인하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-aralia",
+      "group": "식물 도감",
+      "title": "아랄리아 키우기",
+      "img": "assets/photos/aralia.webp",
+      "text": "밍아랄리아 겉흙이 마르면 밝은 간접광 물주기 보통 관엽 관리 물 주기 전 변화 확인 Polyscias fruticosa · 겨울에는 잔잎이 차가운 창문에 닿지 않게 하세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "엽란",
+    "id": "aspidistra",
+    "latin": "Aspidistra elatior",
+    "level": "쉬움",
+    "shade": true,
+    "dry": false,
+    "alias": "일엽란, 무쇠식물",
+    "light": "간접광 또는 밝은 반그늘",
+    "water": "위쪽 흙이 마르면",
+    "tip": "땅속줄기를 나눌 때 각 포기에 잎과 뿌리를 함께 남기세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>엽란 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>잎이 드물게 나와도 시비를 서두르지 말고 말린 새잎이 올라오는지 보세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-aspidistra",
+      "group": "식물 도감",
+      "title": "엽란 키우기",
+      "img": "assets/photos/aspidistra.webp",
+      "text": "일엽란, 무쇠식물 위쪽 흙이 마르면 간접광 또는 밝은 반그늘 물주기 쉬움 반그늘 적응 관리 물 주기 전 변화 확인 Aspidistra elatior · 땅속줄기를 나눌 때 각 포기에 잎과 뿌리를 함께 남기세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "행운목",
+    "id": "corn",
+    "latin": "Dracaena fragrans",
+    "level": "쉬움",
+    "shade": true,
+    "dry": false,
+    "alias": "드라세나 프라그란스",
+    "light": "간접광 또는 밝은 반그늘",
+    "water": "생장기에는 약간 촉촉하게, 겨울에는 물 주는 간격을 늘려요",
+    "tip": "토양 재배 중에는 굵은 목대 주변에 물이 고이지 않게 하세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>행운목 비료 관리</h2><p>봄·여름 새잎이 올라올 때 관엽식물용 액비를 월 1회 주는 드라세나류 기준입니다.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://hgic.clemson.edu/factsheet/dracaena/\">시비 기준 · hgic.clemson.edu ↗</a></section><section class=\"ng\"><small>농촌진흥청 · 농사로</small><h2>행운목 재배 정보</h2><dl><dt>잘 자라는 온도</dt><dd>21~25℃</dd><dt>겨울 최저 온도</dt><dd>13℃ 이상</dd><dt>습도</dt><dd>40 ~ 70%</dd><dt>필요한 빛의 양</dt><dd>중간 광도(800~1,500 Lux),높은 광도(1,500~10,000 Lux)</dd><dt>성장 속도</dt><dd>보통</dd></dl><details open class=seasonWater><summary>계절별 물 주기</summary><dl><dt>봄</dt><dd>흙을 촉촉하게 유지함(물에 잠기지 않도록 주의)</dd><dt>여름</dt><dd>흙을 촉촉하게 유지함(물에 잠기지 않도록 주의)</dd><dt>가을</dt><dd>흙을 촉촉하게 유지함(물에 잠기지 않도록 주의)</dd><dt>겨울</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd></dl></details><details><summary>번식과 생장 특성</summary><dl><dt>원산지</dt><dd>아프리카</dd><dt>생육형태</dt><dd>직립형</dd><dt>생장높이(cm)</dt><dd>200</dd><dt>생장너비(cm)</dt><dd>50</dd><dt>번식방법</dt><dd>삽목</dd><dt>병충해</dt><dd>응애,깍지벌레</dd></dl></details><p>비료 · 비료를 보통 요구함</p><a href=\"https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=12983&menuId=PS00376\" target=\"_blank\" rel=\"noopener\">농사로 원문 보기 ↗</a></section>",
+    "_search": {
+      "key": "plant-corn",
+      "group": "식물 도감",
+      "title": "행운목 키우기",
+      "img": "assets/photos/corn.webp",
+      "text": "드라세나 프라그란스 생장기에는 약간 촉촉하게, 겨울에는 물 주는 간격을 늘려요 간접광 또는 밝은 반그늘 물주기 쉬움 반그늘 적응 관리 물 주기 전 변화 확인 Dracaena fragrans · 토양 재배 중에는 굵은 목대 주변에 물이 고이지 않게 하세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "드라세나 마지나타",
+    "id": "margin",
+    "latin": "Dracaena reflexa var. angustifolia",
+    "level": "보통",
+    "shade": false,
+    "dry": false,
+    "alias": "마지나타, Dracaena marginata",
+    "light": "밝은 간접광",
+    "water": "겉흙이 마르면",
+    "tip": "가늘고 긴 잎끝이 갈색이면 수질과 비료 잔류물을 점검하세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>드라세나 마지나타 비료 관리</h2><p>봄·여름 새잎이 올라올 때 관엽식물용 액비를 월 1회 주는 드라세나류 기준입니다.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://hgic.clemson.edu/factsheet/dracaena/\">시비 기준 · hgic.clemson.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-margin",
+      "group": "식물 도감",
+      "title": "드라세나 마지나타 키우기",
+      "img": "assets/photos/margin.webp",
+      "text": "마지나타, Dracaena marginata 겉흙이 마르면 밝은 간접광 물주기 보통 관엽 관리 물 주기 전 변화 확인 Dracaena reflexa var. angustifolia · 가늘고 긴 잎끝이 갈색이면 수질과 비료 잔류물을 점검하세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "개운죽",
+    "id": "lucky",
+    "latin": "Dracaena sanderiana",
+    "level": "쉬움",
+    "shade": true,
+    "dry": false,
+    "alias": "럭키밤부",
+    "light": "간접광 또는 밝은 반그늘",
+    "water": "흙에서 키울 때는 약간 촉촉하게 유지해요",
+    "tip": "흙에서 키울 때의 기준입니다. 수경재배라면 뿌리만 잠기게 관리하세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>개운죽 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>흙에 심은 경우만 해당합니다. 물꽂이라면 토양용 비료를 넣지 말고 수경재배용 제품을 사용하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-lucky",
+      "group": "식물 도감",
+      "title": "개운죽 키우기",
+      "img": "assets/photos/lucky.webp",
+      "text": "럭키밤부 흙에서 키울 때는 약간 촉촉하게 유지해요 간접광 또는 밝은 반그늘 물주기 쉬움 반그늘 적응 관리 물 주기 전 변화 확인 Dracaena sanderiana · 흙에서 키울 때의 기준입니다. 수경재배라면 뿌리만 잠기게 관리하세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "유카",
+    "id": "yucca",
+    "latin": "Yucca gigantea",
+    "level": "보통",
+    "shade": false,
+    "dry": true,
+    "alias": "유카 엘레판티페스",
+    "light": "햇빛이 잘 드는 곳에 점진적으로 적응",
+    "water": "속흙까지 마르면 생장 상태에 맞춰 주세요",
+    "tip": "잎 중심에 물이 오래 고이지 않도록 흙 쪽으로 물을 주세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>유카 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>줄기 꼭대기에서 단단한 새잎이 나오는지 확인해요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-yucca",
+      "group": "식물 도감",
+      "title": "유카 키우기",
+      "img": "assets/photos/yucca.webp",
+      "text": "유카 엘레판티페스 속흙까지 마르면 생장 상태에 맞춰 주세요 햇빛이 잘 드는 곳에 점진적으로 적응 물주기 보통 건조 선호 관리 물 주기 전 변화 확인 Yucca gigantea · 잎 중심에 물이 오래 고이지 않도록 흙 쪽으로 물을 주세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "덕구리난",
+    "id": "nolina",
+    "latin": "Beaucarnea recurvata",
+    "level": "보통",
+    "shade": false,
+    "dry": true,
+    "alias": "포니테일팜, 덕구리란",
+    "light": "햇빛이 잘 드는 곳에 점진적으로 적응",
+    "water": "속흙까지 마르면 생장 상태에 맞춰 주세요",
+    "tip": "불룩한 밑동에 물을 저장하므로 깊은 흙까지 확인하세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>덕구리난 비료 관리</h2><p>다육류는 봄·여름 실제로 자랄 때 다육식물용 비료를 표시 농도의 ¼~½로 묽게 사용해요. 생장이 멈추면 보류하세요.</p><p>밑동에 저장한 수분이 있어요. 비료를 주려고 물 주는 횟수를 늘리지 마세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/how-to/growing-succulents-indoors\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-nolina",
+      "group": "식물 도감",
+      "title": "덕구리난 키우기",
+      "img": "assets/photos/nolina.webp",
+      "text": "포니테일팜, 덕구리란 속흙까지 마르면 생장 상태에 맞춰 주세요 햇빛이 잘 드는 곳에 점진적으로 적응 물주기 보통 건조 선호 관리 물 주기 전 변화 확인 Beaucarnea recurvata · 불룩한 밑동에 물을 저장하므로 깊은 흙까지 확인하세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "크로톤",
+    "id": "croton",
+    "latin": "Codiaeum variegatum",
+    "level": "보통",
+    "shade": false,
+    "dry": false,
+    "alias": "크로톤나무",
+    "light": "아침 햇빛이 드는 밝은 창가",
+    "water": "겉흙이 마르면",
+    "tip": "무늬가 흐려질 때는 갑작스러운 직사광선을 피해 점차 밝게 옮기세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>크로톤 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>잎의 붉은색이 흐려지면 시비량보다 빛 조건을 먼저 점검하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-croton",
+      "group": "식물 도감",
+      "title": "크로톤 키우기",
+      "img": "assets/photos/croton.webp",
+      "text": "크로톤나무 겉흙이 마르면 아침 햇빛이 드는 밝은 창가 물주기 보통 밝은 창가 관리 물 주기 전 변화 확인 Codiaeum variegatum · 무늬가 흐려질 때는 갑작스러운 직사광선을 피해 점차 밝게 옮기세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "아글라오네마",
+    "id": "aglaonema",
+    "latin": "Aglaonema commutatum",
+    "level": "쉬움",
+    "shade": true,
+    "dry": false,
+    "alias": "아글레오네마",
+    "light": "간접광 또는 밝은 반그늘",
+    "water": "위쪽 흙이 마르면",
+    "tip": "찬 공기가 드는 밤에는 창가에서 안쪽으로 옮기세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>아글라오네마 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>무늬 잎의 밝은 부분은 정상일 수 있어요. 새잎까지 전체적으로 변색하는지 보세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section><section class=\"ng\"><small>농촌진흥청 · 농사로</small><h2>아글라오네마 재배 정보</h2><dl><dt>잘 자라는 온도</dt><dd>21~25℃</dd><dt>겨울 최저 온도</dt><dd>13℃ 이상</dd><dt>습도</dt><dd>40 ~ 70%</dd><dt>필요한 빛의 양</dt><dd>낮은 광도(300~800 Lux),중간 광도(800~1,500 Lux),높은 광도(1,500~10,000 Lux)</dd><dt>성장 속도</dt><dd>보통</dd></dl><details open class=seasonWater><summary>계절별 물 주기</summary><dl><dt>봄</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>여름</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>가을</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>겨울</dt><dd>화분 흙 대부분 말랐을때 충분히 관수함</dd></dl></details><details><summary>번식과 생장 특성</summary><dl><dt>원산지</dt><dd>말레이시아, 타이, 필리핀</dd><dt>생육형태</dt><dd>풀모양</dd><dt>생장높이(cm)</dt><dd>50</dd><dt>생장너비(cm)</dt><dd>30</dd><dt>번식방법</dt><dd>삽목,분주,기타</dd><dt>병충해</dt><dd>응애,깍지벌레,온실가루이</dd></dl></details><p>비료 · 비료를 보통 요구함</p><a href=\"https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=19469&menuId=PS00376\" target=\"_blank\" rel=\"noopener\">농사로 원문 보기 ↗</a></section>",
+    "_search": {
+      "key": "plant-aglaonema",
+      "group": "식물 도감",
+      "title": "아글라오네마 키우기",
+      "img": "assets/photos/aglaonema.webp",
+      "text": "아글레오네마 위쪽 흙이 마르면 간접광 또는 밝은 반그늘 물주기 쉬움 반그늘 적응 관리 물 주기 전 변화 확인 Aglaonema commutatum · 찬 공기가 드는 밤에는 창가에서 안쪽으로 옮기세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "디펜바키아",
+    "id": "dieff",
+    "latin": "Dieffenbachia seguine",
+    "level": "보통",
+    "shade": false,
+    "dry": false,
+    "alias": "디펜바키아 세구이네",
+    "light": "밝은 간접광",
+    "water": "겉흙이 마르면",
+    "tip": "줄기를 다듬을 때는 수액이 피부에 닿지 않게 장갑을 끼세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>디펜바키아 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>아래 잎 한 장만 노랗다면 새잎과 줄기부터 확인하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-dieff",
+      "group": "식물 도감",
+      "title": "디펜바키아 키우기",
+      "img": "assets/photos/dieff.webp",
+      "text": "디펜바키아 세구이네 겉흙이 마르면 밝은 간접광 물주기 보통 관엽 관리 물 주기 전 변화 확인 Dieffenbachia seguine · 줄기를 다듬을 때는 수액이 피부에 닿지 않게 장갑을 끼세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "몬스테라 아단소니",
+    "id": "adanson",
+    "latin": "Monstera adansonii",
+    "level": "쉬움",
+    "shade": false,
+    "dry": false,
+    "alias": "아단소니, 아단소니이",
+    "light": "밝은 간접광",
+    "water": "겉흙이 마르면",
+    "tip": "마디가 지지대에 닿게 유도하면 위로 자라는 줄기를 정리하기 쉬워요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>몬스테라 아단소니 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>잎의 구멍 수로 영양 부족을 판단하지 마세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-adanson",
+      "group": "식물 도감",
+      "title": "몬스테라 아단소니 키우기",
+      "img": "assets/photos/adanson.webp",
+      "text": "아단소니, 아단소니이 겉흙이 마르면 밝은 간접광 물주기 쉬움 덩굴 관리 물 주기 전 변화 확인 Monstera adansonii · 마디가 지지대에 닿게 유도하면 위로 자라는 줄기를 정리하기 쉬워요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "히메몬스테라",
+    "id": "mini",
+    "latin": "Rhaphidophora tetrasperma",
+    "level": "쉬움",
+    "shade": false,
+    "dry": false,
+    "alias": "미니몬스테라, 라피도포라",
+    "light": "밝은 간접광",
+    "water": "겉흙이 마르면",
+    "tip": "몬스테라와 속이 달라요. 잎자루 대신 줄기를 지지대에 고정하세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>히메몬스테라 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>마디 사이가 길어졌다면 빛과 지지대를 먼저 점검하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-mini",
+      "group": "식물 도감",
+      "title": "히메몬스테라 키우기",
+      "img": "assets/photos/mini.webp",
+      "text": "미니몬스테라, 라피도포라 겉흙이 마르면 밝은 간접광 물주기 쉬움 덩굴 관리 물 주기 전 변화 확인 Rhaphidophora tetrasperma · 몬스테라와 속이 달라요. 잎자루 대신 줄기를 지지대에 고정하세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "픽투스 스킨답서스",
+    "id": "silver",
+    "latin": "Scindapsus pictus",
+    "level": "쉬움",
+    "shade": false,
+    "dry": false,
+    "alias": "은빛 스킨답서스, 새틴 포토스",
+    "light": "밝은 간접광",
+    "water": "겉흙이 마르면",
+    "tip": "은빛 무늬는 자연스러운 색이므로 문질러 지우지 마세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>픽투스 스킨답서스 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>은빛 반점은 원래 무늬예요. 새 덩굴과 뿌리 상태를 기준으로 삼으세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-silver",
+      "group": "식물 도감",
+      "title": "픽투스 스킨답서스 키우기",
+      "img": "assets/photos/silver.webp",
+      "text": "은빛 스킨답서스, 새틴 포토스 겉흙이 마르면 밝은 간접광 물주기 쉬움 덩굴 관리 물 주기 전 변화 확인 Scindapsus pictus · 은빛 무늬는 자연스러운 색이므로 문질러 지우지 마세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "필로덴드론 헤데라세움",
+    "id": "heart",
+    "latin": "Philodendron hederaceum",
+    "level": "쉬움",
+    "shade": false,
+    "dry": false,
+    "alias": "옥시카르디움, 하트잎 필로덴드론",
+    "light": "밝은 간접광",
+    "water": "겉흙이 마르면",
+    "tip": "늘어진 줄기를 자를 때 번식용 줄기에 마디를 남겨 주세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>필로덴드론 헤데라세움 비료 관리</h2><p>봄·여름 줄기가 뻗을 때 균형형 다목적 비료를 한 달에 한두 번 연하게 주는 필로덴드론류 기준이에요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-do-i-care-philodendron\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-heart",
+      "group": "식물 도감",
+      "title": "필로덴드론 헤데라세움 키우기",
+      "img": "assets/photos/heart.webp",
+      "text": "옥시카르디움, 하트잎 필로덴드론 겉흙이 마르면 밝은 간접광 물주기 쉬움 덩굴 관리 물 주기 전 변화 확인 Philodendron hederaceum · 늘어진 줄기를 자를 때 번식용 줄기에 마디를 남겨 주세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "필로덴드론 에루베스켄스",
+    "id": "pink",
+    "latin": "Philodendron erubescens",
+    "level": "쉬움",
+    "shade": false,
+    "dry": false,
+    "alias": "레드리프 필로덴드론",
+    "light": "밝은 간접광",
+    "water": "겉흙이 마르면",
+    "tip": "붉은 잎자루와 새잎의 색을 오래된 잎과 비교해 보세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>필로덴드론 에루베스켄스 비료 관리</h2><p>봄·여름 줄기가 뻗을 때 균형형 다목적 비료를 한 달에 한두 번 연하게 주는 필로덴드론류 기준이에요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-do-i-care-philodendron\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-pink",
+      "group": "식물 도감",
+      "title": "필로덴드론 에루베스켄스 키우기",
+      "img": "assets/photos/pink.webp",
+      "text": "레드리프 필로덴드론 겉흙이 마르면 밝은 간접광 물주기 쉬움 덩굴 관리 물 주기 전 변화 확인 Philodendron erubescens · 붉은 잎자루와 새잎의 색을 오래된 잎과 비교해 보세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "셀렘",
+    "id": "selloum",
+    "latin": "Thaumatophyllum bipinnatifidum",
+    "level": "보통",
+    "shade": false,
+    "dry": false,
+    "alias": "셀로움, 필로덴드론 셀럼",
+    "light": "밝은 간접광",
+    "water": "겉흙이 마르면",
+    "tip": "잎자루가 옆으로 넓게 퍼져 통로에서 거리를 두세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>셀렘 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>큰 잎의 갈라짐보다 중심부의 새잎을 보세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-selloum",
+      "group": "식물 도감",
+      "title": "셀렘 키우기",
+      "img": "assets/photos/selloum.webp",
+      "text": "셀로움, 필로덴드론 셀럼 겉흙이 마르면 밝은 간접광 물주기 보통 관엽 관리 물 주기 전 변화 확인 Thaumatophyllum bipinnatifidum · 잎자루가 옆으로 넓게 퍼져 통로에서 거리를 두세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "제나두",
+    "id": "xanadu",
+    "latin": "Thaumatophyllum xanadu",
+    "level": "보통",
+    "shade": false,
+    "dry": false,
+    "alias": "필로덴드론 자나두",
+    "light": "밝은 간접광",
+    "water": "겉흙이 마르면",
+    "tip": "포기 안쪽에 떨어진 잎을 치워 공기가 통하게 하세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>제나두 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>옆으로 퍼진 잎 사이로 새 잎자루가 나올 때를 살펴요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-xanadu",
+      "group": "식물 도감",
+      "title": "제나두 키우기",
+      "img": "assets/photos/xanadu.webp",
+      "text": "필로덴드론 자나두 겉흙이 마르면 밝은 간접광 물주기 보통 관엽 관리 물 주기 전 변화 확인 Thaumatophyllum xanadu · 포기 안쪽에 떨어진 잎을 치워 공기가 통하게 하세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "싱고니움",
+    "id": "syngo",
+    "latin": "Syngonium podophyllum",
+    "level": "쉬움",
+    "shade": false,
+    "dry": false,
+    "alias": "싱고늄",
+    "light": "밝은 간접광",
+    "water": "봄·여름에는 촉촉하게, 겨울에는 흙이 대부분 마르면",
+    "tip": "자라면서 화살촉 모양 잎이 갈라질 수 있어요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>싱고니움 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>덩굴이 길어지면서 잎 모양이 바뀌는 것만으로는 비료가 더 필요하지 않아요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section><section class=\"ng\"><small>농촌진흥청 · 농사로</small><h2>싱고니움 재배 정보</h2><dl><dt>잘 자라는 온도</dt><dd>21~25℃</dd><dt>겨울 최저 온도</dt><dd>10℃</dd><dt>습도</dt><dd>40 ~ 70%</dd><dt>필요한 빛의 양</dt><dd>중간 광도(800~1,500 Lux),높은 광도(1,500~10,000 Lux)</dd></dl><details open class=seasonWater><summary>계절별 물 주기</summary><dl><dt>봄</dt><dd>흙을 촉촉하게 유지함(물에 잠기지 않도록 주의)</dd><dt>여름</dt><dd>흙을 촉촉하게 유지함(물에 잠기지 않도록 주의)</dd><dt>가을</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>겨울</dt><dd>화분 흙 대부분 말랐을때 충분히 관수함</dd></dl></details><details><summary>번식과 생장 특성</summary><dl><dt>원산지</dt><dd>열대아메리카</dd><dt>생육형태</dt><dd>덩굴성, 풀모양</dd><dt>생장높이(cm)</dt><dd>30</dd><dt>생장너비(cm)</dt><dd>30</dd><dt>번식방법</dt><dd>삽목,기타</dd><dt>병충해</dt><dd>응애,깍지벌레,온실가루이</dd></dl></details><p>비료 · 비료를 보통 요구함</p><a href=\"https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=19714&menuId=PS00376\" target=\"_blank\" rel=\"noopener\">농사로 원문 보기 ↗</a></section>",
+    "_search": {
+      "key": "plant-syngo",
+      "group": "식물 도감",
+      "title": "싱고니움 키우기",
+      "img": "assets/photos/syngo.webp",
+      "text": "싱고늄 봄·여름에는 촉촉하게, 겨울에는 흙이 대부분 마르면 밝은 간접광 물주기 쉬움 덩굴 관리 물 주기 전 변화 확인 Syngonium podophyllum · 자라면서 화살촉 모양 잎이 갈라질 수 있어요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "알로카시아 오도라",
+    "id": "alocasia",
+    "latin": "Alocasia odora",
+    "level": "세심한 관리",
+    "shade": false,
+    "dry": false,
+    "alias": "오도라",
+    "light": "직사광을 피한 밝은 곳",
+    "water": "표면이 마르기 시작할 때",
+    "tip": "추워져 잎 수가 줄면 흙이 마르는 속도에 맞춰 물을 줄이세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>알로카시아 오도라 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>추워져 잎이 줄어들면 시비를 멈추고 새순을 기다려요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-alocasia",
+      "group": "식물 도감",
+      "title": "알로카시아 오도라 키우기",
+      "img": "assets/photos/alocasia.webp",
+      "text": "오도라 표면이 마르기 시작할 때 직사광을 피한 밝은 곳 물주기 세심한 관리 습도 선호 관리 물 주기 전 변화 확인 Alocasia odora · 추워져 잎 수가 줄면 흙이 마르는 속도에 맞춰 물을 줄이세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "거북알로카시아",
+    "id": "amazon",
+    "latin": "Alocasia × amazonica",
+    "level": "세심한 관리",
+    "shade": false,
+    "dry": false,
+    "alias": "아마조니카",
+    "light": "직사광을 피한 밝은 곳",
+    "water": "표면이 마르기 시작할 때",
+    "tip": "굵은 잎맥 뒷면에 응애가 있는지 자주 확인하세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>거북알로카시아 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>잎맥이 밝아 보이는 것은 고유한 무늬일 수 있어요. 휴면 뒤 새잎이 올라오는지 보세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-amazon",
+      "group": "식물 도감",
+      "title": "거북알로카시아 키우기",
+      "img": "assets/photos/amazon.webp",
+      "text": "아마조니카 표면이 마르기 시작할 때 직사광을 피한 밝은 곳 물주기 세심한 관리 습도 선호 관리 물 주기 전 변화 확인 Alocasia × amazonica · 굵은 잎맥 뒷면에 응애가 있는지 자주 확인하세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "알로카시아 제브리나",
+    "id": "zebrina",
+    "latin": "Alocasia zebrina",
+    "level": "세심한 관리",
+    "shade": false,
+    "dry": false,
+    "alias": "얼룩말 알로카시아",
+    "light": "직사광을 피한 밝은 곳",
+    "water": "표면이 마르기 시작할 때",
+    "tip": "무늬 있는 잎자루가 꺾이지 않도록 넓은 자리를 주세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>알로카시아 제브리나 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>줄무늬 잎자루가 늘어지면 흙 상태부터 확인하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-zebrina",
+      "group": "식물 도감",
+      "title": "알로카시아 제브리나 키우기",
+      "img": "assets/photos/zebrina.webp",
+      "text": "얼룩말 알로카시아 표면이 마르기 시작할 때 직사광을 피한 밝은 곳 물주기 세심한 관리 습도 선호 관리 물 주기 전 변화 확인 Alocasia zebrina · 무늬 있는 잎자루가 꺾이지 않도록 넓은 자리를 주세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "안스리움",
+    "id": "anthurium",
+    "latin": "Anthurium andraeanum",
+    "level": "보통",
+    "shade": false,
+    "dry": false,
+    "alias": "안스륨, 홍학꽃",
+    "light": "밝은 간접광",
+    "water": "겉흙이 마르기 시작할 때",
+    "tip": "꽃처럼 보이는 불염포가 시들면 꽃대를 밑에서 정리하세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>안스리움 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>꽃처럼 보이는 포엽이 적어졌다면 빛과 생장 상태부터 점검하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section><section class=\"ng\"><small>농촌진흥청 · 농사로</small><h2>안수리움 재배 정보</h2><dl><dt>잘 자라는 온도</dt><dd>21~25℃</dd><dt>겨울 최저 온도</dt><dd>13℃ 이상</dd><dt>습도</dt><dd>40 ~ 70%</dd><dt>필요한 빛의 양</dt><dd>중간 광도(800~1,500 Lux),높은 광도(1,500~10,000 Lux)</dd></dl><details open class=seasonWater><summary>계절별 물 주기</summary><dl><dt>봄</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>여름</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>가을</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>겨울</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd></dl></details><details><summary>번식과 생장 특성</summary><dl><dt>원산지</dt><dd>중앙 아메리카</dd><dt>생육형태</dt><dd>풀모양</dd><dt>생장높이(cm)</dt><dd>60</dd><dt>생장너비(cm)</dt><dd>40</dd><dt>꽃색</dt><dd>분홍색,빨강색,흰색,혼합색</dd><dt>번식방법</dt><dd>분주,기타</dd><dt>토양</dt><dd>포름알데히드, 자일렌, 암모니아</dd><dt>병충해</dt><dd>응애,깍지벌레</dd></dl></details><p>비료 · 비료를 보통 요구함</p><a href=\"https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=18660&menuId=PS00376\" target=\"_blank\" rel=\"noopener\">농사로 원문 보기 ↗</a></section>",
+    "_search": {
+      "key": "plant-anthurium",
+      "group": "식물 도감",
+      "title": "안스리움 키우기",
+      "img": "assets/photos/anthurium.webp",
+      "text": "안스륨, 홍학꽃 겉흙이 마르기 시작할 때 밝은 간접광 물주기 보통 꽃과 포엽 관리 물 주기 전 변화 확인 Anthurium andraeanum · 꽃처럼 보이는 불염포가 시들면 꽃대를 밑에서 정리하세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "칼라데아 오르비폴리아",
+    "id": "orbifolia",
+    "latin": "Goeppertia orbifolia",
+    "level": "세심한 관리",
+    "shade": false,
+    "dry": false,
+    "alias": "오르비폴리아, Calathea orbifolia",
+    "light": "직사광을 피한 밝은 곳",
+    "water": "표면이 마르기 시작할 때",
+    "tip": "잎 가장자리가 마르면 난방 바람과 물의 미네랄 함량을 점검하세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>칼라데아 오르비폴리아 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>넓은 잎 가장자리가 타면 추가 시비 전에 염류 축적을 점검하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-orbifolia",
+      "group": "식물 도감",
+      "title": "칼라데아 오르비폴리아 키우기",
+      "img": "assets/photos/orbifolia.webp",
+      "text": "오르비폴리아, Calathea orbifolia 표면이 마르기 시작할 때 직사광을 피한 밝은 곳 물주기 세심한 관리 습도 선호 관리 물 주기 전 변화 확인 Goeppertia orbifolia · 잎 가장자리가 마르면 난방 바람과 물의 미네랄 함량을 점검하세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "칼라데아 마코야나",
+    "id": "peacock",
+    "latin": "Goeppertia makoyana",
+    "level": "세심한 관리",
+    "shade": false,
+    "dry": false,
+    "alias": "공작초 칼라데아, 마코야나",
+    "light": "직사광을 피한 밝은 곳",
+    "water": "표면이 마르기 시작할 때",
+    "tip": "무늬가 바래면 강한 직사광이 드는 시간대를 확인하세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>칼라데아 마코야나 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>깃털 무늬가 흐려지면 먼저 직사광선 노출을 확인하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-peacock",
+      "group": "식물 도감",
+      "title": "칼라데아 마코야나 키우기",
+      "img": "assets/photos/peacock.webp",
+      "text": "공작초 칼라데아, 마코야나 표면이 마르기 시작할 때 직사광을 피한 밝은 곳 물주기 세심한 관리 습도 선호 관리 물 주기 전 변화 확인 Goeppertia makoyana · 무늬가 바래면 강한 직사광이 드는 시간대를 확인하세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "칼라데아 란시폴리아",
+    "id": "rattle",
+    "latin": "Goeppertia insignis",
+    "level": "세심한 관리",
+    "shade": false,
+    "dry": false,
+    "alias": "란시폴리아, 방울뱀식물",
+    "light": "직사광을 피한 밝은 곳",
+    "water": "표면이 마르기 시작할 때",
+    "tip": "밤에 잎이 서는 현상과 낮에도 계속 말리는 현상을 구분하세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>칼라데아 란시폴리아 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>긴 잎 가장자리가 말리면 물과 습도부터 확인하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-rattle",
+      "group": "식물 도감",
+      "title": "칼라데아 란시폴리아 키우기",
+      "img": "assets/photos/rattle.webp",
+      "text": "란시폴리아, 방울뱀식물 표면이 마르기 시작할 때 직사광을 피한 밝은 곳 물주기 세심한 관리 습도 선호 관리 물 주기 전 변화 확인 Goeppertia insignis · 밤에 잎이 서는 현상과 낮에도 계속 말리는 현상을 구분하세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "마란타",
+    "id": "maranta",
+    "latin": "Maranta leuconeura",
+    "level": "세심한 관리",
+    "shade": false,
+    "dry": false,
+    "alias": "기도식물",
+    "light": "직사광을 피한 밝은 곳",
+    "water": "표면이 마르기 시작할 때",
+    "tip": "옆으로 자라는 줄기가 화분 밖으로 늘어질 공간을 주세요.",
+    "feed": "<section class=\"feeding\"><small>농사로 원문 기준</small><h2>마란타 비료 관리</h2><p>비료를 보통 요구함(가을에 수용성비료를 2주에 한번 줌)</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=16038&menuId=PS00376\">시비 기준 · 농촌진흥청 농사로 ↗</a></section><section class=\"ng\"><small>농촌진흥청 · 농사로</small><h2>마란타 류코뉴라 재배 정보</h2><dl><dt>잘 자라는 온도</dt><dd>16~20℃</dd><dt>겨울 최저 온도</dt><dd>13℃ 이상</dd><dt>습도</dt><dd>40 ~ 70%</dd><dt>필요한 빛의 양</dt><dd>중간 광도(800~1,500 Lux),높은 광도(1,500~10,000 Lux)</dd><dt>성장 속도</dt><dd>빠름</dd></dl><details open class=seasonWater><summary>계절별 물 주기</summary><dl><dt>봄</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>여름</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>가을</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>겨울</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd></dl></details><details><summary>번식과 생장 특성</summary><dl><dt>원산지</dt><dd>중앙 아메리카, 브라질</dd><dt>생육형태</dt><dd>풀모양</dd><dt>생장높이(cm)</dt><dd>25</dd><dt>생장너비(cm)</dt><dd>25</dd><dt>번식방법</dt><dd>분주,기타</dd><dt>번식시기</dt><dd>여름</dd><dt>토양</dt><dd>산성, 중성, 알칼리 / 양질토, 모래 / 건조한 토양</dd><dt>병충해</dt><dd>응애,깍지벌레,온실가루이</dd></dl></details><a href=\"https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=16038&menuId=PS00376\" target=\"_blank\" rel=\"noopener\">농사로 원문 보기 ↗</a></section>",
+    "_search": {
+      "key": "plant-maranta",
+      "group": "식물 도감",
+      "title": "마란타 키우기",
+      "img": "assets/photos/maranta.webp",
+      "text": "기도식물 표면이 마르기 시작할 때 직사광을 피한 밝은 곳 물주기 세심한 관리 습도 선호 관리 물 주기 전 변화 확인 Maranta leuconeura · 옆으로 자라는 줄기가 화분 밖으로 늘어질 공간을 주세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "스트로만테 트리오스타",
+    "id": "triostar",
+    "latin": "Stromanthe thalia 'Triostar'",
+    "level": "세심한 관리",
+    "shade": false,
+    "dry": false,
+    "alias": "트리오스타, 스트로만데",
+    "light": "직사광을 피한 밝은 곳",
+    "water": "표면이 마르기 시작할 때",
+    "tip": "크림색 잎 부분은 강한 햇빛에 타기 쉬워요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>스트로만테 트리오스타 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>흰색과 분홍색 부분은 원래 무늬예요. 잎끝 마름에 바로 비료를 더하지 마세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-triostar",
+      "group": "식물 도감",
+      "title": "스트로만테 트리오스타 키우기",
+      "img": "assets/photos/triostar.webp",
+      "text": "트리오스타, 스트로만데 표면이 마르기 시작할 때 직사광을 피한 밝은 곳 물주기 세심한 관리 습도 선호 관리 물 주기 전 변화 확인 Stromanthe thalia 'Triostar' · 크림색 잎 부분은 강한 햇빛에 타기 쉬워요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "피토니아",
+    "id": "fittonia",
+    "latin": "Fittonia albivenis",
+    "level": "세심한 관리",
+    "shade": false,
+    "dry": false,
+    "alias": "핏토니아, 휘토니아",
+    "light": "직사광을 피한 밝은 곳",
+    "water": "표면이 마르기 시작할 때",
+    "tip": "작은 화분에서는 흙이 빠르게 마르니 잎이 처지기 전에 확인하세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>피토니아 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>축 처졌다면 흙이 말랐는지 먼저 보고 회복한 뒤 시비를 판단하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-fittonia",
+      "group": "식물 도감",
+      "title": "피토니아 키우기",
+      "img": "assets/photos/fittonia.webp",
+      "text": "핏토니아, 휘토니아 표면이 마르기 시작할 때 직사광을 피한 밝은 곳 물주기 세심한 관리 습도 선호 관리 물 주기 전 변화 확인 Fittonia albivenis · 작은 화분에서는 흙이 빠르게 마르니 잎이 처지기 전에 확인하세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "필레아 페페로미오이데스",
+    "id": "pilea",
+    "latin": "Pilea peperomioides",
+    "level": "보통",
+    "shade": false,
+    "dry": false,
+    "alias": "필레아, 동전풀 필레아",
+    "light": "밝은 간접광",
+    "water": "겉흙이 마르면",
+    "tip": "곁에서 나온 아기 포기는 뿌리가 충분히 생긴 뒤 나누세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>필레아 페페로미오이데스 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>새 자구가 생기더라도 모주와 같은 양의 비료를 작은 화분에 주지 마세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-pilea",
+      "group": "식물 도감",
+      "title": "필레아 페페로미오이데스 키우기",
+      "img": "assets/photos/pilea.webp",
+      "text": "필레아, 동전풀 필레아 겉흙이 마르면 밝은 간접광 물주기 보통 관엽 관리 물 주기 전 변화 확인 Pilea peperomioides · 곁에서 나온 아기 포기는 뿌리가 충분히 생긴 뒤 나누세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "청페페",
+    "id": "peperomia",
+    "latin": "Peperomia obtusifolia",
+    "level": "보통",
+    "shade": false,
+    "dry": true,
+    "alias": "페페로미아 옵투시폴리아",
+    "light": "밝은 간접광",
+    "water": "흙이 상당 부분 마른 뒤",
+    "tip": "두꺼운 잎이 물을 저장하므로 흙이 젖어 있으면 기다리세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>청페페 비료 관리</h2><p>페페로미아류는 새잎이 올라오는 동안 묽은 액비를 가끔 주면 돼요.</p><p>도톰한 잎이 물러지면 배수부터 확인하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://hgic.clemson.edu/factsheet/peperomia-peperomia-spp-indoor-plant-care-and-growing-guide/\">시비 기준 · hgic.clemson.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-peperomia",
+      "group": "식물 도감",
+      "title": "청페페 키우기",
+      "img": "assets/photos/peperomia.webp",
+      "text": "페페로미아 옵투시폴리아 흙이 상당 부분 마른 뒤 밝은 간접광 물주기 보통 건조에 적응 관리 물 주기 전 변화 확인 Peperomia obtusifolia · 두꺼운 잎이 물을 저장하므로 흙이 젖어 있으면 기다리세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "수박페페",
+    "id": "melon",
+    "latin": "Peperomia argyraea",
+    "level": "보통",
+    "shade": false,
+    "dry": true,
+    "alias": "수박페페로미아",
+    "light": "밝은 간접광",
+    "water": "흙이 상당 부분 마른 뒤",
+    "tip": "잎자루가 약하니 옮길 때 화분 몸체를 잡으세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>수박페페 비료 관리</h2><p>페페로미아류는 새잎이 올라오는 동안 묽은 액비를 가끔 주면 돼요.</p><p>수박 줄무늬의 은색은 정상입니다. 가운데에서 새잎이 자라는지 확인하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://hgic.clemson.edu/factsheet/peperomia-peperomia-spp-indoor-plant-care-and-growing-guide/\">시비 기준 · hgic.clemson.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-melon",
+      "group": "식물 도감",
+      "title": "수박페페 키우기",
+      "img": "assets/photos/melon.webp",
+      "text": "수박페페로미아 흙이 상당 부분 마른 뒤 밝은 간접광 물주기 보통 건조에 적응 관리 물 주기 전 변화 확인 Peperomia argyraea · 잎자루가 약하니 옮길 때 화분 몸체를 잡으세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "주름페페",
+    "id": "wrinkle",
+    "latin": "Peperomia caperata",
+    "level": "보통",
+    "shade": false,
+    "dry": true,
+    "alias": "페페로미아 카페라타",
+    "light": "밝은 간접광",
+    "water": "흙이 상당 부분 마른 뒤",
+    "tip": "주름진 잎 사이에 물이 고이지 않게 흙에 직접 주세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>주름페페 비료 관리</h2><p>페페로미아류는 새잎이 올라오는 동안 묽은 액비를 가끔 주면 돼요.</p><p>주름진 잎 표면은 고유한 특징이에요. 새 잎자루를 확인하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://hgic.clemson.edu/factsheet/peperomia-peperomia-spp-indoor-plant-care-and-growing-guide/\">시비 기준 · hgic.clemson.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-wrinkle",
+      "group": "식물 도감",
+      "title": "주름페페 키우기",
+      "img": "assets/photos/wrinkle.webp",
+      "text": "페페로미아 카페라타 흙이 상당 부분 마른 뒤 밝은 간접광 물주기 보통 건조에 적응 관리 물 주기 전 변화 확인 Peperomia caperata · 주름진 잎 사이에 물이 고이지 않게 흙에 직접 주세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "호야",
+    "id": "hoya",
+    "latin": "Hoya carnosa",
+    "level": "보통",
+    "shade": false,
+    "dry": true,
+    "alias": "왁스플랜트, 호야 카르노사",
+    "light": "밝은 간접광",
+    "water": "흙이 상당 부분 마른 뒤",
+    "tip": "꽃이 진 뒤 짧은 꽃자루는 다음 개화를 위해 남겨 주세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>호야 비료 관리</h2><p>호야 카르노사의 삼색 무늬 계통은 생장기에 다목적 수용성 비료를 표시 농도의 절반으로 월 1회 주는 예가 있어요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://planttalk.colostate.edu/topics/houseplants/1344-tri-color-wax-plant-hoya-carnosa/\">시비 기준 · planttalk.colostate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-hoya",
+      "group": "식물 도감",
+      "title": "호야 키우기",
+      "img": "assets/photos/hoya.webp",
+      "text": "왁스플랜트, 호야 카르노사 흙이 상당 부분 마른 뒤 밝은 간접광 물주기 보통 건조에 적응 관리 물 주기 전 변화 확인 Hoya carnosa · 꽃이 진 뒤 짧은 꽃자루는 다음 개화를 위해 남겨 주세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "하트호야",
+    "id": "hoyakerrii",
+    "latin": "Hoya kerrii",
+    "level": "보통",
+    "shade": false,
+    "dry": true,
+    "alias": "러브호야",
+    "light": "밝은 간접광",
+    "water": "흙이 상당 부분 마른 뒤",
+    "tip": "잎 한 장만 심은 경우 줄기 마디가 없으면 덩굴로 자라기 어려워요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>하트호야 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>마디 없는 하트 잎 한 장만 심었다면 비료로 새 덩굴을 유도하기 어려워요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-hoyakerrii",
+      "group": "식물 도감",
+      "title": "하트호야 키우기",
+      "img": "assets/photos/hoyakerrii.webp",
+      "text": "러브호야 흙이 상당 부분 마른 뒤 밝은 간접광 물주기 보통 건조에 적응 관리 물 주기 전 변화 확인 Hoya kerrii · 잎 한 장만 심은 경우 줄기 마디가 없으면 덩굴로 자라기 어려워요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "아이비",
+    "id": "ivy",
+    "latin": "Hedera helix",
+    "level": "쉬움",
+    "shade": false,
+    "dry": false,
+    "alias": "잉글리시 아이비, 서양송악",
+    "light": "밝은 간접광",
+    "water": "겉흙이 마르면",
+    "tip": "고온 건조한 자리에서 잎 뒷면에 응애가 생기지 않는지 확인하세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>아이비 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>새 덩굴 끝과 마디 간격을 보고 빛이 부족하지 않은지 먼저 확인하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-ivy",
+      "group": "식물 도감",
+      "title": "아이비 키우기",
+      "img": "assets/photos/ivy.webp",
+      "text": "잉글리시 아이비, 서양송악 겉흙이 마르면 밝은 간접광 물주기 쉬움 덩굴 관리 물 주기 전 변화 확인 Hedera helix · 고온 건조한 자리에서 잎 뒷면에 응애가 생기지 않는지 확인하세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "디시디아",
+    "id": "dischidia",
+    "latin": "Dischidia nummularia",
+    "level": "보통",
+    "shade": false,
+    "dry": true,
+    "alias": "디스키디아, 버튼 디시디아",
+    "light": "밝은 간접광",
+    "water": "흙이 상당 부분 마른 뒤",
+    "tip": "걸이 화분에서 물을 준 뒤 덮개 안에 남은 물을 빼세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>디시디아 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>나무껍질 위에 붙여 키운다면 일반 흙 화분 기준을 그대로 적용하지 마세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-dischidia",
+      "group": "식물 도감",
+      "title": "디시디아 키우기",
+      "img": "assets/photos/dischidia.webp",
+      "text": "디스키디아, 버튼 디시디아 흙이 상당 부분 마른 뒤 밝은 간접광 물주기 보통 건조에 적응 관리 물 주기 전 변화 확인 Dischidia nummularia · 걸이 화분에서 물을 준 뒤 덮개 안에 남은 물을 빼세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "달개비 제브리나",
+    "id": "tradescantia",
+    "latin": "Tradescantia zebrina",
+    "level": "쉬움",
+    "shade": false,
+    "dry": false,
+    "alias": "제브리나 달개비, 자주달개비 제브리나",
+    "light": "밝은 간접광",
+    "water": "겉흙이 마르면",
+    "tip": "아래쪽 잎이 드물어지면 줄기 끝을 잘라 다시 뿌리내려 보세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>달개비 제브리나 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>보라색이 연해지고 줄기가 길어지면 채광부터 확인해요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-tradescantia",
+      "group": "식물 도감",
+      "title": "달개비 제브리나 키우기",
+      "img": "assets/photos/tradescantia.webp",
+      "text": "제브리나 달개비, 자주달개비 제브리나 겉흙이 마르면 밝은 간접광 물주기 쉬움 덩굴 관리 물 주기 전 변화 확인 Tradescantia zebrina · 아래쪽 잎이 드물어지면 줄기 끝을 잘라 다시 뿌리내려 보세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "러브체인",
+    "id": "string",
+    "latin": "Ceropegia woodii",
+    "level": "보통",
+    "shade": false,
+    "dry": true,
+    "alias": "하트줄, 세로페기아",
+    "light": "밝은 간접광",
+    "water": "화분 속 흙이 완전히 마르면",
+    "tip": "가는 줄기가 서로 엉키기 전에 방향을 나눠 늘어뜨리세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>러브체인 비료 관리</h2><p>다육류는 봄·여름 실제로 자랄 때 다육식물용 비료를 표시 농도의 ¼~½로 묽게 사용해요. 생장이 멈추면 보류하세요.</p><p>하트 모양 잎 사이가 길어진다면 빛부터 점검해요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/how-to/growing-succulents-indoors\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-string",
+      "group": "식물 도감",
+      "title": "러브체인 키우기",
+      "img": "assets/photos/string.webp",
+      "text": "하트줄, 세로페기아 화분 속 흙이 완전히 마르면 밝은 간접광 물주기 보통 건조에 적응 관리 물 주기 전 변화 확인 Ceropegia woodii · 가는 줄기가 서로 엉키기 전에 방향을 나눠 늘어뜨리세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "보스턴고사리",
+    "id": "boston",
+    "latin": "Nephrolepis exaltata",
+    "level": "세심한 관리",
+    "shade": false,
+    "dry": false,
+    "alias": "보스톤고사리",
+    "light": "직사광을 피한 밝은 곳",
+    "water": "표면이 마르기 시작하면, 뿌리가 마르기 전에",
+    "tip": "늘어진 잎 아래의 마른 소엽을 주기적으로 치우세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>보스턴고사리 비료 관리</h2><p>고사리류는 활발히 자라는 동안 실내용 액비를 표시 농도의 절반으로 희석하고 겨울에 생장이 느려지면 쉬세요.</p><p>길게 늘어진 잎 끝이 갈변하면 비료를 추가하기 전에 흙의 염류를 점검하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://homegarden.cahnr.uconn.edu/factsheets/growing-indoor-ferns/\">시비 기준 · homegarden.cahnr.uconn.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-boston",
+      "group": "식물 도감",
+      "title": "보스턴고사리 키우기",
+      "img": "assets/photos/boston.webp",
+      "text": "보스톤고사리 표면이 마르기 시작하면, 뿌리가 마르기 전에 직사광을 피한 밝은 곳 물주기 세심한 관리 습도 선호 관리 물 주기 전 변화 확인 Nephrolepis exaltata · 늘어진 잎 아래의 마른 소엽을 주기적으로 치우세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "아비스고사리",
+    "id": "asplenium",
+    "latin": "Asplenium nidus",
+    "level": "세심한 관리",
+    "shade": false,
+    "dry": false,
+    "alias": "새둥지고사리, 아스플레니움",
+    "light": "직사광을 피한 밝은 곳",
+    "water": "표면이 마르기 시작할 때",
+    "tip": "중앙의 말린 새잎을 피해 화분 가장자리로 물을 주세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>아비스고사리 비료 관리</h2><p>고사리류는 활발히 자라는 동안 실내용 액비를 표시 농도의 절반으로 희석하고 겨울에 생장이 느려지면 쉬세요.</p><p>중심부 새잎에 액비가 고이지 않게 흙 쪽으로 주세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://homegarden.cahnr.uconn.edu/factsheets/growing-indoor-ferns/\">시비 기준 · homegarden.cahnr.uconn.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-asplenium",
+      "group": "식물 도감",
+      "title": "아비스고사리 키우기",
+      "img": "assets/photos/asplenium.webp",
+      "text": "새둥지고사리, 아스플레니움 표면이 마르기 시작할 때 직사광을 피한 밝은 곳 물주기 세심한 관리 습도 선호 관리 물 주기 전 변화 확인 Asplenium nidus · 중앙의 말린 새잎을 피해 화분 가장자리로 물을 주세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "아디안텀",
+    "id": "maiden",
+    "latin": "Adiantum raddianum",
+    "level": "세심한 관리",
+    "shade": false,
+    "dry": false,
+    "alias": "공작고사리 아디안텀",
+    "light": "직사광을 피한 밝은 곳",
+    "water": "흙이 마르지 않도록 촉촉하게 유지해요",
+    "tip": "가느다란 잎이 마르기 쉬워 속흙이 완전히 마르지 않게 하세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>아디안텀 비료 관리</h2><p>고사리류는 활발히 자라는 동안 실내용 액비를 표시 농도의 절반으로 희석하고 겨울에 생장이 느려지면 쉬세요.</p><p>가느다란 잎이 말랐다면 먼저 흙의 수분을 회복시켜 주세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://homegarden.cahnr.uconn.edu/factsheets/growing-indoor-ferns/\">시비 기준 · homegarden.cahnr.uconn.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-maiden",
+      "group": "식물 도감",
+      "title": "아디안텀 키우기",
+      "img": "assets/photos/maiden.webp",
+      "text": "공작고사리 아디안텀 흙이 마르지 않도록 촉촉하게 유지해요 직사광을 피한 밝은 곳 물주기 세심한 관리 습도 선호 관리 물 주기 전 변화 확인 Adiantum raddianum · 가느다란 잎이 마르기 쉬워 속흙이 완전히 마르지 않게 하세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "박쥐란",
+    "id": "stag",
+    "latin": "Platycerium bifurcatum",
+    "level": "세심한 관리",
+    "shade": false,
+    "dry": false,
+    "alias": "박쥐난",
+    "light": "통풍되는 밝은 간접광",
+    "water": "바크나 수태가 거의 마르면",
+    "tip": "갈색으로 변한 방패잎은 뿌리를 보호하니 그대로 두세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>박쥐란 비료 관리</h2><p>고사리류는 활발히 자라는 동안 실내용 액비를 표시 농도의 절반으로 희석하고 겨울에 생장이 느려지면 쉬세요.</p><p>나무판에 붙인 경우 화분 기준을 그대로 적용하지 마세요. 갈색 방패잎은 떼지 마세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://homegarden.cahnr.uconn.edu/factsheets/growing-indoor-ferns/\">시비 기준 · homegarden.cahnr.uconn.edu ↗</a></section><section class=\"ng\"><small>농촌진흥청 · 농사로</small><h2>박쥐란 재배 정보</h2><dl><dt>잘 자라는 온도</dt><dd>16~20℃</dd><dt>겨울 최저 온도</dt><dd>13℃ 이상</dd><dt>습도</dt><dd>40 ~ 70%</dd><dt>필요한 빛의 양</dt><dd>중간 광도(800~1,500 Lux),높은 광도(1,500~10,000 Lux)</dd><dt>성장 속도</dt><dd>보통</dd></dl><details open class=seasonWater><summary>계절별 물 주기</summary><dl><dt>봄</dt><dd>흙을 촉촉하게 유지함(물에 잠기지 않도록 주의)</dd><dt>여름</dt><dd>흙을 촉촉하게 유지함(물에 잠기지 않도록 주의)</dd><dt>가을</dt><dd>흙을 촉촉하게 유지함(물에 잠기지 않도록 주의)</dd><dt>겨울</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd></dl></details><details><summary>번식과 생장 특성</summary><dl><dt>원산지</dt><dd>오스트레일리아</dd><dt>생육형태</dt><dd>풀모양</dd><dt>생장높이(cm)</dt><dd>30</dd><dt>생장너비(cm)</dt><dd>30</dd><dt>번식방법</dt><dd>파종,분주</dd><dt>병충해</dt><dd>응애</dd></dl></details><p>비료 · 비료를 보통 요구함</p><a href=\"https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=18659&menuId=PS00376\" target=\"_blank\" rel=\"noopener\">농사로 원문 보기 ↗</a></section>",
+    "_search": {
+      "key": "plant-stag",
+      "group": "식물 도감",
+      "title": "박쥐란 키우기",
+      "img": "assets/photos/stag.webp",
+      "text": "박쥐난 바크나 수태가 거의 마르면 통풍되는 밝은 간접광 물주기 세심한 관리 착생식물 관리 물 주기 전 변화 확인 Platycerium bifurcatum · 갈색으로 변한 방패잎은 뿌리를 보호하니 그대로 두세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "블루스타고사리",
+    "id": "bluefern",
+    "latin": "Phlebodium aureum",
+    "level": "세심한 관리",
+    "shade": false,
+    "dry": false,
+    "alias": "블루스타 펀",
+    "light": "직사광을 피한 밝은 곳",
+    "water": "표면이 마르기 시작할 때",
+    "tip": "푸른빛을 내는 잎 표면을 세게 닦지 마세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>블루스타고사리 비료 관리</h2><p>고사리류는 활발히 자라는 동안 실내용 액비를 표시 농도의 절반으로 희석하고 겨울에 생장이 느려지면 쉬세요.</p><p>뿌리줄기의 솜털을 이상 증상으로 보지 말고 새 잎이 펴지는지 확인해요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://homegarden.cahnr.uconn.edu/factsheets/growing-indoor-ferns/\">시비 기준 · homegarden.cahnr.uconn.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-bluefern",
+      "group": "식물 도감",
+      "title": "블루스타고사리 키우기",
+      "img": "assets/photos/bluefern.webp",
+      "text": "블루스타 펀 표면이 마르기 시작할 때 직사광을 피한 밝은 곳 물주기 세심한 관리 습도 선호 관리 물 주기 전 변화 확인 Phlebodium aureum · 푸른빛을 내는 잎 표면을 세게 닦지 마세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "아스파라거스 나누스",
+    "id": "asparagus",
+    "latin": "Asparagus setaceus",
+    "level": "보통",
+    "shade": false,
+    "dry": false,
+    "alias": "아스파라거스 플루모수스",
+    "light": "밝은 간접광",
+    "water": "겉흙이 마르면",
+    "tip": "가는 가지가 엉키지 않게 넓은 공간에서 키우세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>아스파라거스 나누스 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>이름과 달리 고사리와 다른 식물이에요. 새 줄기가 나오는 시기를 살펴요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-asparagus",
+      "group": "식물 도감",
+      "title": "아스파라거스 나누스 키우기",
+      "img": "assets/photos/asparagus.webp",
+      "text": "아스파라거스 플루모수스 겉흙이 마르면 밝은 간접광 물주기 보통 관엽 관리 물 주기 전 변화 확인 Asparagus setaceus · 가는 가지가 엉키지 않게 넓은 공간에서 키우세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "베고니아 마큘라타",
+    "id": "begonia",
+    "latin": "Begonia maculata",
+    "level": "보통",
+    "shade": false,
+    "dry": false,
+    "alias": "물방울베고니아, 마쿨라타",
+    "light": "밝은 간접광",
+    "water": "겉흙이 마르면",
+    "tip": "흰 점무늬는 정상이에요. 점 사이에 새로 생기는 갈색 반점을 확인하세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>베고니아 마큘라타 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>흰 반점은 자연스러운 무늬예요. 지지대를 따라 새 마디가 늘어나는지 보세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-begonia",
+      "group": "식물 도감",
+      "title": "베고니아 마큘라타 키우기",
+      "img": "assets/photos/begonia.webp",
+      "text": "물방울베고니아, 마쿨라타 겉흙이 마르면 밝은 간접광 물주기 보통 관엽 관리 물 주기 전 변화 확인 Begonia maculata · 흰 점무늬는 정상이에요. 점 사이에 새로 생기는 갈색 반점을 확인하세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "렉스베고니아",
+    "id": "rex",
+    "latin": "Begonia rex",
+    "level": "세심한 관리",
+    "shade": false,
+    "dry": false,
+    "alias": "렉스 베고니아",
+    "light": "직사광을 피한 밝은 곳",
+    "water": "표면이 마르기 시작할 때",
+    "tip": "잎이 겹치지 않게 간격을 두고 흙 쪽으로 물을 주세요.",
+    "feed": "<section class=\"feeding\"><small>농사로 원문 기준</small><h2>렉스베고니아 비료 관리</h2><p>비료를 보통 요구함(봄과 가을에 수용성비료를 2주에 한번 줌)</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=14920&menuId=PS00376\">시비 기준 · 농촌진흥청 농사로 ↗</a></section><section class=\"ng\"><small>농촌진흥청 · 농사로</small><h2>렉스베고니아 재배 정보</h2><dl><dt>잘 자라는 온도</dt><dd>16~20℃</dd><dt>겨울 최저 온도</dt><dd>13℃ 이상</dd><dt>습도</dt><dd>40 ~ 70%</dd><dt>필요한 빛의 양</dt><dd>중간 광도(800~1,500 Lux),높은 광도(1,500~10,000 Lux)</dd><dt>성장 속도</dt><dd>보통</dd></dl><details open class=seasonWater><summary>계절별 물 주기</summary><dl><dt>봄</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>여름</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>가을</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>겨울</dt><dd>화분 흙 대부분 말랐을때 충분히 관수함</dd></dl></details><details><summary>번식과 생장 특성</summary><dl><dt>원산지</dt><dd>동남아시아</dd><dt>생육형태</dt><dd>풀모양</dd><dt>생장높이(cm)</dt><dd>40</dd><dt>생장너비(cm)</dt><dd>40</dd><dt>꽃색</dt><dd>분홍색,흰색</dd><dt>번식방법</dt><dd>삽목</dd><dt>번식시기</dt><dd>봄, 여름</dd><dt>토양</dt><dd>중성 / 양질토, 모래</dd><dt>병충해</dt><dd>진딧물,응애,깍지벌레,온실가루이</dd></dl></details><a href=\"https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=14920&menuId=PS00376\" target=\"_blank\" rel=\"noopener\">농사로 원문 보기 ↗</a></section>",
+    "_search": {
+      "key": "plant-rex",
+      "group": "식물 도감",
+      "title": "렉스베고니아 키우기",
+      "img": "assets/photos/rex.webp",
+      "text": "렉스 베고니아 표면이 마르기 시작할 때 직사광을 피한 밝은 곳 물주기 세심한 관리 습도 선호 관리 물 주기 전 변화 확인 Begonia rex · 잎이 겹치지 않게 간격을 두고 흙 쪽으로 물을 주세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "아프리칸바이올렛",
+    "id": "violet",
+    "latin": "Streptocarpus ionanthus",
+    "level": "보통",
+    "shade": false,
+    "dry": false,
+    "alias": "세인트폴리아, 아프리카제비꽃",
+    "light": "밝은 간접광",
+    "water": "겉흙이 마르기 시작할 때",
+    "tip": "털이 있는 잎에 찬물이 튀지 않게 하세요.",
+    "feed": "",
+    "_search": {
+      "key": "plant-violet",
+      "group": "식물 도감",
+      "title": "아프리칸바이올렛 키우기",
+      "img": "assets/photos/violet.webp",
+      "text": "세인트폴리아, 아프리카제비꽃 겉흙이 마르기 시작할 때 밝은 간접광 물주기 보통 꽃과 포엽 관리 물 주기 전 변화 확인 Streptocarpus ionanthus · 털이 있는 잎에 찬물이 튀지 않게 하세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "호접란",
+    "id": "orchid",
+    "latin": "Phalaenopsis spp.",
+    "level": "세심한 관리",
+    "shade": false,
+    "dry": false,
+    "alias": "팔레놉시스, 호접난",
+    "light": "통풍되는 밝은 간접광",
+    "water": "바크나 수태가 거의 마르면",
+    "tip": "투명 화분 안 뿌리 색과 바크의 습기를 함께 확인하세요.",
+    "feed": "<section class=\"feeding\"><small>식물별 기준</small><h2>호접란 비료 관리</h2><p>생장하거나 꽃이 피는 동안 물을 3~4번 줄 때마다 한 번씩 난 전용 비료를 제품 지침에 맞춰 사용해요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://extension.umd.edu/resource/care-phalaenopsis-orchids-moth-orchids\">시비 기준 · extension.umd.edu ↗</a></section><section class=\"ng\"><small>농촌진흥청 · 농사로</small><h2>팔레놉시스(호접란) 재배 정보</h2><dl><dt>잘 자라는 온도</dt><dd>21~25℃</dd><dt>겨울 최저 온도</dt><dd>13℃ 이상</dd><dt>습도</dt><dd>40 ~ 70%</dd><dt>필요한 빛의 양</dt><dd>중간 광도(800~1,500 Lux),높은 광도(1,500~10,000 Lux)</dd><dt>성장 속도</dt><dd>느림</dd></dl><details open class=seasonWater><summary>계절별 물 주기</summary><dl><dt>봄</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>여름</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>가을</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>겨울</dt><dd>화분 흙 대부분 말랐을때 충분히 관수함</dd></dl></details><details><summary>번식과 생장 특성</summary><dl><dt>원산지</dt><dd>동남아시아</dd><dt>생육형태</dt><dd>로제트형, 다육형</dd><dt>생장높이(cm)</dt><dd>30</dd><dt>생장너비(cm)</dt><dd>20</dd><dt>꽃색</dt><dd>분홍색,오렌지색,노랑색,흰색,혼합색</dd><dt>번식방법</dt><dd>기타</dd><dt>병충해</dt><dd>깍지벌레</dd></dl></details><p>비료 · 비료를 보통 요구함</p><a href=\"https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=13245&menuId=PS00376\" target=\"_blank\" rel=\"noopener\">농사로 원문 보기 ↗</a></section>",
+    "_search": {
+      "key": "plant-orchid",
+      "group": "식물 도감",
+      "title": "호접란 키우기",
+      "img": "assets/photos/orchid.webp",
+      "text": "팔레놉시스, 호접난 바크나 수태가 거의 마르면 통풍되는 밝은 간접광 물주기 세심한 관리 착생식물 관리 물 주기 전 변화 확인 Phalaenopsis spp. · 투명 화분 안 뿌리 색과 바크의 습기를 함께 확인하세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "덴드로비움 노빌레",
+    "id": "dendro",
+    "latin": "Dendrobium nobile",
+    "level": "세심한 관리",
+    "shade": false,
+    "dry": false,
+    "alias": "노빌레 석곡",
+    "light": "통풍되는 밝은 간접광",
+    "water": "바크나 수태가 거의 마르면",
+    "tip": "새 줄기 성장이 끝난 뒤에는 서늘한 휴식기 관리가 필요해요.",
+    "feed": "<section class=\"feeding\"><small>식물별 기준</small><h2>덴드로비움 노빌레 비료 관리</h2><p>새 줄기가 자라는 동안 난 전용 비료를 사용하고, 노빌레 계통은 꽃눈 형성을 위해 가을에 시비를 줄여요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://www.aos.org/orchid-care/care-sheets/dendrobium-general-culture-sheet\">시비 기준 · www.aos.org ↗</a></section>",
+    "_search": {
+      "key": "plant-dendro",
+      "group": "식물 도감",
+      "title": "덴드로비움 노빌레 키우기",
+      "img": "assets/photos/dendro.webp",
+      "text": "노빌레 석곡 바크나 수태가 거의 마르면 통풍되는 밝은 간접광 물주기 세심한 관리 착생식물 관리 물 주기 전 변화 확인 Dendrobium nobile · 새 줄기 성장이 끝난 뒤에는 서늘한 휴식기 관리가 필요해요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "구즈마니아",
+    "id": "guzmania",
+    "latin": "Guzmania lingulata",
+    "level": "보통",
+    "shade": false,
+    "dry": false,
+    "alias": "구즈매니아",
+    "light": "밝은 간접광",
+    "water": "뿌리 쪽은 조금씩, 잎 중앙에 고인 물은 자주 갈아 주세요",
+    "tip": "잎 중앙의 물은 자주 갈아 주고 꽃이 진 뒤 자구를 살펴보세요.",
+    "feed": "<section class=\"feeding\"><small>식물별 기준</small><h2>구즈마니아 비료 관리</h2><p>자라는 시기에 표시 농도의 절반으로 희석한 액비를 가끔 사용해요. 일반 관엽식물처럼 진하게 주지 마세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://plants.ces.ncsu.edu/plants/guzmania/\">시비 기준 · plants.ces.ncsu.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-guzmania",
+      "group": "식물 도감",
+      "title": "구즈마니아 키우기",
+      "img": "assets/photos/guzmania.webp",
+      "text": "구즈매니아 뿌리 쪽은 조금씩, 잎 중앙에 고인 물은 자주 갈아 주세요 밝은 간접광 물주기 보통 꽃과 포엽 관리 물 주기 전 변화 확인 Guzmania lingulata · 잎 중앙의 물은 자주 갈아 주고 꽃이 진 뒤 자구를 살펴보세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "군자란",
+    "id": "clivia",
+    "latin": "Clivia miniata",
+    "level": "보통",
+    "shade": false,
+    "dry": true,
+    "alias": "군자난",
+    "light": "밝은 간접광",
+    "water": "흙이 상당 부분 마른 뒤",
+    "tip": "겨울에는 서늘하게 두고 흙이 천천히 마르면 관수 간격을 늘리세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>군자란 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>꽃대를 기다리는 서늘한 휴식기에는 시비를 쉬세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-clivia",
+      "group": "식물 도감",
+      "title": "군자란 키우기",
+      "img": "assets/photos/clivia.webp",
+      "text": "군자난 흙이 상당 부분 마른 뒤 밝은 간접광 물주기 보통 건조에 적응 관리 물 주기 전 변화 확인 Clivia miniata · 겨울에는 서늘하게 두고 흙이 천천히 마르면 관수 간격을 늘리세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "아라비안자스민",
+    "id": "jasmine",
+    "latin": "Jasminum sambac",
+    "level": "세심한 관리",
+    "shade": false,
+    "dry": false,
+    "alias": "아라비아재스민, 말리화",
+    "light": "일조량이 풍부한 창가나 야외",
+    "water": "겉흙이 마르기 시작하면 속흙의 수분도 확인하세요",
+    "tip": "햇빛이 드는 곳에서 자라게 하고 꽃이 진 뒤 가지를 정리하세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>아라비안자스민 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>향이 약해졌다고 양을 늘리지 말고 빛과 개화 단계를 확인하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-jasmine",
+      "group": "식물 도감",
+      "title": "아라비안자스민 키우기",
+      "img": "assets/photos/jasmine.webp",
+      "text": "아라비아재스민, 말리화 겉흙이 마르기 시작하면 속흙의 수분도 확인하세요 일조량이 풍부한 창가나 야외 물주기 세심한 관리 햇빛 선호 관리 물 주기 전 변화 확인 Jasminum sambac · 햇빛이 드는 곳에서 자라게 하고 꽃이 진 뒤 가지를 정리하세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "치자나무",
+    "id": "gardenia",
+    "latin": "Gardenia jasminoides",
+    "level": "보통",
+    "shade": false,
+    "dry": false,
+    "alias": "치자",
+    "light": "아침 햇빛이 드는 밝은 창가",
+    "water": "겉흙이 마르면",
+    "tip": "산성 배지를 선호하므로 새잎 황화가 보이면 배지 산도를 확인하세요.",
+    "feed": "<section class=\"feeding\"><small>식물별 기준</small><h2>치자나무 비료 관리</h2><p>봄과 여름에는 질소 비율이 높은 액비를 주 1회, 겨울에는 미량원소가 포함된 균형형 비료를 5~6주 간격으로 주는 영국 왕립원예학회 지침이 있어요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://www.rhs.org.uk/plants/gardenia/how-to-grow\">시비 기준 · www.rhs.org.uk ↗</a></section><section class=\"ng\"><small>농촌진흥청 · 농사로</small><h2>치자나무 재배 정보</h2><dl><dt>잘 자라는 온도</dt><dd>21~25℃</dd><dt>겨울 최저 온도</dt><dd>5℃</dd><dt>습도</dt><dd>40 ~ 70%</dd><dt>필요한 빛의 양</dt><dd>중간 광도(800~1,500 Lux),높은 광도(1,500~10,000 Lux)</dd><dt>성장 속도</dt><dd>보통</dd></dl><details open class=seasonWater><summary>계절별 물 주기</summary><dl><dt>봄</dt><dd>화분 흙 대부분 말랐을때 충분히 관수함</dd><dt>여름</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>가을</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>겨울</dt><dd>화분 흙 대부분 말랐을때 충분히 관수함</dd></dl></details><details><summary>번식과 생장 특성</summary><dl><dt>원산지</dt><dd>아시아</dd><dt>생육형태</dt><dd>관목형</dd><dt>생장높이(cm)</dt><dd>100</dd><dt>생장너비(cm)</dt><dd>50</dd><dt>꽃색</dt><dd>노랑색,흰색</dd><dt>열매맺는 계절</dt><dd>가을,겨울</dd><dt>번식방법</dt><dd>삽목</dd><dt>병충해</dt><dd>깍지벌레</dd></dl></details><a href=\"https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=12989&menuId=PS00376\" target=\"_blank\" rel=\"noopener\">농사로 원문 보기 ↗</a></section>",
+    "_search": {
+      "key": "plant-gardenia",
+      "group": "식물 도감",
+      "title": "치자나무 키우기",
+      "img": "assets/photos/gardenia.webp",
+      "text": "치자 겉흙이 마르면 아침 햇빛이 드는 밝은 창가 물주기 보통 밝은 창가 관리 물 주기 전 변화 확인 Gardenia jasminoides · 산성 배지를 선호하므로 새잎 황화가 보이면 배지 산도를 확인하세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "하와이무궁화",
+    "id": "hibiscus",
+    "latin": "Hibiscus rosa-sinensis",
+    "level": "세심한 관리",
+    "shade": false,
+    "dry": false,
+    "alias": "히비스커스",
+    "light": "일조량이 풍부한 창가나 야외",
+    "water": "겉흙이 마르기 시작하면, 뿌리 주변이 마르기 전에",
+    "tip": "꽃봉오리가 달린 시기에는 화분을 자주 옮기지 마세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>하와이무궁화 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>새 가지 끝에 꽃봉오리가 생기는지 관찰하고, 꽃봉오리가 떨어지면 물과 환경 변화부터 살펴요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-hibiscus",
+      "group": "식물 도감",
+      "title": "하와이무궁화 키우기",
+      "img": "assets/photos/hibiscus.webp",
+      "text": "히비스커스 겉흙이 마르기 시작하면, 뿌리 주변이 마르기 전에 일조량이 풍부한 창가나 야외 물주기 세심한 관리 햇빛 선호 관리 물 주기 전 변화 확인 Hibiscus rosa-sinensis · 꽃봉오리가 달린 시기에는 화분을 자주 옮기지 마세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "포인세티아",
+    "id": "poinsettia",
+    "latin": "Euphorbia pulcherrima",
+    "level": "보통",
+    "shade": false,
+    "dry": false,
+    "alias": "홍성목",
+    "light": "아침 햇빛이 드는 밝은 창가",
+    "water": "겉흙이 마르면",
+    "tip": "붉은 포엽이 찬바람에 닿으면 떨어질 수 있어요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>포인세티아 비료 관리</h2><p>새잎이나 줄기가 자랄 때 실내 식물용 수용성 비료를 주세요. 성장이 멈추면 비료도 잠시 쉬세요.</p><p>붉은 포엽은 비료량만으로 만들어지지 않아요. 빛과 밤 길이를 점검하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-fertilize-houseplants\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section><section class=\"ng\"><small>농촌진흥청 · 농사로</small><h2>포인세티아 재배 정보</h2><dl><dt>잘 자라는 온도</dt><dd>21~25℃</dd><dt>겨울 최저 온도</dt><dd>13℃ 이상</dd><dt>습도</dt><dd>40 ~ 70%</dd><dt>필요한 빛의 양</dt><dd>높은 광도(1,500~10,000 Lux)</dd></dl><details open class=seasonWater><summary>계절별 물 주기</summary><dl><dt>봄</dt><dd>흙을 촉촉하게 유지함(물에 잠기지 않도록 주의)</dd><dt>여름</dt><dd>흙을 촉촉하게 유지함(물에 잠기지 않도록 주의)</dd><dt>가을</dt><dd>흙을 촉촉하게 유지함(물에 잠기지 않도록 주의)</dd><dt>겨울</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd></dl></details><details><summary>번식과 생장 특성</summary><dl><dt>원산지</dt><dd>멕시코</dd><dt>생육형태</dt><dd>관목형</dd><dt>생장높이(cm)</dt><dd>100</dd><dt>생장너비(cm)</dt><dd>50</dd><dt>꽃색</dt><dd>분홍색,빨강색,노랑색,흰색,혼합색</dd><dt>번식방법</dt><dd>삽목</dd><dt>병충해</dt><dd>응애,깍지벌레,온실가루이</dd></dl></details><p>비료 · 비료를 보통 요구함</p><a href=\"https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=13214&menuId=PS00376\" target=\"_blank\" rel=\"noopener\">농사로 원문 보기 ↗</a></section>",
+    "_search": {
+      "key": "plant-poinsettia",
+      "group": "식물 도감",
+      "title": "포인세티아 키우기",
+      "img": "assets/photos/poinsettia.webp",
+      "text": "홍성목 겉흙이 마르면 아침 햇빛이 드는 밝은 창가 물주기 보통 밝은 창가 관리 물 주기 전 변화 확인 Euphorbia pulcherrima · 붉은 포엽이 찬바람에 닿으면 떨어질 수 있어요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "칼랑코에",
+    "id": "kalanchoe",
+    "latin": "Kalanchoe blossfeldiana",
+    "level": "보통",
+    "shade": false,
+    "dry": true,
+    "alias": "카랑코에, 칼란코에",
+    "light": "햇빛이 잘 드는 곳에 점진적으로 적응",
+    "water": "속흙까지 마르면 생장 상태에 맞춰 주세요",
+    "tip": "꽃눈을 만들려면 밤에 조명이 계속 닿지 않는 자리가 좋아요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>칼랑코에 비료 관리</h2><p>다육류는 봄·여름 실제로 자랄 때 다육식물용 비료를 표시 농도의 ¼~½로 묽게 사용해요. 생장이 멈추면 보류하세요.</p><p>꽃을 다시 피우려면 비료를 늘리기 전에 밤의 조명부터 확인해요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/how-to/growing-succulents-indoors\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section><section class=\"ng\"><small>농촌진흥청 · 농사로</small><h2>칼랑코에 재배 정보</h2><dl><dt>잘 자라는 온도</dt><dd>16~20℃</dd><dt>겨울 최저 온도</dt><dd>13℃ 이상</dd><dt>습도</dt><dd>40 ~ 70%</dd><dt>필요한 빛의 양</dt><dd>중간 광도(800~1,500 Lux),높은 광도(1,500~10,000 Lux)</dd></dl><details open class=seasonWater><summary>계절별 물 주기</summary><dl><dt>봄</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>여름</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>가을</dt><dd>토양 표면이 말랐을때 충분히 관수함</dd><dt>겨울</dt><dd>화분 흙 대부분 말랐을때 충분히 관수함</dd></dl></details><details><summary>번식과 생장 특성</summary><dl><dt>원산지</dt><dd>마다가스카르</dd><dt>생육형태</dt><dd>풀모양, 다육형</dd><dt>생장높이(cm)</dt><dd>30</dd><dt>생장너비(cm)</dt><dd>25</dd><dt>꽃색</dt><dd>보라색,분홍색,오렌지색,노랑색,흰색</dd><dt>번식방법</dt><dd>삽목</dd><dt>토양</dt><dd>포름알데히드, 자일렌</dd><dt>병충해</dt><dd>응애,깍지벌레</dd></dl></details><p>비료 · 비료를 보통 요구함</p><a href=\"https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=13319&menuId=PS00376\" target=\"_blank\" rel=\"noopener\">농사로 원문 보기 ↗</a></section>",
+    "_search": {
+      "key": "plant-kalanchoe",
+      "group": "식물 도감",
+      "title": "칼랑코에 키우기",
+      "img": "assets/photos/kalanchoe.webp",
+      "text": "카랑코에, 칼란코에 속흙까지 마르면 생장 상태에 맞춰 주세요 햇빛이 잘 드는 곳에 점진적으로 적응 물주기 보통 건조 선호 관리 물 주기 전 변화 확인 Kalanchoe blossfeldiana · 꽃눈을 만들려면 밤에 조명이 계속 닿지 않는 자리가 좋아요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "게발선인장",
+    "id": "schlum",
+    "latin": "Schlumbergera truncata",
+    "level": "보통",
+    "shade": false,
+    "dry": false,
+    "alias": "가재발선인장",
+    "light": "밝은 간접광",
+    "water": "겉흙이 살짝 마르면, 속흙은 촉촉하되 물이 고이지 않게",
+    "tip": "사막 선인장보다 강한 볕에 약해 밝은 간접광을 주세요.",
+    "feed": "",
+    "_search": {
+      "key": "plant-schlum",
+      "group": "식물 도감",
+      "title": "게발선인장 키우기",
+      "img": "assets/photos/schlum.webp",
+      "text": "가재발선인장 겉흙이 살짝 마르면, 속흙은 촉촉하되 물이 고이지 않게 밝은 간접광 물주기 보통 건조에 적응 관리 물 주기 전 변화 확인 Schlumbergera truncata · 사막 선인장보다 강한 볕에 약해 밝은 간접광을 주세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "알로에 베라",
+    "id": "aloe",
+    "latin": "Aloe vera",
+    "level": "보통",
+    "shade": false,
+    "dry": true,
+    "alias": "알로에",
+    "light": "햇빛이 잘 드는 곳에 점진적으로 적응",
+    "water": "속흙까지 마르면 생장 상태에 맞춰 주세요",
+    "tip": "잎 사이에 물을 남기지 말고 자구는 뿌리를 확인한 뒤 나누세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>알로에 베라 비료 관리</h2><p>다육류는 봄·여름 실제로 자랄 때 다육식물용 비료를 표시 농도의 ¼~½로 묽게 사용해요. 생장이 멈추면 보류하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/how-to/growing-succulents-indoors\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-aloe",
+      "group": "식물 도감",
+      "title": "알로에 베라 키우기",
+      "img": "assets/photos/aloe.webp",
+      "text": "알로에 속흙까지 마르면 생장 상태에 맞춰 주세요 햇빛이 잘 드는 곳에 점진적으로 적응 물주기 보통 건조 선호 관리 물 주기 전 변화 확인 Aloe vera · 잎 사이에 물을 남기지 말고 자구는 뿌리를 확인한 뒤 나누세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "염좌",
+    "id": "jade",
+    "latin": "Crassula ovata",
+    "level": "보통",
+    "shade": false,
+    "dry": true,
+    "alias": "돈나무 다육, 옥수",
+    "light": "햇빛이 잘 드는 곳에 점진적으로 적응",
+    "water": "속흙까지 마르면 생장 상태에 맞춰 주세요",
+    "tip": "줄기가 한쪽으로 무거워지면 쓰러지지 않는 화분을 고르세요.",
+    "feed": "<section class=\"feeding\"><small>식물별 기준</small><h2>염좌 비료 관리</h2><p>실내용 액비를 3~4개월마다 한 번 사용해요. 분갈이를 했다면 4개월은 기다렸다가 다시 시작하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://hgic.clemson.edu/factsheet/jade-plant/\">시비 기준 · hgic.clemson.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-jade",
+      "group": "식물 도감",
+      "title": "염좌 키우기",
+      "img": "assets/photos/jade.webp",
+      "text": "돈나무 다육, 옥수 속흙까지 마르면 생장 상태에 맞춰 주세요 햇빛이 잘 드는 곳에 점진적으로 적응 물주기 보통 건조 선호 관리 물 주기 전 변화 확인 Crassula ovata · 줄기가 한쪽으로 무거워지면 쓰러지지 않는 화분을 고르세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "에케베리아 엘레강스",
+    "id": "echeveria",
+    "latin": "Echeveria elegans",
+    "level": "보통",
+    "shade": false,
+    "dry": true,
+    "alias": "엘레강스 다육",
+    "light": "햇빛이 잘 드는 곳에 점진적으로 적응",
+    "water": "속흙까지 마르면 생장 상태에 맞춰 주세요",
+    "tip": "잎 표면의 흰 가루는 보호막이므로 닦지 마세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>에케베리아 엘레강스 비료 관리</h2><p>다육류는 봄·여름 실제로 자랄 때 다육식물용 비료를 표시 농도의 ¼~½로 묽게 사용해요. 생장이 멈추면 보류하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/how-to/growing-succulents-indoors\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-echeveria",
+      "group": "식물 도감",
+      "title": "에케베리아 엘레강스 키우기",
+      "img": "assets/photos/echeveria.webp",
+      "text": "엘레강스 다육 속흙까지 마르면 생장 상태에 맞춰 주세요 햇빛이 잘 드는 곳에 점진적으로 적응 물주기 보통 건조 선호 관리 물 주기 전 변화 확인 Echeveria elegans · 잎 표면의 흰 가루는 보호막이므로 닦지 마세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "십이지권",
+    "id": "haworthia",
+    "latin": "Haworthiopsis attenuata",
+    "level": "보통",
+    "shade": false,
+    "dry": true,
+    "alias": "하월시아, 하워시아",
+    "light": "밝은 간접광",
+    "water": "흙이 마른 뒤 충분히",
+    "tip": "흰 돌기가 규칙적으로 줄지어 있다면 원래 무늬인지 먼저 확인하세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>십이지권 비료 관리</h2><p>다육류는 봄·여름 실제로 자랄 때 다육식물용 비료를 표시 농도의 ¼~½로 묽게 사용해요. 생장이 멈추면 보류하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/how-to/growing-succulents-indoors\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-haworthia",
+      "group": "식물 도감",
+      "title": "십이지권 키우기",
+      "img": "assets/photos/haworthia.webp",
+      "text": "하월시아, 하워시아 흙이 마른 뒤 충분히 밝은 간접광 물주기 보통 건조에 적응 관리 물 주기 전 변화 확인 Haworthiopsis attenuata · 흰 돌기가 규칙적으로 줄지어 있다면 원래 무늬인지 먼저 확인하세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "녹영",
+    "id": "pearl",
+    "latin": "Curio rowleyanus",
+    "level": "보통",
+    "shade": false,
+    "dry": true,
+    "alias": "콩란, 진주목걸이, Senecio rowleyanus",
+    "light": "밝은 간접광",
+    "water": "흙이 상당 부분 마른 뒤",
+    "tip": "화분 윗면에도 빛이 닿아야 줄기 시작점이 성기지 않아요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>녹영 비료 관리</h2><p>다육류는 봄·여름 실제로 자랄 때 다육식물용 비료를 표시 농도의 ¼~½로 묽게 사용해요. 생장이 멈추면 보류하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/how-to/growing-succulents-indoors\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-pearl",
+      "group": "식물 도감",
+      "title": "녹영 키우기",
+      "img": "assets/photos/pearl.webp",
+      "text": "콩란, 진주목걸이, Senecio rowleyanus 흙이 상당 부분 마른 뒤 밝은 간접광 물주기 보통 건조에 적응 관리 물 주기 전 변화 확인 Curio rowleyanus · 화분 윗면에도 빛이 닿아야 줄기 시작점이 성기지 않아요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "청옥",
+    "id": "donkey",
+    "latin": "Sedum morganianum",
+    "level": "보통",
+    "shade": false,
+    "dry": true,
+    "alias": "당나귀꼬리",
+    "light": "햇빛이 잘 드는 곳에 점진적으로 적응",
+    "water": "속흙까지 마르면 생장 상태에 맞춰 주세요",
+    "tip": "잎이 쉽게 떨어지므로 이동을 줄이고 높은 곳에 안정적으로 놓으세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>청옥 비료 관리</h2><p>다육류는 봄·여름 실제로 자랄 때 다육식물용 비료를 표시 농도의 ¼~½로 묽게 사용해요. 생장이 멈추면 보류하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/how-to/growing-succulents-indoors\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-donkey",
+      "group": "식물 도감",
+      "title": "청옥 키우기",
+      "img": "assets/photos/donkey.webp",
+      "text": "당나귀꼬리 속흙까지 마르면 생장 상태에 맞춰 주세요 햇빛이 잘 드는 곳에 점진적으로 적응 물주기 보통 건조 선호 관리 물 주기 전 변화 확인 Sedum morganianum · 잎이 쉽게 떨어지므로 이동을 줄이고 높은 곳에 안정적으로 놓으세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "용설란",
+    "id": "agave",
+    "latin": "Agave americana",
+    "level": "보통",
+    "shade": false,
+    "dry": true,
+    "alias": "아가베 아메리카나",
+    "light": "햇빛이 잘 드는 곳에 점진적으로 적응",
+    "water": "속흙까지 마르면 생장 상태에 맞춰 주세요",
+    "tip": "잎끝 가시가 통로에 닿지 않도록 공간을 넓게 확보하세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>용설란 비료 관리</h2><p>다육류는 봄·여름 실제로 자랄 때 다육식물용 비료를 표시 농도의 ¼~½로 묽게 사용해요. 생장이 멈추면 보류하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/how-to/growing-succulents-indoors\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-agave",
+      "group": "식물 도감",
+      "title": "용설란 키우기",
+      "img": "assets/photos/agave.webp",
+      "text": "아가베 아메리카나 속흙까지 마르면 생장 상태에 맞춰 주세요 햇빛이 잘 드는 곳에 점진적으로 적응 물주기 보통 건조 선호 관리 물 주기 전 변화 확인 Agave americana · 잎끝 가시가 통로에 닿지 않도록 공간을 넓게 확보하세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "금호선인장",
+    "id": "barrel",
+    "latin": "Echinocactus grusonii",
+    "level": "보통",
+    "shade": false,
+    "dry": true,
+    "alias": "금호, 황금통선인장",
+    "light": "햇빛이 잘 드는 곳에 점진적으로 적응",
+    "water": "속흙까지 마르면 생장 상태에 맞춰 주세요",
+    "tip": "겨울철 서늘한 환경에서는 흙이 마른 상태를 더 오래 유지하세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>금호선인장 비료 관리</h2><p>다육류는 봄·여름 실제로 자랄 때 다육식물용 비료를 표시 농도의 ¼~½로 묽게 사용해요. 생장이 멈추면 보류하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/how-to/growing-succulents-indoors\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-barrel",
+      "group": "식물 도감",
+      "title": "금호선인장 키우기",
+      "img": "assets/photos/barrel.webp",
+      "text": "금호, 황금통선인장 속흙까지 마르면 생장 상태에 맞춰 주세요 햇빛이 잘 드는 곳에 점진적으로 적응 물주기 보통 건조 선호 관리 물 주기 전 변화 확인 Echinocactus grusonii · 겨울철 서늘한 환경에서는 흙이 마른 상태를 더 오래 유지하세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "백도선",
+    "id": "bunny",
+    "latin": "Opuntia microdasys",
+    "level": "보통",
+    "shade": false,
+    "dry": true,
+    "alias": "토끼귀선인장",
+    "light": "햇빛이 잘 드는 곳에 점진적으로 적응",
+    "water": "속흙까지 마르면 생장 상태에 맞춰 주세요",
+    "tip": "작은 가시가 피부에 박히기 쉬워 맨손으로 만지지 마세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>백도선 비료 관리</h2><p>다육류는 봄·여름 실제로 자랄 때 다육식물용 비료를 표시 농도의 ¼~½로 묽게 사용해요. 생장이 멈추면 보류하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/how-to/growing-succulents-indoors\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-bunny",
+      "group": "식물 도감",
+      "title": "백도선 키우기",
+      "img": "assets/photos/bunny.webp",
+      "text": "토끼귀선인장 속흙까지 마르면 생장 상태에 맞춰 주세요 햇빛이 잘 드는 곳에 점진적으로 적응 물주기 보통 건조 선호 관리 물 주기 전 변화 확인 Opuntia microdasys · 작은 가시가 피부에 박히기 쉬워 맨손으로 만지지 마세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "꽃기린",
+    "id": "crown",
+    "latin": "Euphorbia milii",
+    "level": "보통",
+    "shade": false,
+    "dry": true,
+    "alias": "가시왕관",
+    "light": "햇빛이 잘 드는 곳에 점진적으로 적응",
+    "water": "속흙까지 마르면 생장 상태에 맞춰 주세요",
+    "tip": "가시와 유액에 주의해 장갑을 끼고 관리하세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>꽃기린 비료 관리</h2><p>다육류는 봄·여름 실제로 자랄 때 다육식물용 비료를 표시 농도의 ¼~½로 묽게 사용해요. 생장이 멈추면 보류하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/how-to/growing-succulents-indoors\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-crown",
+      "group": "식물 도감",
+      "title": "꽃기린 키우기",
+      "img": "assets/photos/crown.webp",
+      "text": "가시왕관 속흙까지 마르면 생장 상태에 맞춰 주세요 햇빛이 잘 드는 곳에 점진적으로 적응 물주기 보통 건조 선호 관리 물 주기 전 변화 확인 Euphorbia milii · 가시와 유액에 주의해 장갑을 끼고 관리하세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "석화",
+    "id": "desert",
+    "latin": "Adenium obesum",
+    "level": "보통",
+    "shade": false,
+    "dry": true,
+    "alias": "사막의장미",
+    "light": "햇빛이 잘 드는 곳에 점진적으로 적응",
+    "water": "속흙까지 마르면 생장 상태에 맞춰 주세요",
+    "tip": "잎이 떨어지는 서늘한 휴식기에는 물 주기를 크게 줄이세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>석화 비료 관리</h2><p>다육류는 봄·여름 실제로 자랄 때 다육식물용 비료를 표시 농도의 ¼~½로 묽게 사용해요. 생장이 멈추면 보류하세요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/how-to/growing-succulents-indoors\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-desert",
+      "group": "식물 도감",
+      "title": "석화 키우기",
+      "img": "assets/photos/desert.webp",
+      "text": "사막의장미 속흙까지 마르면 생장 상태에 맞춰 주세요 햇빛이 잘 드는 곳에 점진적으로 적응 물주기 보통 건조 선호 관리 물 주기 전 변화 확인 Adenium obesum · 잎이 떨어지는 서늘한 휴식기에는 물 주기를 크게 줄이세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "바질",
+    "id": "basil",
+    "latin": "Ocimum basilicum",
+    "level": "세심한 관리",
+    "shade": false,
+    "dry": false,
+    "alias": "스위트바질",
+    "light": "일조량이 풍부한 창가나 야외",
+    "water": "겉흙이 마르기 시작하면 속흙의 수분도 확인하세요",
+    "tip": "잎이 여러 쌍 자라면 마디 바로 위에서 순을 따 곁가지를 유도하세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>바질 비료 관리</h2><p>실내 허브는 초봄부터 여름까지 식용 허브에 쓸 수 있는 균형형 액비를 표시 농도의 ¼~½로 연하게 주세요. 겨울에는 쉬어요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/what-growing-conditions-are-best-indoor-herbs\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-basil",
+      "group": "식물 도감",
+      "title": "바질 키우기",
+      "img": "assets/photos/basil.webp",
+      "text": "스위트바질 겉흙이 마르기 시작하면 속흙의 수분도 확인하세요 일조량이 풍부한 창가나 야외 물주기 세심한 관리 햇빛 선호 관리 물 주기 전 변화 확인 Ocimum basilicum · 잎이 여러 쌍 자라면 마디 바로 위에서 순을 따 곁가지를 유도하세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "스피어민트",
+    "id": "mint",
+    "latin": "Mentha spicata",
+    "level": "세심한 관리",
+    "shade": false,
+    "dry": false,
+    "alias": "스피어민트 허브",
+    "light": "일조량이 풍부한 창가나 야외",
+    "water": "겉흙이 마르기 시작하면 속흙의 수분도 확인하세요",
+    "tip": "땅속줄기가 빠르게 퍼져 단독 화분에서 관리하기 편해요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>스피어민트 비료 관리</h2><p>실내 허브는 초봄부터 여름까지 식용 허브에 쓸 수 있는 균형형 액비를 표시 농도의 ¼~½로 연하게 주세요. 겨울에는 쉬어요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/what-growing-conditions-are-best-indoor-herbs\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-mint",
+      "group": "식물 도감",
+      "title": "스피어민트 키우기",
+      "img": "assets/photos/mint.webp",
+      "text": "스피어민트 허브 겉흙이 마르기 시작하면 속흙의 수분도 확인하세요 일조량이 풍부한 창가나 야외 물주기 세심한 관리 햇빛 선호 관리 물 주기 전 변화 확인 Mentha spicata · 땅속줄기가 빠르게 퍼져 단독 화분에서 관리하기 편해요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "로즈마리",
+    "id": "rosemary",
+    "latin": "Salvia rosmarinus",
+    "level": "세심한 관리",
+    "shade": false,
+    "dry": false,
+    "alias": "로즈메리, Rosmarinus officinalis",
+    "light": "직사광이 충분한 통풍 좋은 곳",
+    "water": "흙 윗부분이 충분히 마르면",
+    "tip": "가지 안쪽이 빽빽하면 가볍게 솎아 바람길을 내세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>로즈마리 비료 관리</h2><p>실내 허브는 초봄부터 여름까지 식용 허브에 쓸 수 있는 균형형 액비를 표시 농도의 ¼~½로 연하게 주세요. 겨울에는 쉬어요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/what-growing-conditions-are-best-indoor-herbs\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-rosemary",
+      "group": "식물 도감",
+      "title": "로즈마리 키우기",
+      "img": "assets/photos/rosemary.webp",
+      "text": "로즈메리, Rosmarinus officinalis 흙 윗부분이 충분히 마르면 직사광이 충분한 통풍 좋은 곳 물주기 세심한 관리 지중해 허브 관리 물 주기 전 변화 확인 Salvia rosmarinus · 가지 안쪽이 빽빽하면 가볍게 솎아 바람길을 내세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "타임",
+    "id": "thyme",
+    "latin": "Thymus vulgaris",
+    "level": "세심한 관리",
+    "shade": false,
+    "dry": false,
+    "alias": "백리향 허브, 커먼타임",
+    "light": "직사광이 충분한 통풍 좋은 곳",
+    "water": "흙 윗부분이 충분히 마르면",
+    "tip": "나무처럼 굳고 잎이 없는 줄기까지 깊이 자르지 마세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>타임 비료 관리</h2><p>실내 허브는 초봄부터 여름까지 식용 허브에 쓸 수 있는 균형형 액비를 표시 농도의 ¼~½로 연하게 주세요. 겨울에는 쉬어요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/what-growing-conditions-are-best-indoor-herbs\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-thyme",
+      "group": "식물 도감",
+      "title": "타임 키우기",
+      "img": "assets/photos/thyme.webp",
+      "text": "백리향 허브, 커먼타임 흙 윗부분이 충분히 마르면 직사광이 충분한 통풍 좋은 곳 물주기 세심한 관리 지중해 허브 관리 물 주기 전 변화 확인 Thymus vulgaris · 나무처럼 굳고 잎이 없는 줄기까지 깊이 자르지 마세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "잉글리시라벤더",
+    "id": "lavender",
+    "latin": "Lavandula angustifolia",
+    "level": "세심한 관리",
+    "shade": false,
+    "dry": false,
+    "alias": "라벤더, 라벤다",
+    "light": "직사광이 충분한 통풍 좋은 곳",
+    "water": "흙 윗부분이 충분히 마르면",
+    "tip": "여름철 고온다습한 실내보다 햇볕과 통풍이 좋은 곳이 적합해요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>잉글리시라벤더 비료 관리</h2><p>실내 허브는 초봄부터 여름까지 식용 허브에 쓸 수 있는 균형형 액비를 표시 농도의 ¼~½로 연하게 주세요. 겨울에는 쉬어요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/what-growing-conditions-are-best-indoor-herbs\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-lavender",
+      "group": "식물 도감",
+      "title": "잉글리시라벤더 키우기",
+      "img": "assets/photos/lavender.webp",
+      "text": "라벤더, 라벤다 흙 윗부분이 충분히 마르면 직사광이 충분한 통풍 좋은 곳 물주기 세심한 관리 지중해 허브 관리 물 주기 전 변화 확인 Lavandula angustifolia · 여름철 고온다습한 실내보다 햇볕과 통풍이 좋은 곳이 적합해요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "오레가노",
+    "id": "oregano",
+    "latin": "Origanum vulgare",
+    "level": "세심한 관리",
+    "shade": false,
+    "dry": false,
+    "alias": "와일드마조람",
+    "light": "직사광이 충분한 통풍 좋은 곳",
+    "water": "흙 윗부분이 충분히 마르면",
+    "tip": "웃자란 끝을 마디 위에서 잘라 풍성하게 키워 보세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>오레가노 비료 관리</h2><p>실내 허브는 초봄부터 여름까지 식용 허브에 쓸 수 있는 균형형 액비를 표시 농도의 ¼~½로 연하게 주세요. 겨울에는 쉬어요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/what-growing-conditions-are-best-indoor-herbs\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-oregano",
+      "group": "식물 도감",
+      "title": "오레가노 키우기",
+      "img": "assets/photos/oregano.webp",
+      "text": "와일드마조람 흙 윗부분이 충분히 마르면 직사광이 충분한 통풍 좋은 곳 물주기 세심한 관리 지중해 허브 관리 물 주기 전 변화 확인 Origanum vulgare · 웃자란 끝을 마디 위에서 잘라 풍성하게 키워 보세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "파슬리",
+    "id": "parsley",
+    "latin": "Petroselinum crispum",
+    "level": "세심한 관리",
+    "shade": false,
+    "dry": false,
+    "alias": "파슬리 허브",
+    "light": "일조량이 풍부한 창가나 야외",
+    "water": "겉흙이 마르기 시작하면 속흙의 수분도 확인하세요",
+    "tip": "바깥쪽의 큰 잎부터 따고 중심 새잎은 남겨 주세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>파슬리 비료 관리</h2><p>실내 허브는 초봄부터 여름까지 식용 허브에 쓸 수 있는 균형형 액비를 표시 농도의 ¼~½로 연하게 주세요. 겨울에는 쉬어요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/what-growing-conditions-are-best-indoor-herbs\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-parsley",
+      "group": "식물 도감",
+      "title": "파슬리 키우기",
+      "img": "assets/photos/parsley.webp",
+      "text": "파슬리 허브 겉흙이 마르기 시작하면 속흙의 수분도 확인하세요 일조량이 풍부한 창가나 야외 물주기 세심한 관리 햇빛 선호 관리 물 주기 전 변화 확인 Petroselinum crispum · 바깥쪽의 큰 잎부터 따고 중심 새잎은 남겨 주세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  },
+  {
+    "name": "레몬밤",
+    "id": "balm",
+    "latin": "Melissa officinalis",
+    "level": "세심한 관리",
+    "shade": false,
+    "dry": false,
+    "alias": "멜리사",
+    "light": "일조량이 풍부한 창가나 야외",
+    "water": "겉흙이 마르기 시작하면 속흙의 수분도 확인하세요",
+    "tip": "잎을 조금씩 수확하면서 꽃대가 올라오면 관리 목적에 맞춰 정리하세요.",
+    "feed": "<section class=\"feeding\"><small>식물군별 참고 정보</small><h2>레몬밤 비료 관리</h2><p>실내 허브는 초봄부터 여름까지 식용 허브에 쓸 수 있는 균형형 액비를 표시 농도의 ¼~½로 연하게 주세요. 겨울에는 쉬어요.</p><small>사용 전 제품의 적용 대상, 희석 비율, 사용 간격을 확인하세요.</small><details class=fert-help><summary>비료를 추가로 주거나 구매할 때</summary><p>비료가 섞인 흙이나 완효성 비료를 썼다면, 효과가 남아 있는 동안에는 비료를 더 주지 마세요.</p><p><strong>온라인 구매</strong> 상품 설명에 사용량이나 효과 지속 기간이 없다면 판매처에 문의하세요.</p><p><strong>매장 구매</strong> 구매 전후에 매장 직원에게 사용량과 효과가 지속되는 기간을 물어보세요.</p></details><a target=\"_blank\" rel=\"noopener\" href=\"https://yardandgarden.extension.iastate.edu/faq/what-growing-conditions-are-best-indoor-herbs\">시비 기준 · yardandgarden.extension.iastate.edu ↗</a></section>",
+    "_search": {
+      "key": "plant-balm",
+      "group": "식물 도감",
+      "title": "레몬밤 키우기",
+      "img": "assets/photos/balm.webp",
+      "text": "멜리사 겉흙이 마르기 시작하면 속흙의 수분도 확인하세요 일조량이 풍부한 창가나 야외 물주기 세심한 관리 햇빛 선호 관리 물 주기 전 변화 확인 Melissa officinalis · 잎을 조금씩 수확하면서 꽃대가 올라오면 관리 목적에 맞춰 정리하세요. 물 주기와 빛, 키우기 요령을 확인하세요."
+    }
+  }
+]

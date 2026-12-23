@@ -1,0 +1,793 @@
+{
+  "stories": {
+    "growth": "작은 몬스테라에 첫 찢잎이 나기까지",
+    "yellow": "잎 끝이 노랗고 흙이 금방 말라요",
+    "rootbound": "화분을 빙빙 감싼 뿌리를 발견했어요",
+    "repotting": "상토·펄라이트·난석으로 분갈이하기"
+  },
+  "chapters": [
+    "chapter-light",
+    "chapter-water",
+    "chapter-leaves",
+    "chapter-repot",
+    "chapter-routine"
+  ],
+  "credits": {
+    "areca": [
+      "File:Areca palm.jpg",
+      "https://commons.wikimedia.org/wiki/File:Areca_palm.jpg",
+      "Mokkie",
+      "CC BY-SA 3.0",
+      "https://creativecommons.org/licenses/by-sa/3.0"
+    ],
+    "kentia": [
+      "File:Starr 070906-8523 Howea forsteriana.jpg",
+      "https://commons.wikimedia.org/wiki/File:Starr_070906-8523_Howea_forsteriana.jpg",
+      "Forest & Kim Starr",
+      "CC BY 3.0",
+      "https://creativecommons.org/licenses/by/3.0"
+    ],
+    "lady": [
+      "File:Arya_-_Rhapis_excelsa_at_hotel_citradream_Cirebon_2019_0.jpg",
+      "https://commons.wikimedia.org/wiki/File:Arya_-_Rhapis_excelsa_at_hotel_citradream_Cirebon_2019_0.jpg",
+      "Aris riyanto",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "bird": [
+      "File:Ave-do-paraíso,_Strelitzia_reginae,_em_Bagé,_Rio_Grande_do_Sul,_Brasil_-_55211233712.jpg",
+      "https://commons.wikimedia.org/wiki/File:Ave-do-para%C3%ADso,_Strelitzia_reginae,_em_Bag%C3%A9,_Rio_Grande_do_Sul,_Brasil_-_55211233712.jpg",
+      "Gabriel Collares",
+      "CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0"
+    ],
+    "whitebird": [
+      "File:Starr-060909-8797-Strelitzia nicolai-habit-KMart Kahului-Maui (24747013172).jpg",
+      "https://commons.wikimedia.org/wiki/File:Starr-060909-8797-Strelitzia_nicolai-habit-KMart_Kahului-Maui_(24747013172).jpg",
+      "Forest and Kim Starr",
+      "CC BY 2.0",
+      "https://creativecommons.org/licenses/by/2.0"
+    ],
+    "traveller": [
+      "File:Ravenala,_travellers_palms,_on_Maui.jpg",
+      "https://commons.wikimedia.org/wiki/File:Ravenala,_travellers_palms,_on_Maui.jpg",
+      "Dicklyon",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "bengal": [
+      "File:Bonsai of Ficus Banglalensis 01.jpg",
+      "https://commons.wikimedia.org/wiki/File:Bonsai_of_Ficus_Banglalensis_01.jpg",
+      "Mmrsafy",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "lyrata": [
+      "File:Ficus lyrata.jpg",
+      "https://commons.wikimedia.org/wiki/File:Ficus_lyrata.jpg",
+      "Alex.volma",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "benjamin": [
+      "File:Big potted tree like plant.JPG",
+      "https://commons.wikimedia.org/wiki/File:Big_potted_tree_like_plant.JPG",
+      "Piotrus ( Piotr Konieczny aka Prokonsul Piotrus Talk )",
+      "CC BY-SA 3.0",
+      "https://creativecommons.org/licenses/by-sa/3.0"
+    ],
+    "microcarpa": [
+      "File:Ficus microcarpa (LSB, BYU).jpg",
+      "https://commons.wikimedia.org/wiki/File:Ficus_microcarpa_(LSB,_BYU).jpg",
+      "Ben PL",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "schefflera": [
+      "File:Schefflera_'Gold_Capella'_houseplant.jpg",
+      "https://commons.wikimedia.org/wiki/File:Schefflera_%27Gold_Capella%27_houseplant.jpg",
+      "Kolano123",
+      "CC0",
+      "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    ],
+    "pachira": [
+      "File:A potted Pachira aquatica.jpg",
+      "https://commons.wikimedia.org/wiki/File:A_potted_Pachira_aquatica.jpg",
+      "Tbatb",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "olive": [
+      "File:Olive tree in jar 2016d.jpg",
+      "https://commons.wikimedia.org/wiki/File:Olive_tree_in_jar_2016d.jpg",
+      "Øyvind Holmstad",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "eucalyptus": [
+      "File:Eucalyptus gunnii Silver Drop 0zz.jpg",
+      "https://commons.wikimedia.org/wiki/File:Eucalyptus_gunnii_Silver_Drop_0zz.jpg",
+      "Photo by David J. Stang",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "lemon": [
+      "File:5-month lemon plant p4.jpg",
+      "https://commons.wikimedia.org/wiki/File:5-month_lemon_plant_p4.jpg",
+      "Lbs101",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "coffee": [
+      "File:Coffea arabica - Ботаничка градина Скопје (1).jpg",
+      "https://commons.wikimedia.org/wiki/File:Coffea_arabica_-_%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%BA%D0%B0_%D0%B3%D1%80%D0%B0%D0%B4%D0%B8%D0%BD%D0%B0_%D0%A1%D0%BA%D0%BE%D0%BF%D1%98%D0%B5_(1).jpg",
+      "Dandarmkd",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "aralia": [
+      "File:Polyscias_fruticosa,_Hong_Kong_Park,_December_2019_16.jpg",
+      "https://commons.wikimedia.org/wiki/File:Polyscias_fruticosa,_Hong_Kong_Park,_December_2019_16.jpg",
+      "Ahmed",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "aspidistra": [
+      "File:Aspidistra_elatior1.jpg",
+      "https://commons.wikimedia.org/wiki/File:Aspidistra_elatior1.jpg",
+      "KENPEI",
+      "CC BY-SA 3.0",
+      "http://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    "corn": [
+      "File:Dracaena_fragrans_(2).jpg",
+      "https://commons.wikimedia.org/wiki/File:Dracaena_fragrans_(2).jpg",
+      "rojypala",
+      "CC BY 2.0",
+      "https://creativecommons.org/licenses/by/2.0"
+    ],
+    "margin": [
+      "File:Dracaena_marginata_11zz.jpg",
+      "https://commons.wikimedia.org/wiki/File:Dracaena_marginata_11zz.jpg",
+      "Photo by David J. Stang",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "lucky": [
+      "File:(indoor )lucky bamboo.jpg",
+      "https://commons.wikimedia.org/wiki/File:(indoor_)lucky_bamboo.jpg",
+      "n.raveender",
+      "Public domain",
+      "https://creativecommons.org/publicdomain/mark/1.0/"
+    ],
+    "yucca": [
+      "File:Spineless yucca Plant, May 2023.jpg",
+      "https://commons.wikimedia.org/wiki/File:Spineless_yucca_Plant,_May_2023.jpg",
+      "Grace789",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "nolina": [
+      "File:Ponytail Palm Houseplant.jpg",
+      "https://commons.wikimedia.org/wiki/File:Ponytail_Palm_Houseplant.jpg",
+      "Wcedmisten",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "croton": [
+      "File:Colpfl05.jpg",
+      "https://commons.wikimedia.org/wiki/File:Colpfl05.jpg",
+      "Louise Wolff -- darina 23:22, 6 May 2005 (UTC)",
+      "CC BY-SA 3.0",
+      "http://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    "aglaonema": [
+      "File:Agalaonema commulatum-1-sunny brook-yercaud-salem-India.JPG",
+      "https://commons.wikimedia.org/wiki/File:Agalaonema_commulatum-1-sunny_brook-yercaud-salem-India.JPG",
+      "Yercaud-elango",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "dieff": [
+      "File:Starr_061212-2331_Dieffenbachia_seguine.jpg",
+      "https://commons.wikimedia.org/wiki/File:Starr_061212-2331_Dieffenbachia_seguine.jpg",
+      "Forest & Kim Starr",
+      "CC BY 3.0",
+      "https://creativecommons.org/licenses/by/3.0"
+    ],
+    "adanson": [
+      "File:Monstera-adansonii-plantcutting-on-water (1001 van 1).jpg",
+      "https://commons.wikimedia.org/wiki/File:Monstera-adansonii-plantcutting-on-water_(1001_van_1).jpg",
+      "Morinimnas",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "mini": [
+      "File:Rhaphidophora_tetrasperma.jpg",
+      "https://commons.wikimedia.org/wiki/File:Rhaphidophora_tetrasperma.jpg",
+      "Theoperatingsystem",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "silver": [
+      "File:Scindapsus_pictus_01.jpg",
+      "https://commons.wikimedia.org/wiki/File:Scindapsus_pictus_01.jpg",
+      "Kor!An (Корзун Андрей)",
+      "CC BY-SA 3.0",
+      "https://creativecommons.org/licenses/by-sa/3.0"
+    ],
+    "heart": [
+      "File:Philodendron_scandens_subsp_oxycardium2.jpg",
+      "https://commons.wikimedia.org/wiki/File:Philodendron_scandens_subsp_oxycardium2.jpg",
+      "KENPEI",
+      "CC BY-SA 3.0",
+      "http://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    "pink": [
+      "File:Philodendron_erubescens_-_Leaves.jpg",
+      "https://commons.wikimedia.org/wiki/File:Philodendron_erubescens_-_Leaves.jpg",
+      "Alialb",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "selloum": [
+      "File:Philodendron bipinnatifidum 10zz.jpg",
+      "https://commons.wikimedia.org/wiki/File:Philodendron_bipinnatifidum_10zz.jpg",
+      "Photo by David J. Stang",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "xanadu": [
+      "File:Beams of light Araceae Philodendron Xanadu (50743503193).jpg",
+      "https://commons.wikimedia.org/wiki/File:Beams_of_light_Araceae_Philodendron_Xanadu_(50743503193).jpg",
+      "el cajon yacht club",
+      "CC BY 2.0",
+      "https://creativecommons.org/licenses/by/2.0"
+    ],
+    "syngo": [
+      "File:Syngonium_podophyllum_a1.jpg",
+      "https://commons.wikimedia.org/wiki/File:Syngonium_podophyllum_a1.jpg",
+      "Jerzy Opioła",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "alocasia": [
+      "File:Alocasia_odora1.jpg",
+      "https://commons.wikimedia.org/wiki/File:Alocasia_odora1.jpg",
+      "KENPEI",
+      "CC BY-SA 3.0",
+      "http://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    "amazon": [
+      "File:Alocasia_x_amazonica_a1.jpg",
+      "https://commons.wikimedia.org/wiki/File:Alocasia_x_amazonica_a1.jpg",
+      "Jerzy Opioła",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "zebrina": [
+      "File:Alocasia_zebrina_4zz.jpg",
+      "https://commons.wikimedia.org/wiki/File:Alocasia_zebrina_4zz.jpg",
+      "Photo by David J. Stang",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "anthurium": [
+      "File:AnthuriumAndraenum.jpg",
+      "https://commons.wikimedia.org/wiki/File:AnthuriumAndraenum.jpg",
+      "Taken by Fanghong",
+      "CC BY 2.5",
+      "https://creativecommons.org/licenses/by/2.5"
+    ],
+    "orbifolia": [
+      "File:Calathea_orbifolia_2.jpg",
+      "https://commons.wikimedia.org/wiki/File:Calathea_orbifolia_2.jpg",
+      "Fregisseur",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "peacock": [
+      "File:CalatheaMakoyana.jpg",
+      "https://commons.wikimedia.org/wiki/File:CalatheaMakoyana.jpg",
+      "Chhe ( talk )",
+      "Public domain",
+      ""
+    ],
+    "rattle": [
+      "File:CalatheaLancifolia.jpg",
+      "https://commons.wikimedia.org/wiki/File:CalatheaLancifolia.jpg",
+      "Chhe ( talk )",
+      "Public domain",
+      ""
+    ],
+    "maranta": [
+      "File:Maranta_leuconeura3.jpg",
+      "https://commons.wikimedia.org/wiki/File:Maranta_leuconeura3.jpg",
+      "Kurt Stüber [1]",
+      "CC BY-SA 3.0",
+      "http://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    "triostar": [
+      "File:Stromanthe_sanguinea_Triostar_1zz.jpg",
+      "https://commons.wikimedia.org/wiki/File:Stromanthe_sanguinea_Triostar_1zz.jpg",
+      "Photo by David J. Stang",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "fittonia": [
+      "File:Potted Fittonia albivenis.jpg",
+      "https://commons.wikimedia.org/wiki/File:Potted_Fittonia_albivenis.jpg",
+      "Why can't i get a cow",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "pilea": [
+      "File:Pilea_peperomioides_Chinese_money_plant.jpg",
+      "https://commons.wikimedia.org/wiki/File:Pilea_peperomioides_Chinese_money_plant.jpg",
+      "Husky",
+      "CC0",
+      "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    ],
+    "peperomia": [
+      "File:Peperomia_obtusifolia_3-OB9.jpg",
+      "https://commons.wikimedia.org/wiki/File:Peperomia_obtusifolia_3-OB9.jpg",
+      "Jerzy Opioła",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "melon": [
+      "File:Peperomia_argyreia.jpg",
+      "https://commons.wikimedia.org/wiki/File:Peperomia_argyreia.jpg",
+      "James Steakley",
+      "CC BY-SA 3.0",
+      "https://creativecommons.org/licenses/by-sa/3.0"
+    ],
+    "wrinkle": [
+      "File:(MHNT)_Peperomia_caperata.jpg",
+      "https://commons.wikimedia.org/wiki/File:(MHNT)_Peperomia_caperata.jpg",
+      "Didier Descouens",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "hoya": [
+      "File:Hoya at Portland Nursery, 2025 - 01.jpg",
+      "https://commons.wikimedia.org/wiki/File:Hoya_at_Portland_Nursery,_2025_-_01.jpg",
+      "Another Believer",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "hoyakerrii": [
+      "File:Small_Hoya_kerrii_D1302a.jpg",
+      "https://commons.wikimedia.org/wiki/File:Small_Hoya_kerrii_D1302a.jpg",
+      "Tangopaso",
+      "CC BY-SA 3.0",
+      "https://creativecommons.org/licenses/by-sa/3.0"
+    ],
+    "ivy": [
+      "File:Hedera_helix_Dover.jpg",
+      "https://commons.wikimedia.org/wiki/File:Hedera_helix_Dover.jpg",
+      "kallerna",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "dischidia": [
+      "File:Dischidia_nummularia_(Habius).jpg",
+      "https://commons.wikimedia.org/wiki/File:Dischidia_nummularia_(Habius).jpg",
+      "Christian Hummert ( Ixitixel )",
+      "CC BY-SA 3.0",
+      "http://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    "tradescantia": [
+      "File:Tradescantia Zebrina Houseplant.jpg",
+      "https://commons.wikimedia.org/wiki/File:Tradescantia_Zebrina_Houseplant.jpg",
+      "Quercus2018",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "string": [
+      "File:Ceropegia linearis subsp. woodii (22656199466).jpg",
+      "https://commons.wikimedia.org/wiki/File:Ceropegia_linearis_subsp._woodii_(22656199466).jpg",
+      "Maja Dumat from Deutschland (Germany)",
+      "CC BY 2.0",
+      "https://creativecommons.org/licenses/by/2.0"
+    ],
+    "boston": [
+      "File:The potted Nephrolepis exaltata 01.jpg",
+      "https://commons.wikimedia.org/wiki/File:The_potted_Nephrolepis_exaltata_01.jpg",
+      "Tbatb",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "asplenium": [
+      "File:Asplenium-Indoor.jpg",
+      "https://commons.wikimedia.org/wiki/File:Asplenium-Indoor.jpg",
+      "Tagesfleiss",
+      "CC BY-SA 3.0",
+      "https://creativecommons.org/licenses/by-sa/3.0"
+    ],
+    "maiden": [
+      "File:Starr_030807-0143_Adiantum_raddianum.jpg",
+      "https://commons.wikimedia.org/wiki/File:Starr_030807-0143_Adiantum_raddianum.jpg",
+      "Forest & Kim Starr",
+      "CC BY 3.0",
+      "https://creativecommons.org/licenses/by/3.0"
+    ],
+    "stag": [
+      "File:Platycerium_bifurcatum_612351086.jpg",
+      "https://commons.wikimedia.org/wiki/File:Platycerium_bifurcatum_612351086.jpg",
+      "themaskedlapwing",
+      "CC0",
+      "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    ],
+    "bluefern": [
+      "File:Starr_050107-2831_Phlebodium_aureum.jpg",
+      "https://commons.wikimedia.org/wiki/File:Starr_050107-2831_Phlebodium_aureum.jpg",
+      "Forest & Kim Starr",
+      "CC BY 3.0",
+      "https://creativecommons.org/licenses/by/3.0"
+    ],
+    "asparagus": [
+      "File:Asparagus_setaceus_Leaves_2760px.jpg",
+      "https://commons.wikimedia.org/wiki/File:Asparagus_setaceus_Leaves_2760px.jpg",
+      "Photo by and (c)2006 Derek Ramsey ( Ram-Man ).  Location credit to the Chanticleer Garden.",
+      "CC BY-SA 3.0",
+      "http://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    "begonia": [
+      "File:Begonia_maculata3073316230.jpg",
+      "https://commons.wikimedia.org/wiki/File:Begonia_maculata3073316230.jpg",
+      "Cliff from I now live in Arlington, VA (Outside Washington DC), USA",
+      "CC BY 2.0",
+      "https://creativecommons.org/licenses/by/2.0"
+    ],
+    "rex": [
+      "File:Begonia_rex_'Midnight_Magic'.jpg",
+      "https://commons.wikimedia.org/wiki/File:Begonia_rex_%27Midnight_Magic%27.jpg",
+      "The original uploader was Mininain at French Wikipedia .",
+      "CC BY-SA 2.5",
+      "https://creativecommons.org/licenses/by-sa/2.5"
+    ],
+    "violet": [
+      "File:African Violet Blooms.jpg",
+      "https://commons.wikimedia.org/wiki/File:African_Violet_Blooms.jpg",
+      "Sluglife6826",
+      "CC0",
+      "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    ],
+    "orchid": [
+      "File:Orquídeas Phalaenopsis cor-de-rosa com nervuras claras na Exposição da Flor, Funchal, Madeira - 2023-05-04 - DSC03445.jpg",
+      "https://commons.wikimedia.org/wiki/File:Orqu%C3%ADdeas_Phalaenopsis_cor-de-rosa_com_nervuras_claras_na_Exposi%C3%A7%C3%A3o_da_Flor,_Funchal,_Madeira_-_2023-05-04_-_DSC03445.jpg",
+      "Paulo SP / Wikimedia",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "dendro": [
+      "File:Dendrobium nobile-IMG 2111.jpg",
+      "https://commons.wikimedia.org/wiki/File:Dendrobium_nobile-IMG_2111.jpg",
+      "C T Johansson",
+      "CC BY-SA 3.0",
+      "https://creativecommons.org/licenses/by-sa/3.0"
+    ],
+    "guzmania": [
+      "File:Guzmania lingulata - pl 2.jpg",
+      "https://commons.wikimedia.org/wiki/File:Guzmania_lingulata_-_pl_2.jpg",
+      "Maarten Sepp",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "clivia": [
+      "File:Clivia_miniata,_blomme_en_vrugte,_Manie_van_der_Schijff_BT,_a.jpg",
+      "https://commons.wikimedia.org/wiki/File:Clivia_miniata,_blomme_en_vrugte,_Manie_van_der_Schijff_BT,_a.jpg",
+      "JMK",
+      "CC BY-SA 3.0",
+      "https://creativecommons.org/licenses/by-sa/3.0"
+    ],
+    "jasmine": [
+      "File:Jasmine plant with flowers.jpg",
+      "https://commons.wikimedia.org/wiki/File:Jasmine_plant_with_flowers.jpg",
+      "Ramjchandran",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "gardenia": [
+      "File:Gardenia Plant.jpg",
+      "https://commons.wikimedia.org/wiki/File:Gardenia_Plant.jpg",
+      "Hesham Saleh Gidado",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "hibiscus": [
+      "File:Hibiscus Rosa-Sinensis from side in pot.jpg",
+      "https://commons.wikimedia.org/wiki/File:Hibiscus_Rosa-Sinensis_from_side_in_pot.jpg",
+      "Riquix",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "poinsettia": [
+      "File:Weihnachtsstern_-_groß.jpg",
+      "https://commons.wikimedia.org/wiki/File:Weihnachtsstern_-_gro%C3%9F.jpg",
+      "André Karwath aka Aka",
+      "CC BY-SA 2.5",
+      "https://creativecommons.org/licenses/by-sa/2.5"
+    ],
+    "kalanchoe": [
+      "File:Flaming Katy in a ceramic pot.jpg",
+      "https://commons.wikimedia.org/wiki/File:Flaming_Katy_in_a_ceramic_pot.jpg",
+      "Slyronit",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "schlum": [
+      "File:Zygocactus bonsai.jpg",
+      "https://commons.wikimedia.org/wiki/File:Zygocactus_bonsai.jpg",
+      "Emmanuelm ( talk )",
+      "CC BY 3.0",
+      "https://creativecommons.org/licenses/by/3.0"
+    ],
+    "aloe": [
+      "File:A potted aloe vera plant.jpg",
+      "https://commons.wikimedia.org/wiki/File:A_potted_aloe_vera_plant.jpg",
+      "Lionsleeps23",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "jade": [
+      "File:Crassula_ovata_700.jpg",
+      "https://commons.wikimedia.org/wiki/File:Crassula_ovata_700.jpg",
+      "author is sannse .",
+      "CC BY-SA 3.0",
+      "http://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    "echeveria": [
+      "File:Echeveria_elegans_-_1.jpg",
+      "https://commons.wikimedia.org/wiki/File:Echeveria_elegans_-_1.jpg",
+      "Eria Wei",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "haworthia": [
+      "File:Haworthiopsis attenuata in pot.jpg",
+      "https://commons.wikimedia.org/wiki/File:Haworthiopsis_attenuata_in_pot.jpg",
+      "Dandy1022",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "pearl": [
+      "File:Senecio rowleyanus potted.jpg",
+      "https://commons.wikimedia.org/wiki/File:Senecio_rowleyanus_potted.jpg",
+      "Flickr user Forest and Kim Starr",
+      "CC BY 2.0",
+      "https://creativecommons.org/licenses/by/2.0"
+    ],
+    "donkey": [
+      "File:Beautiful Hanging Plants.jpg",
+      "https://commons.wikimedia.org/wiki/File:Beautiful_Hanging_Plants.jpg",
+      "Chethiyanidushan",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "agave": [
+      "File:Agave American with yellow close (NL).jpg",
+      "https://commons.wikimedia.org/wiki/File:Agave_American_with_yellow_close_(NL).jpg",
+      "Linkin (Alexander Goesten)",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "barrel": [
+      "File:Echinocactus_grusonii_(aka).jpg",
+      "https://commons.wikimedia.org/wiki/File:Echinocactus_grusonii_(aka).jpg",
+      "André Karwath aka Aka",
+      "CC BY-SA 2.5",
+      "https://creativecommons.org/licenses/by-sa/2.5"
+    ],
+    "bunny": [
+      "File:Opuntia microdasys in pot.jpg",
+      "https://commons.wikimedia.org/wiki/File:Opuntia_microdasys_in_pot.jpg",
+      "Numéro 1963",
+      "CC BY-SA 3.0",
+      "https://creativecommons.org/licenses/by-sa/3.0"
+    ],
+    "crown": [
+      "File:Crown of thorns plant in abuja.jpg",
+      "https://commons.wikimedia.org/wiki/File:Crown_of_thorns_plant_in_abuja.jpg",
+      "Lyndadelz",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "desert": [
+      "File:Adenium_obesum_-_Marie_Selby_Botanical_Gardens_-_Sarasota,_Florida_-_DSC01083.jpg",
+      "https://commons.wikimedia.org/wiki/File:Adenium_obesum_-_Marie_Selby_Botanical_Gardens_-_Sarasota,_Florida_-_DSC01083.jpg",
+      "Daderot",
+      "CC0",
+      "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    ],
+    "basil": [
+      "File:Basil plant in a pot 03.jpg",
+      "https://commons.wikimedia.org/wiki/File:Basil_plant_in_a_pot_03.jpg",
+      "Netha Hussain",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "mint": [
+      "File:Starr-080608-7435-Mentha spicata-leaves-Water plant Sand Island-Midway Atoll (41264499822).jpg",
+      "https://commons.wikimedia.org/wiki/File:Starr-080608-7435-Mentha_spicata-leaves-Water_plant_Sand_Island-Midway_Atoll_(41264499822).jpg",
+      "Forest and Kim Starr",
+      "CC BY 3.0 us",
+      "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+    ],
+    "rosemary": [
+      "File:Rosemary_Plant.jpg",
+      "https://commons.wikimedia.org/wiki/File:Rosemary_Plant.jpg",
+      "Jane6592",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "thyme": [
+      "File:Starr-170615-0234-Thymus vulgaris-plant-Hydroponics Town Sand Island-Midway Atoll (36191868862).jpg",
+      "https://commons.wikimedia.org/wiki/File:Starr-170615-0234-Thymus_vulgaris-plant-Hydroponics_Town_Sand_Island-Midway_Atoll_(36191868862).jpg",
+      "Forest and Kim Starr",
+      "CC BY 3.0 us",
+      "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+    ],
+    "lavender": [
+      "File:Lavanda nana (Lavandula angustifolia var. Hidcote blue) (7996218850).jpg",
+      "https://commons.wikimedia.org/wiki/File:Lavanda_nana_(Lavandula_angustifolia_var._Hidcote_blue)_(7996218850).jpg",
+      "Irene Grassi from Italy",
+      "CC BY-SA 2.0",
+      "https://creativecommons.org/licenses/by-sa/2.0"
+    ],
+    "oregano": [
+      "File:Oregano in Pot.jpg",
+      "https://commons.wikimedia.org/wiki/File:Oregano_in_Pot.jpg",
+      "ZabMilenko",
+      "CC BY-SA 3.0",
+      "https://creativecommons.org/licenses/by-sa/3.0"
+    ],
+    "parsley": [
+      "File:Parsley 2.jpg",
+      "https://commons.wikimedia.org/wiki/File:Parsley_2.jpg",
+      "Tiia Monto",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "balm": [
+      "File:Lemon balm plant in a pot 13.jpg",
+      "https://commons.wikimedia.org/wiki/File:Lemon_balm_plant_in_a_pot_13.jpg",
+      "Netha Hussain",
+      "CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ]
+  },
+  "entries": [
+    {
+      "key": "chapter-light",
+      "group": "무료 전자책",
+      "title": "창가에 둘까, 선반에 둘까? | 첫 화분을 들인 날부터",
+      "img": "assets/plant-7.webp",
+      "text": "무료 전자책 화분을 놓을 높이에서 살펴봐요 도감 속 ‘밝은 간접광’을 찾아봐요 다음에 펼쳐질 잎을 기준으로 삼아요  아침에는 그늘진 선반에도 오후 3~4시에는 강한 햇빛이 들 수 있어요.",
+      "read": [
+        "아침에는 그늘진 선반에도 오후 3~4시에는 강한 햇빛이 들 수 있어요.",
+        "화분을 놓을 높이에서 살펴봐요",
+        "아침과 한낮, 늦은 오후에 잎이 놓일 자리를 한 번씩 보세요. 햇빛이 잎에 직접 닿는 시간과 커튼이나 앞 건물에 가려지는 시간을 적어 둡니다. 같은 방에서도 창 바로 옆과 책장 안쪽은 빛의 세기가 꽤 달라요.",
+        "도감 속 ‘밝은 간접광’을 찾아봐요",
+        "창 가까이에서 빛이 충분히 들어오되 강한 햇살이 잎을 바로 비추지 않는 자리예요. 몬스테라를 두려는 곳에 오후 햇살이 깊게 들어온다면 얇은 커튼을 치거나 햇살이 닿는 선에서 살짝 비켜 보세요. 약한 빛을 견디는 스킨답서스도 빛이 거의 없는 곳에서는 잘 자라기 어렵습니다.",
+        "다음에 펼쳐질 잎을 기준으로 삼아요",
+        "첫날에는 화분과 가장 위쪽 잎이 함께 보이도록 사진을 남겨 두세요. 나중에 줄기가 가늘고 길어지며 잎 사이가 벌어지면 빛이 부족한지 확인해 보세요. 반대로 창을 향한 쪽만 색이 바래거나 타들어 가면 그 시간대에 강한 직사광선이 닿는지 살펴보세요.",
+        "직접 해보기"
+      ]
+    },
+    {
+      "key": "chapter-water",
+      "group": "무료 전자책",
+      "title": "오늘 물을 줘도 될까요? | 첫 화분을 들인 날부터",
+      "img": "assets/plant-1.webp",
+      "text": "무료 전자책 겉흙 아래를 확인해요 무게도 함께 비교해요 물주기의 끝은 받침 비우기예요  물을 주고 난 뒤 작은 화분을 살짝 들어 보세요. 다음에 물을 줄 때와 무게를 비교해 보세요.",
+      "read": [
+        "물을 주고 난 뒤 작은 화분을 살짝 들어 보세요. 다음에 물을 줄 때와 무게를 비교해 보세요.",
+        "겉흙 아래를 확인해요",
+        "줄기와 화분 테두리 사이의 흙을 손가락 한두 마디 깊이까지 살며시 만져 보세요. 겉은 바싹 말랐어도 아래가 서늘하고 축축할 수 있어요. 흙이 아직 촉촉하다면 물뿌리개를 잠시 내려놓고 이 식물이 어느 정도 말랐을 때 물을 줘야 하는지 도감에서 확인하세요.",
+        "무게도 함께 비교해요",
+        "손으로 들 수 있는 화분이라면 물을 주기 직전과 물이 다 빠진 뒤의 무게 차이를 느껴 보세요. 며칠 뒤 겉흙은 마른 듯해도 화분이 여전히 묵직하면 속에 물기가 남았을 수 있어요. 화분 재질이나 크기가 달라지면 감각도 달라지니 한 화분의 무게가 어떻게 달라지는지 비교하세요.",
+        "물주기의 끝은 받침 비우기예요",
+        "보통의 흙 화분은 물을 줄 때 흙 전체에 천천히 돌려 붓고 바닥 구멍으로 물이 빠지는지 확인해요. 장식용 겉화분에 담겨 있다면 속화분을 꺼내 물이 충분히 빠진 뒤에 다시 넣으세요. 다음 점검일에는 흙과 무게부터 다시 살펴봅니다.",
+        "직접 해보기"
+      ]
+    },
+    {
+      "key": "chapter-leaves",
+      "group": "무료 전자책",
+      "title": "노란 잎 한 장을 발견했어요 | 첫 화분을 들인 날부터",
+      "img": "assets/story-1.webp",
+      "text": "무료 전자책 한 장과 여러 장을 구분해요 잎이 처지면 흙부터 확인해요 잎 뒷면을 확대해 봐요 잎 변색 어느 잎에서 시작됐는지, 다른 잎에도 번지는지부터 살펴보세요.",
+      "read": [
+        "어느 잎에서 시작됐는지, 다른 잎에도 번지는지부터 살펴보세요.",
+        "한 장과 여러 장을 구분해요",
+        "아래쪽 오래된 잎 한 장인지, 막 펼쳐진 잎까지 여러 장인지 살펴보세요. 변색이 시작된 자리와 날짜를 적고 사진을 찍어 둡니다. 잎 색 하나만으로 어떤 영양소가 부족한지 알기 어려우니 비료부터 더 주는 일은 잠시 미뤄요.",
+        "잎이 처지면 흙부터 확인해요",
+        "물이 모자랄 때도, 물이 오래 고여 뿌리가 손상됐을 때도 잎이 처질 수 있어요. 흙이 마르고 화분이 가벼운지, 반대로 흙이 계속 젖어 있고 받침에 물이 남았는지 확인하세요. 축축한데도 계속 시들고 줄기 밑동까지 물러진다면 뿌리 상태를 살펴볼 필요가 있습니다.",
+        "잎 뒷면을 확대해 봐요",
+        "잎 앞면에 작은 점이 늘었다면 뒷면과 잎자루가 만나는 부분을 밝은 곳에서 살펴보세요. 아주 가는 거미줄이나 움직이는 점이 보이면 응애를 의심할 수 있어요. 다른 화분과 잠시 떨어뜨려 놓고 가까이 찍은 사진과 전체 사진을 함께 비교해 보세요.",
+        "직접 해보기"
+      ]
+    },
+    {
+      "key": "chapter-repot",
+      "group": "무료 전자책",
+      "title": "분갈이할 때가 왔나요? | 첫 화분을 들인 날부터",
+      "img": "assets/story-3.webp",
+      "text": "무료 전자책 평소보다 흙이 빨리 마르나요? 화분 안쪽의 뿌리를 확인해요 새 화분에서도 흙이 마를 시간을 줘요  화분이 작아 보인다면 물이 빠지는 모습과 화분 속 뿌리를 차례로 살펴보세요.",
+      "read": [
+        "화분이 작아 보인다면 물이 빠지는 모습과 화분 속 뿌리를 차례로 살펴보세요.",
+        "평소보다 흙이 빨리 마르나요?",
+        "물을 주자마자 바닥으로 빠지고 흙이 금세 다시 마르는 일이 반복되나요? 날이 더워졌거나 화분을 밝은 곳으로 옮긴 영향도 있어요. 주변 환경이 비슷한데 물을 주는 간격이 눈에 띄게 짧아졌다면 뿌리가 흙보다 많은지 확인해 볼 때예요.",
+        "화분 안쪽의 뿌리를 확인해요",
+        "작은 플라스틱 화분이라면 옆면을 가볍게 눌러 흙과 뿌리 덩어리가 함께 빠지도록 손으로 받쳐 주세요. 줄기를 잡아당기지 말고 잘 빠지지 않으면 잠시 멈춥니다. 뿌리가 벽면을 따라 여러 겹으로 감겼고 흙이 거의 보이지 않으면 한 치수 큰 화분을 고려하세요.",
+        "새 화분에서도 흙이 마를 시간을 줘요",
+        "큰 화분으로 한 번에 옮기면 뿌리가 아직 닿지 않는 흙이 오래 젖어 있을 수 있어요. 바닥에 배수 구멍이 있는 화분을 고르고 식물에 맞는 새 배양토로 뿌리 둘레의 빈 곳을 채웁니다. 흙의 양과 재질이 바뀌었으니 예전 물주기 간격을 그대로 적용하지 말고 새로 확인하세요.",
+        "직접 해보기"
+      ]
+    },
+    {
+      "key": "chapter-routine",
+      "group": "무료 전자책",
+      "title": "다음 계절까지 돌보는 습관 | 첫 화분을 들인 날부터",
+      "img": "assets/story-0.webp",
+      "text": "무료 전자책 바쁜 날에는 세 가지만 봐요 계절이 바뀌면 점검 간격을 조절해요 새 성장이 보일 때 영양 관리를 검토해요  ‘아직 촉촉해서 오늘은 물을 건너뛰었다’도 좋은 관리 기록입니다.",
+      "read": [
+        "‘아직 촉촉해서 오늘은 물을 건너뛰었다’도 좋은 관리 기록입니다.",
+        "바쁜 날에는 세 가지만 봐요",
+        "흙이 마른 정도, 새로 펼쳐지는 잎, 지난번과 달라진 점 한 가지를 살펴보세요. ‘화요일, 속흙 촉촉함. 아래 잎 한 장은 그대로, 새잎은 조금 더 펼쳐짐’처럼 짧게 적어도 충분해요. 다음에는 달라진 부분만 덧붙이면 됩니다.",
+        "계절이 바뀌면 점검 간격을 조절해요",
+        "겨울철 빛이 줄고 성장이 느려지면 흙이 마르는 데 더 오래 걸릴 수 있어요. 반대로 난방을 켠 뒤 공기가 건조해져 더 빨리 마르는 화분도 있습니다. 같은 날 물을 준 두 화분이라도 각각 흙을 확인한 뒤 다음 점검일을 정하세요.",
+        "새 성장이 보일 때 영양 관리를 검토해요",
+        "새잎이나 줄기가 한동안 자라지 않는다면 빛과 물주기, 최근 자리 이동부터 살펴보세요. 성장이 다시 시작되면 배양토에 이미 비료가 들어 있는지와 지난번에 준 시기를 확인하세요. 비료가 필요할 때는 해당 식물에 맞는 제품의 표시 농도와 간격을 지켜 주세요.",
+        "직접 해보기"
+      ]
+    },
+    {
+      "key": "story-growth",
+      "group": "연구소",
+      "title": "작은 몬스테라에 첫 찢잎이 나기까지",
+      "img": "assets/story-0.webp",
+      "text": "릴스 쇼츠 몬스테라 2년 성장 연구소 영상 신엽 찢잎 이 몬스테라는 여덟 번째 잎이 나올 무렵 처음으로 잎 가장자리가 갈라졌어요. 2년 동안 새잎이 펼쳐지고 잎이 커지는 모습을 담았어요.",
+      "read": [
+        "이 몬스테라는 여덟 번째 잎이 나올 무렵 처음으로 잎 가장자리가 갈라졌어요. 2년 동안 새잎이 펼쳐지고 잎이 커지는 모습을 담았어요.",
+        "첫 찢잎이 나오는 시기는 식물의 성장 단계와 빛에 따라 달라요. 잎의 개수만으로 시기를 예측하기는 어려워요.",
+        "돌돌 말린 연둣빛 잎이 줄기 사이에서 올라와 천천히 펼쳐지는 모습을 확인했습니다."
+      ]
+    },
+    {
+      "key": "story-yellow",
+      "group": "연구소",
+      "title": "잎 끝이 노랗고 흙이 금방 말라요",
+      "img": "assets/story-1.webp",
+      "text": "릴스 쇼츠 몬스테라 2년 성장 연구소 영상 잎 변색 노란 잎 수태봉 없이 키운 지 2년째, 잎끝이 노랗게 변했어요. 물을 줘도 흙이 금방 마르고 화분 위로 뿌리가 보이기 시작했어요.",
+      "read": [
+        "수태봉 없이 키운 지 2년째, 잎끝이 노랗게 변했어요. 물을 줘도 흙이 금방 마르고 화분 위로 뿌리가 보이기 시작했어요.",
+        "잎 색만으로는 원인을 알기 어려워 화분 안쪽의 뿌리도 확인해 보기로 했어요."
+      ]
+    },
+    {
+      "key": "story-rootbound",
+      "group": "연구소",
+      "title": "화분을 빙빙 감싼 뿌리를 발견했어요",
+      "img": "assets/story-2.webp",
+      "text": "릴스 쇼츠 몬스테라 2년 성장 연구소 영상 뿌리 분갈이 화분에서 꺼내 보니 뿌리가 화분 벽을 따라 빽빽하게 감겨 있었어요.",
+      "read": [
+        "화분에서 꺼내 보니 뿌리가 화분 벽을 따라 빽빽하게 감겨 있었어요.",
+        "흙이 차지하는 공간이 줄어 물이 빨리 말랐을 수 있어요. 뿌리가 더 자랄 수 있도록 한 치수 큰 화분으로 옮기기로 했어요."
+      ]
+    },
+    {
+      "key": "story-repotting",
+      "group": "연구소",
+      "title": "상토·펄라이트·난석으로 분갈이하기",
+      "img": "assets/story-3.webp",
+      "text": "릴스 쇼츠 몬스테라 2년 성장 연구소 영상 화분 상토에 펄라이트와 난석을 섞어 몬스테라를 옮겨 심고 흙 위에는 난석을 얇게 깔았어요.정확한 배합 비율은 제공되지 않았습니다. 상토에 펄라이트와 난석을 섞어 몬스테라를 옮겨 심고 흙 위에는 난석을 얇게 깔았어요.정확한 배합 비율은 제공되지 않았습니다.",
+      "read": [
+        "상토에 펄라이트와 난석을 섞어 몬스테라를 옮겨 심고 흙 위에는 난석을 얇게 깔았어요.",
+        "난석 아래의 흙이 얼마나 말랐는지 살펴보고 물을 주세요. 분갈이 후에는 새잎과 잎끝의 변화를 지켜보세요."
+      ]
+    }
+  ]
+}
