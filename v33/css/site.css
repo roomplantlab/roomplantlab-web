@@ -738,3 +738,300 @@ footer a {
   }
 
 }
+
+/* =====================================
+   맞춤 식물 추천 - 결과 없음 화면
+===================================== */
+
+#body .qPanel.quizEmpty {
+  max-width: 650px;
+  margin: 0 0 48px;
+}
+
+/* 결과 상태 */
+
+.quizEmpty .emptyStatus {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 13px;
+  border-radius: 10px;
+  background: #e8f3ff;
+  color: #1b64da;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 22px;
+  margin-bottom: 16px;
+}
+
+.quizEmpty .emptyStatus svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+/* 결과 설명 */
+
+#body .quizEmpty .emptyDescription {
+  margin: 0 0 24px;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.6;
+  color: #333d4b;
+  letter-spacing: -0.035em;
+  word-break: keep-all;
+}
+
+/* 개선 안내 영역 */
+
+.quizEmpty .emptyGuide {
+  background: #f0f6ff;
+  border: 1px solid #dceaff;
+  border-radius: 16px;
+  padding: 22px 24px;
+  margin: 0 0 28px;
+}
+
+.quizEmpty .emptyGuideTitle {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #1b64da;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.5;
+  margin-bottom: 7px;
+}
+
+.quizEmpty .emptyGuideTitle svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+#body .quizEmpty .emptyGuide p {
+  font-size: 16px;
+  font-weight: 400;
+  color: #35475f;
+  line-height: 1.65;
+  letter-spacing: -0.025em;
+  margin: 0;
+  word-break: keep-all;
+}
+
+/* 반려동물 안전 안내 */
+
+#body .quizEmpty .emptyPetNote {
+  font-size: 14px;
+  color: #4e5968;
+  line-height: 1.6;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #dce7f6;
+}
+
+/* 답변 수정 영역 */
+
+.quizEmpty .qEdit {
+  margin: 0;
+  padding: 20px 24px;
+  border: 1px solid #e5e8eb;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.quizEmpty .qEdit summary {
+  font-size: 17px;
+  font-weight: 700;
+  color: #191f28;
+  cursor: pointer;
+}
+
+.quizEmpty .qEdit[open] summary {
+  margin-bottom: 10px;
+}
+
+.quizEmpty .qEdit button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  min-height: 52px;
+  padding: 14px 0;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid #f0f1f3;
+  border-radius: 0;
+  font-family: inherit;
+  cursor: pointer;
+  text-align: left;
+}
+
+.quizEmpty .qEdit button:last-child {
+  border-bottom: 0;
+  padding-bottom: 4px;
+}
+
+.quizEmpty .qEdit button b {
+  color: #4e5968;
+  font-size: 15px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.quizEmpty .qEdit button span {
+  color: #1b64da;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: right;
+  line-height: 1.5;
+}
+
+/* 다시 시작 */
+
+.quizEmpty .emptyActions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.quizEmpty .emptyRestart {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  min-height: 48px;
+  padding: 0 20px;
+  background: #f2f4f6;
+  color: #4e5968;
+  border: 0;
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.quizEmpty .emptyRestart svg {
+  width: 17px;
+  height: 17px;
+}
+
+.quizEmpty .emptyRetry {
+  min-height: 48px;
+  padding: 0 20px;
+  background: #1b64da;
+  color: #fff;
+  border: 0;
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* PC에서만 호버 적용 */
+
+@media (hover: hover) and (pointer: fine) {
+
+  .quizEmpty .qEdit button:hover {
+    background: #f8faff;
+  }
+
+  .quizEmpty .qEdit button:hover span {
+    color: #1254c1;
+  }
+
+  .quizEmpty .emptyRestart:hover {
+    background: #e5e8eb;
+  }
+
+  .quizEmpty .emptyRetry:hover {
+    background: #1659c8;
+  }
+
+}
+
+/* 키보드 접근성 */
+
+.quizEmpty button:focus-visible,
+.quizEmpty summary:focus-visible {
+  outline: 3px solid #8ac0ff;
+  outline-offset: 3px;
+}
+
+/* 모바일 */
+
+@media (max-width: 720px) {
+
+  #body .qPanel.quizEmpty {
+    margin: 0 0 32px;
+  }
+
+  .quizEmpty .emptyStatus {
+    font-size: 14px;
+    padding: 7px 11px;
+    margin-bottom: 12px;
+  }
+
+  #body .quizEmpty .emptyDescription {
+    font-size: 16px;
+    line-height: 1.55;
+    margin-bottom: 20px;
+  }
+
+  .quizEmpty .emptyGuide {
+    padding: 18px;
+    border-radius: 14px;
+    margin-bottom: 22px;
+  }
+
+  .quizEmpty .emptyGuideTitle {
+    font-size: 16px;
+  }
+
+  #body .quizEmpty .emptyGuide p {
+    font-size: 15px;
+  }
+
+  #body .quizEmpty .emptyPetNote {
+    font-size: 13px;
+  }
+
+  .quizEmpty .qEdit {
+    padding: 17px;
+    border-radius: 14px;
+  }
+
+  .quizEmpty .qEdit summary {
+    font-size: 16px;
+  }
+
+  .quizEmpty .qEdit button {
+    min-height: 50px;
+    gap: 12px;
+  }
+
+  .quizEmpty .qEdit button b,
+  .quizEmpty .qEdit button span {
+    font-size: 14px;
+  }
+
+  .quizEmpty .emptyActions {
+    margin-top: 18px;
+  }
+
+  .quizEmpty .emptyRestart,
+  .quizEmpty .emptyRetry {
+    width: 100%;
+    min-height: 50px;
+  }
+
+  .quizEmpty button:active {
+    opacity: 0.75;
+  }
+
+}
