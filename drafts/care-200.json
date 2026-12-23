@@ -1,0 +1,20 @@
+{
+  "id": "nandina-domestica",
+  "name": "남천",
+  "latin": "Nandina domestica",
+  "alias": "",
+  "categories": [
+    "관엽식물"
+  ],
+  "environment": "야외 정원",
+  "light": "양지 또는 반그늘",
+  "water": "겉흙이 마르면 뿌리층까지 적셔요.",
+  "tip": "묵은 줄기 일부를 밑동부터 솎아 새 가지가 자랄 자리를 남겨요.",
+  "feed": "활착 뒤 봄 새순이 약하면 토양 상태를 확인하고 수목용 완효성 비료를 검토해요.",
+  "feedBasis": "편집 초안",
+  "level": "보통",
+  "shade": false,
+  "dry": false,
+  "status": "draft",
+  "recommend": false
+}
