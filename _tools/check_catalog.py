@@ -681,21 +681,21 @@ for i, plant in enumerate(plants):
     # 09-11. 반려동물 출처 검사
     # --------------------------------------
 
-        links = row.get("urls")
+    links = row.get("urls")
 
     # 신규 등록 식물의 반려동물 자료 검토 대기
 
     pending_review = (
 
-        links == []
+    links == []
 
-        and codes == ["U", "U"]
+    and codes == ["U", "U"]
 
-        and recommend is False
+    and recommend is False
 
-        and row.get("basis") == "자료 검토 전"
+    and row.get("basis") == "자료 검토 전"
 
-        and row.get("reviewed") is None
+    and row.get("reviewed") is None
 
     )
 
