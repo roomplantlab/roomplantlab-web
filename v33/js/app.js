@@ -208,6 +208,42 @@
         loadJSON(CONFIG.content)
       ]);
 
+       // 반려동물 독성 정보 불러오기
+const pets = await fetch("./data/pets.json")
+  .then(response => {
+    if (!response.ok) {
+      throw new Error(
+        "pets.json HTTP 오류: " + response.status
+      );
+    }
+
+    return response.json();
+  })
+  .then(data => {
+    if (
+      !data ||
+      typeof data !== "object" ||
+      Array.isArray(data)
+    ) {
+      throw new Error("pets.json 데이터 형식 오류");
+    }
+
+    console.info(
+      "[RoomPlantLab] 반려동물 정보 로딩 완료:",
+      Object.keys(data).length + "종"
+    );
+
+    return data;
+  })
+  .catch(error => {
+    console.error(
+      "[RoomPlantLab] 반려동물 정보 로딩 실패",
+      error
+    );
+
+    return {};
+  });
+       
       if (!Array.isArray(plants) || plants.length === 0) {
         throw new Error("식물 데이터가 없습니다.");
       }
@@ -218,7 +254,8 @@
 
       window.rplData = {
         ...content,
-        plants
+        plants,
+        pets
       };
 
       await loadScript(CONFIG.screens);
