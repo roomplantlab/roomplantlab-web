@@ -277,8 +277,116 @@ content["photos"] = [
 
 
 # ==========================================
-# 09. 최종 데이터 검증
+# 08-1. 대표 사진 및 상세 사진 자동 연결
 # ==========================================
+
+photo_file = DATA / "photos.json"
+
+photo_count = 0
+
+if photo_file.is_file():
+
+    by_id = {
+        p["id"]: p
+        for p in plants
+    }
+
+    seen = set()
+
+    for row in read_json("photos.json"):
+
+        path = row["detail"]
+
+        match = re.fullmatch(
+            r"detail/([a-z][a-z0-9-]*)[.]webp",
+            path
+        )
+
+        # 상세 사진 경로 및 중복 검사
+        if not match or path in seen:
+
+            raise ValueError(
+                f"상세 사진 경로 확인: {path}"
+            )
+
+        seen.add(path)
+
+        plant = by_id.get(match[1])
+
+        file = IMAGES / path
+
+        # 아직 등록되지 않은 식물 또는 사진은 건너뛰기
+        if plant is None or not file.is_file():
+
+            continue
+
+        # 식물 학명과 사진 데이터 학명 대조
+        if (
+            plant["latin"].strip().casefold()
+            != row["latin"].strip().casefold()
+        ):
+
+            raise ValueError(
+                f"상세 사진 학명 불일치: {path}"
+            )
+
+        # WebP 이미지 형식 검사
+        with file.open("rb") as stream:
+
+            header = stream.read(12)
+
+        if (
+            header[:4] != b"RIFF"
+            or header[8:12] != b"WEBP"
+        ):
+
+            raise ValueError(
+                f"상세 WebP 오류: {path}"
+            )
+
+        # 대표 및 상세 사진 출처 검사
+        for key in ("credit", "detailCredit"):
+
+            a = row[key]
+
+            if not (
+                isinstance(a, list)
+                and len(a) == 5
+                and all(
+                    isinstance(v, str)
+                    and v.strip()
+                    for v in a
+                )
+                and all(
+                    a[j].startswith("https://")
+                    for j in (1, 4)
+                )
+            ):
+
+                raise ValueError(
+                    f"사진 출처 확인: {path}"
+                )
+
+        # 대표 사진 출처 연결
+        plant["coverCredit"] = row["credit"]
+
+        # 동일 사진은 중복 연결하지 않음
+        if row["credit"] == row["detailCredit"]:
+
+            continue
+
+        # 상세 사진 및 출처 연결
+        plant["detailPhoto"] = "images/" + path
+
+        plant["detailCredit"] = row["detailCredit"]
+
+        photo_count += 1
+
+print(
+    "상세 사진 별도 연결:",
+    photo_count,
+    "종"
+)
 
 if len(content["entries"]) != len(plants) + len(symptoms) + len(other_entries):
 
