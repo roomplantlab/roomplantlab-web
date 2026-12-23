@@ -639,9 +639,11 @@
 
     const demoLikes = (i) => ((i * 37 + 23) % 101) + Number(likes.has(i));
     function catalogRow(i) {
-      return `<div class="catalogRow">${line(
-        i
-      )}<button data-save="${i}" aria-label="${esc(
+      return `<div class="catalogRow">${line(i).replace(
+  "<img ",
+  '<img loading="lazy" decoding="async" '
+)}
+    <button data-save="${i}" aria-label="${esc(
         nameAt(i)
       )} 관심 식물 저장" aria-pressed="${likes.has(
         i
@@ -1418,85 +1420,233 @@
       return (pet === 2 || row[2] === "N") && (pet === 1 || row[3] === "N");
     }
     function petCard(p) {
-      const [ref, sci, dog, cat, kind] = petData[p.id] || [
-        "",
-        "",
-        "U",
-        "U",
-        "u",
-      ];
-      const names = {
-        N: "비독성",
-        T: "독성 있음",
-        U: "확인 필요",
-        X: "자료 상충",
-      };
-      const source = ref.startsWith("news/")
-        ? "https://www.aspca.org/" + ref
-        : "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/" +
-          ref;
-      const extra = {
-        melon:
-          "ASPCA는 수박페페를 Peperomia argyreia로 표기해요. 도감은 영국 왕립식물원 큐의 학명 Peperomia argyraea를 따랐어요. 반려동물이 잎을 씹지 않게 해 주세요.",
-        spider:
-          "ASPCA 식물 목록은 비독성으로 분류하지만, 2019년 안내 글에서는 개와 고양이에게 약한 독성이 있다고 설명해요. 추천에서는 제외했어요.",
-        bunny:
-          "독성과 별개로 미세한 가시가 입과 피부에 박힐 수 있어 추천에서 제외했어요.",
-        jasmine: "속 전체에 대한 자료라 이 종은 추천에서 제외했어요.",
-        lemon:
-          "ASPCA의 Lemon 항목은 Citrus limonia로 표기돼 있어 이 도감의 학명과 달라요. 잎과 과피를 먹지 않게 해 주세요.",
-        rubber:
-          "ASPCA에서 비독성으로 안내하는 American Rubber Plant는 청페페예요. 인도고무나무와 다른 식물입니다.",
-        hibiscus:
-          "ASPCA의 Hibiscus 항목은 무궁화(Hibiscus syriacus)로, 하와이무궁화와 다른 종이에요.",
-      };
-      const note =
-        extra[p.id] ||
-        {
-          T: "잎이나 줄기를 씹지 못하도록 반려동물이 접근할 수 없는 곳에 두세요.",
-          U: "이 식물과 일치하는 ASPCA 근거를 확인하지 못했어요. 비독성으로 간주하지 말고 접근을 막아 주세요.",
-          N: "비독성으로 분류돼도 먹으면 배탈이 날 수 있어요. 씹거나 삼키지 않도록 관리하세요.",
-        }[dog];
-      const label = {
-        e: "같은 학명",
-        s: "다른 학명으로 등재",
-        g: "속 단위 자료",
-        v: "기존 속명 기준",
-        l: "영문명 기준 · 학명 철자 차이",
-        a: "ASPCA 독성 안내",
-        u: "목록 대조",
-      }[kind];
-      const link = (url, title) =>
-        `<a href="${url}" target="_blank" rel="noopener noreferrer">${title} ↗</a>`;
-      return `<section class="petCard"><h2>반려동물 독성</h2><div class="petPair">${[
-        dog,
-        cat,
-      ]
-        .map(
-          (v, j) =>
-            `<div class="pet${v}">${j ? "고양이" : "강아지"}<strong>${
-              names[v]
-            }</strong></div>`
-        )
-        .join(
-          ""
-        )}</div><p>${note}</p><details><summary>판단 근거와 주의사항</summary><p>ASPCA · ${label} ${esc(
-        sci || p.latin
-      )}</p>${ref ? link(source, "ASPCA 원문") : ""}${
-        dog === "X"
-          ? link(
-              "https://www.aspca.org/news/houseplant-safe-your-pets",
-              "2019년 안내 글"
-            )
+
+  const [ref, sci, dog, cat, kind] =
+    petData[p.id] || ["", "", "U", "U", "u"];
+
+  const labels = {
+    N: "비독성",
+    T: "독성 있음",
+    U: "정보 부족",
+    X: "먹으면 배탈 가능"
+  };
+
+  const basis = {
+    e: "학명 일치",
+    s: "다른 학명으로 등재",
+    g: "같은 속에 대한 자료",
+    v: "이전 속명 기준",
+    l: "학명 철자 차이",
+    a: "ASPCA 안내 글"
+  };
+
+  const base = "https://www.aspca.org/";
+
+  const list =
+    base +
+    "pet-care/aspca-poison-control/toxic-and-non-toxic-plants";
+
+  const link = (url, title) =>
+    `<a href="${url}"
+        target="_blank"
+        rel="noopener noreferrer">
+        ${title} ↗
+    </a>`;
+
+
+  /* ====================================
+     공통 안내 문구
+  ==================================== */
+
+  const notes = {
+
+    N:
+      "강아지와 고양이에게 비독성으로 분류돼요. " +
+      "다만 잎을 먹으면 배탈이 날 수 있어요. " +
+      "평소 식물을 씹는다면 닿지 않는 곳에 두세요.",
+
+    T:
+      "잎이나 줄기 등 식물의 일부를 먹으면 " +
+      "중독 증상이 나타날 수 있어요. " +
+      "반려동물이 닿지 않는 곳에 두세요.",
+
+    U:
+      "이 식물의 독성 여부를 판단할 자료를 " +
+      "아직 도감에 연결하지 못했어요. " +
+      "확인 전에는 반려동물이 먹지 못하는 곳에 두세요.",
+
+    X:
+      "잎을 먹으면 구토나 설사가 생길 수 있어요. " +
+      "식물을 자주 씹는 반려동물이 있다면 " +
+      "닿지 않는 곳에 두세요."
+
+  };
+
+
+  /* ====================================
+     식물별 추가 설명
+  ==================================== */
+
+  const extra = {
+
+    spider:
+      "ASPCA 식물 목록은 비독성으로 분류하지만, " +
+      "2019년 안내 글에서는 약한 독성과 " +
+      "위장 자극 가능성을 설명해요. " +
+      "두 안내가 달라 반려동물 맞춤 추천에서는 제외했어요.",
+
+    rubber:
+      "영문명이 비슷한 American Rubber Plant는 " +
+      "청페페로, 인도고무나무와 다른 식물이에요.",
+
+    hibiscus:
+      "ASPCA에 등록된 무궁화와 하와이무궁화는 " +
+      "서로 다른 종이에요. " +
+      "무궁화의 독성 정보를 그대로 적용하지 않았어요.",
+
+    lemon:
+      "ASPCA의 Lemon 항목과 " +
+      "이 도감에 등록된 레몬나무의 학명이 달라요. " +
+      "잎이나 껍질을 먹지 않도록 주의해 주세요.",
+
+    bunny:
+      "독성과 별개로 작은 가시가 입이나 피부에 " +
+      "박힐 수 있어 주의가 필요해요.",
+
+    jasmine:
+      "자스민은 종류가 다양해요. " +
+      "현재 자료는 같은 속의 식물을 대상으로 하므로 " +
+      "맞춤 추천에서는 제외했어요.",
+
+    oregano:
+      "ASPCA가 독성으로 분류한 대상은 " +
+      "Origanum vulgare hirtum이에요. " +
+      "섭취 시 구토나 설사가 발생할 수 있어요. " +
+      "도감의 오레가노 전체에 동일한 판정을 " +
+      "적용하지 않았어요.",
+
+    melon:
+      "ASPCA의 학명 표기와 도감에서 사용하는 " +
+      "학명 사이에 철자 차이가 있어요."
+
+  };
+
+
+  /* ====================================
+     반려동물별 안내
+  ==================================== */
+
+  const note =
+    dog === cat
+      ? notes[dog]
+      : "강아지와 고양이의 독성 정보를 각각 확인해 주세요.";
+
+  const url =
+    ref.startsWith("news/")
+      ? base + ref
+      : list + "/" + ref;
+
+
+  /* ====================================
+     상세 화면 생성
+  ==================================== */
+
+  return `
+    <section class="petCard">
+
+      <h2>반려동물 독성</h2>
+
+      <div class="petPair">
+
+        ${[dog, cat].map((value, index) => `
+
+          <div class="pet${value}">
+
+            ${index === 0 ? "강아지" : "고양이"}
+
+            <strong>
+              ${labels[value]}
+            </strong>
+
+          </div>
+
+        `).join("")}
+
+      </div>
+
+      <p>${note}</p>
+
+      ${
+        kind === "g"
+          ? `
+            <p>
+              같은 속의 식물에 대한 자료예요.
+              개별 종과 품종에 따라 차이가 있을 수 있어요.
+            </p>
+          `
           : ""
-      }${link(
-        "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
-        "강아지 목록"
-      )}${link(
-        "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
-        "고양이 목록"
-      )}<p>식물을 먹은 것으로 의심되면 식물 사진과 섭취 시각을 준비해 동물병원에 바로 문의하세요.</p></details></section>`;
-    }
+      }
+
+      ${
+        extra[p.id]
+          ? `<p>${extra[p.id]}</p>`
+          : ""
+      }
+
+      <details>
+
+        <summary>판단 근거와 출처</summary>
+
+        <p>
+          도감 학명 · ${esc(p.latin)}
+        </p>
+
+        ${
+          ref
+            ? `
+              <p>
+                ASPCA ·
+                ${basis[kind] || "참고 자료"}
+                · ${esc(sci)}
+              </p>
+
+              ${link(url, "ASPCA 원문")}
+            `
+            : ""
+        }
+
+        ${
+          p.id === "spider"
+            ? link(
+                base + "news/houseplant-safe-your-pets",
+                "2019년 안내 글"
+              )
+            : ""
+        }
+
+        ${
+          p.id === "oregano"
+            ? link(
+                list + "/oregano",
+                "오레가노 참고 자료"
+              )
+            : ""
+        }
+
+        ${link(list, "ASPCA 전체 목록")}
+
+        <p>
+          독성 식물이나 종류가 불확실한 식물을 먹었거나
+          이상 증상이 있다면 식물 사진과 먹은 시간을
+          준비해 동물병원에 바로 문의하세요.
+        </p>
+
+      </details>
+
+    </section>
+  `;
+
+}
     function quizCTA() {
       return '<button class="quizCTA" onclick="quiz()"><span>우리 집에 맞는 식물은?</span><b>맞춤 추천 받기 ›</b></button>';
     }
@@ -1554,185 +1704,564 @@
       qstep = editing ? 8 : qstep + 1;
       quizDraw();
     }
-    function rankPlants(a) {
-      const [light, place, water, exp, pet, size, goal, effort] = a;
-      return plants
-        .map((p, i) => {
-          const ref = petData[p.id]?.[0];
-          const sun = /풍부|점진적|직사광이 충분/.test(p.light),
-            morning = p.light.includes("아침 햇빛");
-          if (!petOK(p.id, pet)) return null;
-          if (![sun, morning || !sun, !sun && !morning, !!p.shade][light])
-            return null;
-          const scale = smallKinds.has(p.id) ? 0 : largeKinds.has(p.id) ? 2 : 1;
-          const level = ["쉬움", "보통", "세심한 관리"].indexOf(p.level);
-          const moisture = p.dry ? 2 : /살짝|시작/.test(p.water) ? 0 : 1;
-          const group = ["관엽식물", "꽃식물", "과실수", "허브", "다육식물"][
-            goal
-          ];
-          const yes = group && groupFor(group).ids.has(p.id);
-          const roomFit = [
-            scale === 2,
-            scale < 2,
-            light === 0 ? sun : morning || scale !== 0,
-            scale === 0,
-          ][place];
-          const waterFit = water <= moisture;
-          const reasons = [],
-            notes = [];
-          let score = light === 1 && morning ? 7 : 0;
-          if (group) {
-            if (yes) {
-              score += 35;
-              reasons.push(
-                [
-                  "잎과 수형을 감상하기 좋은 관엽식물이에요.",
-                  "꽃을 감상하고 싶다는 취향에 맞아요.",
-                  "열매를 키워 보고 싶다면 고려할 만한 과실수예요. 실내 결실은 환경에 따라 달라져요.",
-                  "향을 즐기고 싶을 때 고를 수 있는 허브예요.",
-                  "다육식물을 키우고 싶은 취향에 맞아요.",
-                ][goal]
-              );
-            } else notes.push(group + " 외의 대안이에요.");
-          }
-          if (size < 3) {
-            if (scale === size) score += 20;
-            else {
-              score -= Math.abs(scale - size) * 6;
-              notes.push(
-                "예상 크기는 " + ["소형", "중형", "대형"][scale] + "이에요."
-              );
-            }
-          }
-          if (roomFit) {
-            score += 10;
-            reasons.push(
-              [
-                "거실 바닥에서 키울 만큼 크게 자라는 편이에요.",
-                "선반에 올려 키우기 좋은 크기예요.",
-                "선택한 실내 베란다의 빛과 잘 맞아요.",
-                "책상 한쪽에 놓기 좋은 소형이에요.",
-              ][place]
-            );
-          }
-          if (waterFit) {
-            score += 12;
-            if (water === 2)
-              reasons.push(
-                "흙이 충분히 마른 뒤 물을 주는 편이라 가끔 점검하는 습관과 잘 맞아요."
-              );
-          } else {
-            score -= 18 * (water - moisture);
-            notes.push("흙 상태를 지금보다 자주 확인해야 할 수 있어요.");
-          }
-          if (exp >= level) {
-            score += 8;
-            if (!exp)
-              reasons.push("도감 난이도가 쉬워 첫 식물로 도전하기 좋아요.");
-          } else {
-            score -= 8;
-            notes.push("지금까지 키운 식물보다 관리가 까다로울 수 있어요.");
-          }
-          if (level <= effort) score += 10;
-          else {
-            score -= 14;
-            notes.push("원하는 수준보다 관리에 손이 더 가요.");
-          }
-          if (effort === 2 && exp === 2) score += level * 3;
-          if (place === 3 && scale === 2)
-            notes.push("크면 책상에서 바닥으로 옮길 자리가 필요해요.");
-          if (light === 1 && !morning)
-            notes.push("아침 직사광선은 커튼으로 걸러 주세요.");
-          if (light === 3 && p.light === "밝은 간접광, 반그늘도 가능")
-            reasons.unshift("반그늘에도 적응할 수 있어요.");
-          if (!reasons.length)
-            reasons.push(
-              [
-                "햇빛이 오래 드는 창가에 두기 좋은 식물이에요.",
-                "아침에 빛이 드는 창가에서 키울 수 있어요.",
-                "밝은 간접광을 선호해 커튼을 통과한 빛이 잘 맞아요.",
-                "은은한 반그늘을 견딜 수 있어요.",
-              ][light]
-            );
-          return { i, p, score, ref, reasons, notes, scale };
-        })
-        .filter(Boolean)
-        .sort(
-          (x, y) =>
-            y.score - x.score || x.notes.length - y.notes.length || x.i - y.i
-        );
+   function rankPlants(a) {
+
+  const [
+    light,
+    place,
+    water,
+    exp,
+    pet,
+    size,
+    goal,
+    effort
+  ] = a;
+
+  const group = [
+    "관엽식물",
+    "꽃식물",
+    "과실수",
+    "허브",
+    "다육식물"
+  ][goal];
+
+  const out = [];
+
+
+  /* ====================================
+     식물 100종 전체 평가
+  ==================================== */
+
+  plants.forEach((p, i) => {
+
+
+    /* 01. 반려동물 조건 */
+
+    if (!petOK(p.id, pet)) {
+      return;
     }
-    function quizResults() {
-      const all = rankPlants(answers),
-        pet = answers[4],
-        best = all.slice(0, 3);
-      const summary = quizSteps
-        .map(
-          ([k, , , opts], j) =>
-            `<button onclick="qstep=${j};quizDraw()"><b>${k}</b><span>${
-              opts[answers[j]]
-            } ›</span></button>`
-        )
-        .join("");
-      const cards = best
-        .map(
-          ({ p, i, ref, reasons, notes, scale }, j) =>
-            `<article class="qResult"><button class="qPlant" onclick="view(${i})"><img src="${img(
-              i
-            )}" alt=""><span><small>추천 ${j + 1} · ${
-              ["소형", "중형", "대형"][scale]
-            } · ${p.level}</small><strong>${
-              p.name
-            }</strong><em>식물 도감 보기 ›</em></span></button><h3>추천 이유</h3><p>${reasons
-              .slice(0, 2)
-              .join(" ")}</p><div class="qCare"><div><b>햇빛</b><span>${
-              p.light
-            }</span></div><div><b>물 주기</b><span>${
-              p.water
-            }</span></div></div><p class="tip31"><b>관리 팁</b> ${esc(
-              p.tip
-            )}</p>${
-              notes.length
-                ? `<p class="qWarn"><b>확인할 점</b> ${notes.join(" ")}</p>`
-                : ""
-            }${
-              pet
-                ? `<a href="https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/${ref}" target="_blank" rel="noopener noreferrer">ASPCA 반려동물 정보 ↗</a>`
-                : ""
-            }</article>`
-        )
-        .join("");
-      show(
-        best.length ? "우리 집에 추천하는 식물" : "조건을 다시 살펴볼까요?",
-        `<div class="qPanel"><p>${
-          best.length
-            ? "도감 " +
-              plants.length +
-              "종 중 " +
-              (pet ? "채광과 반려동물 조건에" : "채광 조건에") +
-              " 맞는 식물은 " +
-              all.length +
-              "종이에요. 공간과 취향, 관리 습관을 고려해 " +
-              best.length +
-              "종을 추천해요."
-            : "선택한 조건에 맞는 식물을 찾지 못했어요."
-        }</p>${
-          pet
-            ? `<div class="note">${
-                pet === 4
-                  ? "현재는 강아지와 고양이에 대한 독성 정보만 제공해요. 다른 반려동물과 함께 키워도 되는지 궁금하다면 수의사에게 식물의 학명을 알려 주고 문의해 주세요."
-                  : "ASPCA에서 " +
-                    animalLabels[pet] +
-                    "에게 독성이 없다고 분류한 식물만 포함했어요. 반려동물이 식물을 먹지 않도록 해 주세요."
-              }</div>`
-            : ""
-        }${
-          !best.length && pet !== 4
-            ? "<p>화분을 다른 곳에 둘 수 있다면 채광 조건을 다시 선택해 보세요.</p>"
-            : ""
-        }<details class="qEdit"><summary>내 답변 확인 및 수정</summary><div class="edit31">${summary}</div></details>${cards}<div class="actions30"><button onclick="document.querySelector(&quot;.qEdit&quot;).open=true;document.querySelector(&quot;.qEdit summary&quot;).focus();document.querySelector(&quot;.qEdit&quot;).scrollIntoView({block:&quot;center&quot;})">답변 수정하기</button><button onclick="quizStart()">처음부터 다시 하기</button></div></div>`
+
+    if (
+      pet &&
+      petData[p.id][4] === "g"
+    ) {
+      return;
+    }
+
+
+    /* 02. 채광 조건 */
+
+    const sun =
+      /풍부|점진적|직사광이 충분/.test(p.light);
+
+    const morning =
+      p.light.includes("아침 햇빛");
+
+    const lightMatch = [
+      sun,
+      !sun,
+      !sun && !morning,
+      !!p.shade
+    ];
+
+    if (!lightMatch[light]) {
+      return;
+    }
+
+
+    /* 03. 식물 크기 */
+
+    const scale =
+      smallKinds.has(p.id)
+        ? 0
+        : largeKinds.has(p.id)
+          ? 2
+          : 1;
+
+    if (
+      size < 3 &&
+      size !== scale
+    ) {
+      return;
+    }
+
+
+    /* 04. 설치 공간 */
+
+    if (
+      (place === 1 || place === 3) &&
+      scale === 2
+    ) {
+      return;
+    }
+
+
+    /* 05. 관리 난이도 */
+
+    const level = [
+      "쉬움",
+      "보통",
+      "세심한 관리"
+    ].indexOf(p.level);
+
+    if (level < 0) {
+      return;
+    }
+
+    if (level > effort) {
+      return;
+    }
+
+    if (
+      exp === 0 &&
+      level === 2
+    ) {
+      return;
+    }
+
+
+    /* 06. 물 관리 빈도 */
+
+    if (
+      water === 2 &&
+      !p.dry
+    ) {
+      return;
+    }
+
+
+    /* ====================================
+       필수 조건 통과 후 점수 계산
+    ==================================== */
+
+    let score = 0;
+
+    const reasons = [];
+
+    const notes = [];
+
+
+    /* 크기 적합성 */
+
+    if (size < 3) {
+
+      reasons.push([
+
+        "탁상용으로 고른 소형 식물이에요.",
+
+        "원하신 중간 크기의 식물이에요.",
+
+        "바닥에 놓고 키우기 좋은 대형 식물이에요."
+
+      ][scale]);
+
+    }
+
+
+    /* 관리 난이도 */
+
+    if (level === 0) {
+
+      reasons.push(
+        "도감에서 관리가 쉬운 식물로 분류했어요."
       );
+
     }
+
+    if (level > exp) {
+
+      notes.push(
+        "처음 키운다면 흙 상태를 자주 살펴보세요."
+      );
+
+    }
+
+
+    /* 취향 적합성 */
+
+    if (
+      group &&
+      groupFor(group).ids.has(p.id)
+    ) {
+
+      score += 20;
+
+      reasons.unshift(
+        "선호하신 " + group + "에 속해요."
+      );
+
+    } else if (group) {
+
+      notes.push(
+        group + " 외에 고려할 수 있는 식물이에요."
+      );
+
+    }
+
+
+    /* 공간 적합성 */
+
+    const roomFit = [
+
+      scale === 2,
+
+      scale === 1,
+
+      sun || morning,
+
+      scale === 0
+
+    ][place];
+
+    if (roomFit) {
+
+      score += 8;
+
+    }
+
+
+    /* 재배 경험 */
+
+    if (level <= exp) {
+
+      score += 10;
+
+    }
+
+
+    /* 물 관리 습관 */
+
+    if (
+      water === 1 &&
+      p.dry
+    ) {
+
+      score += 5;
+
+    }
+
+
+    /* 채광 세부 조건 */
+
+    if (
+      light === 1 &&
+      !morning
+    ) {
+
+      notes.push(
+        "아침 직사광선은 커튼으로 걸러 주세요."
+      );
+
+    }
+
+    if (
+      light === 1 &&
+      morning
+    ) {
+
+      score += 6;
+
+    }
+
+
+    /* 기본 추천 이유 */
+
+    if (!reasons.length) {
+
+      reasons.push(
+        "선택한 채광과 관리 난이도에 맞아요."
+      );
+
+    }
+
+
+    /* 추천 결과 저장 */
+
+    out.push({
+
+      p,
+      i,
+      scale,
+      score,
+      reasons,
+      notes,
+      ref: petData[p.id]?.[0]
+
+    });
+
+  });
+
+
+  /* 추천 점수 정렬 */
+
+  return out.sort((a, b) =>
+
+    b.score - a.score ||
+
+    a.notes.length - b.notes.length ||
+
+    a.i - b.i
+
+  );
+
+}
+   function quizResults() {
+
+  const all = rankPlants(answers);
+
+  const best = all.slice(0, 3);
+
+  const pet = answers[4];
+
+
+  /* 결과 안내 */
+
+  const hint =
+
+    pet === 4
+
+      ? "현재는 강아지와 고양이에 대한 " +
+        "독성 정보만 제공하고 있어요."
+
+      : best.length
+
+        ? "필수 조건에 맞는 " +
+          all.length +
+          "종 중 " +
+          best.length +
+          "종을 추천해요."
+
+        : "선택한 조건을 모두 만족하는 식물이 없어요. " +
+          "놓을 수 있는 화분 크기나 " +
+          "관리 난이도를 다시 살펴보세요.";
+
+
+  /* 선택한 답변 목록 */
+
+  const summary = quizSteps.map(
+
+    ([key, , , opts], j) => `
+
+      <button onclick="qstep=${j};quizDraw()">
+
+        <b>${key}</b>
+
+        <span>
+          ${opts[answers[j]]} ›
+        </span>
+
+      </button>
+
+    `
+
+  ).join("");
+
+
+  /* 추천 카드 */
+
+  const cards = best.map(
+
+    ({
+      p,
+      i,
+      scale,
+      reasons,
+      notes
+    }, j) => `
+
+      <article class="qResult">
+
+        <button
+          class="qPlant"
+          onclick="view(${i})"
+        >
+
+          <img
+            src="${img(i)}"
+            alt="${esc(p.name)}"
+            decoding="async"
+          >
+
+          <span>
+
+            <small>
+              추천 ${j + 1} ·
+              ${["소형", "중형", "대형"][scale]} ·
+              ${p.level}
+            </small>
+
+            <strong>
+              ${esc(p.name)}
+            </strong>
+
+            <em>
+              식물 도감 보기 ›
+            </em>
+
+          </span>
+
+        </button>
+
+        <h3>추천 이유</h3>
+
+        <p>
+          ${reasons.join(" ")}
+        </p>
+
+        <div class="qCare">
+
+          <div>
+
+            <b>햇빛</b>
+
+            <span>
+              ${esc(p.light)}
+            </span>
+
+          </div>
+
+          <div>
+
+            <b>물 주기</b>
+
+            <span>
+              ${esc(p.water)}
+            </span>
+
+          </div>
+
+        </div>
+
+        <p class="tip31">
+
+          <b>관리 팁</b>
+
+          ${esc(p.tip)}
+
+        </p>
+
+        ${
+          notes.length
+
+            ? `
+              <p class="qWarn">
+
+                <b>확인할 점</b>
+
+                ${notes.join(" ")}
+
+              </p>
+            `
+
+            : ""
+
+        }
+
+        ${
+          pet && petData[p.id]?.[0]
+
+            ? `
+              <a
+                href="https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/${petData[p.id][0]}"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                ASPCA 반려동물 정보 ↗
+              </a>
+            `
+
+            : ""
+
+        }
+
+      </article>
+
+    `
+
+  ).join("");
+
+
+  /* 최종 결과 출력 */
+
+  show(
+
+    best.length
+
+      ? "우리 집에 추천하는 식물"
+
+      : "조건을 다시 살펴볼까요?",
+
+    `
+
+      <div class="qPanel">
+
+        <p>${hint}</p>
+
+        ${
+          pet > 0 && pet < 4
+
+            ? `
+
+              <div class="note">
+
+                선택한 반려동물에게 비독성으로
+                분류된 식물만 고려했어요.
+
+                같은 속에 대한 자료만 있거나
+                자료별 안내가 다른 식물은 제외했어요.
+
+              </div>
+
+            `
+
+            : ""
+
+        }
+
+        <details
+          class="qEdit"
+          ${best.length ? "" : "open"}
+        >
+
+          <summary>
+            내 답변 확인 및 수정
+          </summary>
+
+          <div class="edit31">
+
+            ${summary}
+
+          </div>
+
+        </details>
+
+        ${cards}
+
+        <div class="actions30">
+
+          <button
+            onclick="const box=document.querySelector('.qEdit');box.open=true;box.scrollIntoView()"
+          >
+
+            답변 수정하기
+
+          </button>
+
+          <button onclick="quizStart()">
+
+            처음부터 다시 하기
+
+          </button>
+
+        </div>
+
+      </div>
+
+    `
+
+  );
+
+}
     function garden() {
       go("garden");
     }
