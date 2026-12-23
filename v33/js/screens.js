@@ -877,7 +877,7 @@
       show(
         [
           "통합 검색",
-          "식물 도감 · 100종",
+          "식물 도감",
           "증상 체크 · 50가지",
           "첫 화분을 들인 날부터",
         ][mode],
@@ -998,7 +998,7 @@
       else if (dogOn && catOn) {
 
         message =
-          "강아지와 고양이 모두에게 비독성으로 확인된 추천 대상만 보여드려요.";
+          "강아지와 고양이 모두에게 비독성으로 확인된 식물만 모았어요.";
 
       }
 
@@ -1138,8 +1138,48 @@
               : out.length + 1 + "건";
         }
         previous = [mode, f.value];
-        if (mode === 1) {
-          updateOrder();
+
+if (mode === 1) {
+
+  // ========================================
+  // 식물도감 전체 종수 및 검색 결과 표시
+  // ========================================
+
+  const total = plants.length;
+
+  const count = $("count");
+
+  count.textContent = count.textContent.replace(
+
+    /^(한글 보정 · .*? \/ )?(\d+)종/,
+
+    (_, prefix = "", n) => {
+
+      const resultCount = Number(n);
+
+      // 전체 식물 노출
+      if (resultCount === total) {
+
+        return prefix + "전체 " + total + "종";
+
+      }
+
+      // 검색 및 필터 적용
+      return (
+        prefix +
+        "전체 " +
+        total +
+        "종 중 " +
+        resultCount +
+        "종"
+      );
+
+    }
+
+  );
+
+  updateOrder();
+
           $("savedCount").textContent = "저장한 식물 " + likes.size + " ›";
           $("sortHint").textContent = ["popular", "least"].includes(
             catalogOrder
