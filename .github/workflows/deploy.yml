@@ -84,6 +84,8 @@ jobs:
           cp lab.html _site/
           cp story-*.html _site/
           cp media.js _site/
+          
+          cp -R v33 _site/
 
           echo "Deployment directory prepared."
 
