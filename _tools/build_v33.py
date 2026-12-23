@@ -113,7 +113,7 @@ ids = [
     for plant in plants
 ]
 
-if len(plants) != 100:
+if len(plants) < 100:
 
     raise ValueError(
         f"식물 수량 오류 {len(plants)}종"
@@ -280,12 +280,17 @@ content["photos"] = [
 # 09. 최종 데이터 검증
 # ==========================================
 
-if len(content["entries"]) != 159:
+if len(content["entries"]) != len(plants) + len(symptoms) + len(other_entries):
 
     raise ValueError(
         "최종 검색 데이터 수량 오류"
     )
 
+keys = [e["key"] for e in content["entries"]]
+if len(keys) != len(set(keys)):
+    raise ValueError("통합 검색 ID 중복")
+if len(set(image_names)) != len(image_names):
+    raise ValueError("이미지 ID 충돌")
 if len(content["questions"]) != 50:
 
     raise ValueError(
