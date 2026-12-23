@@ -2279,6 +2279,8 @@ function quizResults() {
         c.remove();
       }
       for (let a of el.querySelectorAll("a[href]")) {
+            // 맞춤 추천과 반려동물 독성 정보의 출처 유지
+        if (a.closest('.qResult, .petCard')) continue;
         if (/youtube[.]com|youtu[.]be|instagram[.]com/.test(a.hostname)) {
           a.rel = "noopener noreferrer";
           continue;
