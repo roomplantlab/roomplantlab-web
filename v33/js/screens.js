@@ -170,10 +170,49 @@
         "허브류|허브식물|허브종류|허브도감|herb|herbs",
         [...herbIds].join(" "),
       ],
+          [
+        "텃밭·작물",
+        "텃밭|작물|채소|텃밭작물",
+        "",
+      ],
+
+      [
+        "정원수·조경",
+        "정원수|조경|조경수",
+        "",
+      ],
+
+      [
+        "자원식물",
+        "자원식물류",
+        "",
+      ],
+
+      [
+        "식충식물",
+        "식충|벌레잡이식물",
+        "",
+      ],
+
+      [
+        "수생식물",
+        "수생|수중식물|물식물",
+        "",
+      ],
+
     ].map(([label, aliases, ids]) => ({
+
       label,
-      terms: [label, ...aliases.split("|")],
-      ids: new Set(ids.split(" ")),
+
+      terms: [
+        label,
+        ...aliases.split("|")
+      ].map(clean),
+
+      ids: new Set(
+        ids.split(" ").filter(Boolean)
+      ),
+
     }));
     for (const p of plants) {
 
@@ -189,10 +228,36 @@
 
     }
 
+    // ========================================
+    // 등록 식물이 없는 카테고리 자동 숨김
+    // ========================================
+
+    for (
+      let j = categories.length - 1;
+      j >= 0;
+      j--
+    ) {
+
+      const hasPlants = plants.some(
+        p => categories[j].ids.has(p.id)
+      );
+
+      if (!hasPlants) {
+
+        categories.splice(j, 1);
+
+      }
+
+    }
+
     const categoryIndex = new Map(
       categories.flatMap((c) => c.terms.map((t) => [t, c]))
     );
-    const groupFor = (k) => categoryIndex.get(k);
+        const groupFor = (k) =>
+
+      categoryIndex.get(
+        clean(k || "")
+      ); 
     const plantIndex = new Map();
     const catalogTerms = new Set();
     for (const p of plants) {
@@ -3293,9 +3358,9 @@ let guideText = changes.length
         '<div class="duo"><div><img alt="' +
           esc(n) +
           '" src="' +
-          img(i) +
+          (p.detailPhoto || img(i)) +
           '">' +
-          credit(i) +
+          (p.coverCredit ? "" : credit(i)) +
           "</div><div><b>" +
           esc(p.latin) +
           "</b><p>" +
@@ -3337,6 +3402,112 @@ let guideText = changes.length
       $("body")
         .querySelector(".careinfo")
         .insertAdjacentHTML("afterend", petCard(p));
+              // ========================================
+      // 대표 사진 및 상세 사진 출처 분리
+      // ========================================
+
+      if (p.coverCredit) {
+
+        const page = $("body");
+
+        const photo = page.querySelector(
+          ".duo img"
+        );
+
+        // 상세 이미지 로딩 실패 시 대표 이미지 사용
+        if (photo && p.detailPhoto) {
+
+          const fallback = () => {
+
+            photo.src = img(i);
+
+          };
+
+          photo.addEventListener(
+            "error",
+            fallback,
+            { once: true }
+          );
+
+          if (
+            photo.complete &&
+            !photo.naturalWidth
+          ) {
+
+            fallback();
+
+          }
+
+        }
+
+        // 사진별 출처 및 라이선스 생성
+        const source = (title, a) =>
+
+          '<p><b>' +
+
+          title +
+
+          '</b> · <a target="_blank" rel="noopener" href="' +
+
+          esc(a[1]) +
+
+          '">' +
+
+          esc(a[0]) +
+
+          '</a> · ' +
+
+          esc(a[2]) +
+
+          ' · <a target="_blank" rel="noopener" href="' +
+
+          esc(a[4]) +
+
+          '">' +
+
+          esc(a[3]) +
+
+          '</a></p>';
+
+        // 상세페이지 하단에 접힌 상태로 노출
+        page.insertAdjacentHTML(
+
+          "beforeend",
+
+          '<details class="sources">' +
+
+          '<summary>사진 출처 및 이용 조건</summary>' +
+
+          source(
+
+            p.detailPhoto
+              ? "대표 사진"
+              : "대표·상세 사진",
+
+            p.coverCredit
+
+          ) +
+
+          (
+
+            p.detailPhoto
+
+              ? source(
+                  "상세 사진",
+                  p.detailCredit
+                )
+
+              : ""
+
+          ) +
+
+          '<small>크기 조정 및 WebP 변환 · 화면에 따라 일부 잘림</small>' +
+
+          '</details>'
+
+        );
+
+      }
       const plantTags = categories.filter((c) => c.ids.has(p.id));
       if (plantTags.length)
         $("body")
