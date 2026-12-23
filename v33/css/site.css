@@ -1035,3 +1035,345 @@ footer a {
   }
 
 }
+/* ========================================
+   식물도감 반려동물 필터
+======================================== */
+
+#screen #choice button span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+#screen #choice svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  color: inherit;
+  stroke: currentColor;
+}
+
+#screen #choice button span {
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
+}
+
+/* 선택 상태 */
+
+#screen #choice button[aria-pressed="true"] span {
+  background: #175fcb;
+  color: #ffffff;
+}
+
+/* 선택되지 않은 상태 */
+
+#screen #choice button[aria-pressed="false"] span {
+  background: #f2f4f7;
+  color: #47566a;
+}
+
+/* 반려동물 안내 영역 */
+
+#screen #petHint:empty {
+  display: none;
+}
+
+#screen #petHint:not(:empty) {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+
+  margin: 8px 0 12px;
+  padding: 12px 15px;
+
+  background: #eff6ff;
+  border-radius: 12px;
+
+  color: #234e89;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.55;
+  letter-spacing: -0.025em;
+  word-break: keep-all;
+}
+
+/* 안내 아이콘 */
+
+#screen #petHint:not(:empty)::before {
+  content: "i";
+
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+
+  flex: 0 0 16px;
+  width: 16px;
+  height: 16px;
+
+  margin-top: 3px;
+
+  border: 1.5px solid #3182f6;
+  border-radius: 50%;
+
+  color: #1b64da;
+  font-size: 11px;
+  font-weight: 700;
+  font-family: Arial, sans-serif;
+  line-height: 1;
+  box-sizing: border-box;
+}
+
+/* PC 마우스 환경 */
+
+@media (hover: hover) and (pointer: fine) {
+
+  #screen #choice button[aria-pressed="false"]:hover span {
+    background: #e6effb;
+    color: #1b64da;
+  }
+
+  #screen #choice button[aria-pressed="true"]:hover span {
+    background: #1556bc;
+    color: #fff;
+  }
+
+}
+
+/* 모바일 필터 3열 2행 */
+
+@media (max-width: 520px) {
+
+  #screen #choice {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 3px 5px;
+    width: 100%;
+    margin-top: 12px;
+  }
+
+  #screen #choice button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-width: 0;
+    min-height: 44px;
+
+    padding: 0;
+    margin: 0;
+
+    background: transparent;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  #screen #choice button span {
+    width: 100%;
+    min-height: 36px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 3px;
+    padding: 8px 3px;
+
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: -0.04em;
+
+    border-radius: 20px;
+    white-space: nowrap;
+    box-sizing: border-box;
+  }
+
+  #screen #choice svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  #screen #choice button:active span {
+    opacity: 0.8;
+  }
+
+  #screen #petHint:not(:empty) {
+    margin-top: 9px;
+    padding: 11px 13px;
+    font-size: 13px;
+    border-radius: 10px;
+  }
+
+}
+
+/* 작은 모바일 화면 */
+
+@media (max-width: 360px) {
+
+  #screen #choice {
+    gap: 2px 4px;
+  }
+
+  #screen #choice button span {
+    font-size: 12px;
+    gap: 2px;
+    padding: 8px 2px;
+  }
+
+  #screen #choice svg {
+    width: 15px;
+    height: 15px;
+  }
+
+}
+
+/* ========================================
+   맞춤 추천 조건 변경 버튼
+======================================== */
+
+.quizEmpty .qSwap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  width: 100%;
+  min-height: 68px;
+
+  margin-top: 10px;
+  padding: 13px 15px;
+
+  background: #ffffff;
+  border: 1px solid #cddff9;
+  border-radius: 12px;
+
+  color: #191f28;
+  text-align: left;
+
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+
+  cursor: pointer;
+  word-break: keep-all;
+
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease,
+    transform 0.12s ease;
+}
+
+.quizEmpty .qSwap:first-of-type {
+  margin-top: 16px;
+}
+
+.quizEmpty .qSwap span {
+  flex: 1;
+  min-width: 0;
+  color: #191f28;
+  text-align: left;
+  line-height: 1.5;
+}
+
+.quizEmpty .qSwap small {
+  display: block;
+
+  margin-bottom: 4px;
+
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+
+  color: #52647d;
+}
+
+.quizEmpty .qSwap b {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+  white-space: nowrap;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  color: #1b64da;
+}
+
+.quizEmpty .qSwap:focus-visible {
+  outline: 3px solid #8ac0ff;
+  outline-offset: 3px;
+}
+
+/* PC 마우스 환경 */
+
+@media (hover: hover) and (pointer: fine) {
+
+  .quizEmpty .qSwap:hover {
+    background: #f8fbff;
+    border-color: #3182f6;
+  }
+
+  .quizEmpty .qSwap:hover b {
+    color: #1254c1;
+  }
+
+}
+
+/* 모바일 터치 */
+
+.quizEmpty .qSwap:active {
+  background: #e8f3ff;
+  transform: scale(0.985);
+}
+
+@media (max-width: 720px) {
+
+  .quizEmpty .qSwap {
+    min-height: 64px;
+    padding: 12px 14px;
+    gap: 10px;
+    border-radius: 12px;
+    font-size: 14px;
+  }
+
+  .quizEmpty .qSwap small {
+    font-size: 12px;
+    margin-bottom: 3px;
+  }
+
+  .quizEmpty .qSwap b {
+    font-size: 13px;
+  }
+
+}
+
+@media (max-width: 360px) {
+
+  .quizEmpty .qSwap {
+    padding: 12px;
+    gap: 8px;
+  }
+
+  .quizEmpty .qSwap b {
+    font-size: 12px;
+  }
+
+}
+
+/* 모션 감소 설정 */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .quizEmpty .qSwap,
+  #screen #choice button span {
+    transition: none;
+  }
+
+  .quizEmpty .qSwap:active {
+    transform: none;
+  }
+
+}
