@@ -1,637 +1,364 @@
 """
 RoomPlantLab V33
-기존 미리보기에서 화면 및 데이터 자동 분리
+독립형 데이터 빌드 및 검수
+
+기존 preview-v32.html을 사용하지 않습니다.
 """
 
 import json
 import re
+
 from pathlib import Path
 
 
 # ==========================================
-# 01. 경로 설정
+# 01. 기본 경로
 # ==========================================
 
-SOURCE = Path("assets/preview-v32.html")
+ROOT = Path("_site/v33")
 
-OUTPUT = Path("_site/v33")
+DATA = ROOT / "data"
 
-CSS_DIR = OUTPUT / "css"
-JS_DIR = OUTPUT / "js"
-DATA_DIR = OUTPUT / "data"
+IMAGES = ROOT / "images"
+
+
+print("RoomPlantLab V33 독립 빌드 시작")
 
 
 # ==========================================
-# 02. 필수 파일 확인
+# 02. JSON 읽기 및 저장
+# ==========================================
+
+def read_json(name):
+
+    path = DATA / name
+
+    if not path.is_file():
+
+        raise FileNotFoundError(
+            f"데이터 파일 누락 {path}"
+        )
+
+    return json.loads(
+        path.read_text(
+            encoding="utf-8"
+        )
+    )
+
+
+def save_json(name, obj):
+
+    (DATA / name).write_text(
+        json.dumps(
+            obj,
+            ensure_ascii=False,
+            separators=(",", ":")
+        ),
+        encoding="utf-8"
+    )
+
+
+# ==========================================
+# 03. 필수 파일 확인
 # ==========================================
 
 required_files = [
-    SOURCE,
-    Path("v33/index.html"),
-    Path("v33/css/site.css"),
-    Path("v33/css/mobile.css"),
-    Path("v33/css/home.css"),
-    Path("v33/js/app.js"),
+    ROOT / "index.html",
+    ROOT / "css" / "site.css",
+    ROOT / "css" / "mobile.css",
+    ROOT / "css" / "home.css",
+    ROOT / "css" / "screens.css",
+    ROOT / "js" / "app.js",
+    ROOT / "js" / "screens.js",
+    DATA / "plants.json",
+    DATA / "symptoms.json",
+    DATA / "content.json",
+    DATA / "manifest.json"
 ]
 
 for file in required_files:
 
     if not file.is_file():
-        raise FileNotFoundError(
-            f"필수 파일을 찾을 수 없습니다. {file}"
-        )
-
-
-# ==========================================
-# 03. 디렉터리 생성
-# ==========================================
-
-for directory in [
-    OUTPUT,
-    CSS_DIR,
-    JS_DIR,
-    DATA_DIR,
-]:
-    directory.mkdir(
-        parents=True,
-        exist_ok=True
-    )
-
-
-# ==========================================
-# 04. 파일 저장 함수
-# ==========================================
-
-def save_file(filename, text):
-
-    destination = OUTPUT / filename
-
-    destination.parent.mkdir(
-        parents=True,
-        exist_ok=True
-    )
-
-    destination.write_text(
-        text,
-        encoding="utf-8"
-    )
-
-    print(f"생성 완료 {destination}")
-
-
-def save_json(filename, data):
-
-    save_file(
-        filename,
-        json.dumps(
-            data,
-            ensure_ascii=False,
-            indent=2
-        )
-    )
-
-
-# ==========================================
-# 05. 기존 미리보기 읽기
-# ==========================================
-
-print("RoomPlantLab V33 자동 생성을 시작합니다.")
-
-source = SOURCE.read_text(
-    encoding="utf-8"
-)
-
-parts = re.split(
-    r"</?script>",
-    source
-)
-
-if len(parts) != 3:
-
-    raise ValueError(
-        "기존 미리보기의 script 구조를 확인해 주세요."
-    )
-
-head, javascript, tail = parts
-
-
-# ==========================================
-# 06. 식물 및 콘텐츠 데이터 추출
-# ==========================================
-
-import ast
-
-print("V33 데이터 변환을 시작합니다.")
-
-
-# ------------------------------------------
-# JavaScript 객체 데이터 읽기
-# ------------------------------------------
-
-def read_data(text, start):
-
-    token = re.compile(
-        r"""\s+|[A-Za-z_$][\w$]*|.""",
-        re.S
-    )
-
-    parts = []
-
-    depth = 0
-
-    i = start
-
-    while i < len(text):
-
-        # 문자열 내부의 문장과 HTML 보존
-
-        if text[i] in ('"', "'"):
-
-            quote = text[i]
-
-            j = i + 1
-
-            while (
-                j < len(text)
-                and text[j] != quote
-            ):
-
-                j += (
-                    2
-                    if text[j] == '\\'
-                    else 1
-                )
-
-            if j >= len(text):
-
-                raise ValueError(
-                    f"문자열 종료 누락 {i}"
-                )
-
-            value = text[i:j + 1]
-
-            # 작은따옴표 문자열 변환
-
-            if quote == "'":
-
-                value = json.dumps(
-                    ast.literal_eval(value),
-                    ensure_ascii=False
-                )
-
-            parts.append(value)
-
-            i = j + 1
-
-            continue
-
-        # 일반 데이터 읽기
-
-        m = token.match(text, i)
-
-        t = m.group()
-
-        i = m.end()
-
-        # 불필요한 공백 제거
-
-        if t.isspace():
-
-            continue
-
-        # 객체 및 배열 시작
-
-        if t in ('{', '['):
-
-            depth += 1
-
-        # 객체 및 배열 종료
-
-        elif t in ('}', ']'):
-
-            # 마지막 쉼표 제거
-
-            if parts and parts[-1] == ',':
-
-                parts.pop()
-
-            depth -= 1
-
-        # 따옴표 없는 속성명 변환
-
-        elif (
-            t.isidentifier()
-            and re.compile(r'\s*:').match(text, i)
-        ):
-
-            t = json.dumps(t)
-
-        parts.append(t)
-
-        # 최상위 객체 종료 시 반환
-
-        if depth == 0:
-
-            return json.loads(
-                ''.join(parts)
-            ), i
-
-    raise ValueError(
-        "데이터 끝을 찾지 못했습니다."
-    )
-
-
-# ------------------------------------------
-# 데이터 선언 위치 검색
-# ------------------------------------------
-
-data_pattern = re.compile(
-    r"(?:const|let|var)\s*"
-    r"\{[^{}]*\bplants\b[^{}]*\}"
-    r"\s*=\s*",
-    re.S
-)
-
-match = data_pattern.search(javascript)
-
-if match is None:
-
-    raise ValueError(
-        "식물 데이터 선언 위치를 찾을 수 없습니다."
-    )
-
-start = match.end()
-
-print(f"데이터 시작 위치 확인 {start}")
-
-
-# ------------------------------------------
-# 데이터 변환 실행
-# ------------------------------------------
-
-try:
-
-    data, end = read_data(
-        javascript,
-        start
-    )
-
-except Exception as error:
-
-    print("데이터 변환 실패")
-
-    print(f"오류 내용 {error}")
-
-    raise
-
-
-# ------------------------------------------
-# 데이터 유효성 확인
-# ------------------------------------------
-
-if not isinstance(data, dict):
-
-    raise ValueError(
-        "추출한 데이터가 객체 형식이 아닙니다."
-    )
-
-print("JavaScript 데이터 변환 성공")
-
-print(
-    "확인된 데이터 항목",
-    list(data.keys())
-)
-
-
-# ------------------------------------------
-# 필수 데이터 확인
-# ------------------------------------------
-
-required_keys = [
-    "plants",
-    "entries",
-    "questions",
-    "credits",
-    "care",
-    "photos",
-]
-
-for key in required_keys:
-
-    if key not in data:
-
-        raise ValueError(
-            f"필수 데이터가 없습니다. {key}"
-        )
-
-
-# ------------------------------------------
-# 식물 데이터 분리
-# ------------------------------------------
-
-plants = data.pop("plants")
-
-if len(plants) < 100:
-
-    raise ValueError(
-        f"식물 데이터가 부족합니다. {len(plants)}종"
-    )
-
-
-# ------------------------------------------
-# JSON 파일 생성
-# ------------------------------------------
-
-save_json(
-    "data/plants.json",
-    plants
-)
-
-save_json(
-    "data/content.json",
-    data
-)
-
-
-# ------------------------------------------
-# 생성 결과
-# ------------------------------------------
-
-print("--------------------------------")
-
-print(f"식물 데이터 {len(plants)}종")
-
-print(
-    f"콘텐츠 데이터 {len(data['entries'])}개"
-)
-
-print(
-    f"사진 데이터 {len(data['photos'])}개"
-)
-
-print("V33 데이터 분리 완료")
-
-print("--------------------------------")
-
-
-
-# ==========================================
-# 07. 기존 화면 JavaScript 분리
-# ==========================================
-
-javascript = (
-    javascript[:start]
-    + "window.rplData"
-    + javascript[end:]
-)
-
-
-# ==========================================
-# 08. 모바일 메뉴 개선
-# ==========================================
-
-javascript = javascript.replace(
-    "innerWidth>820",
-    "innerWidth>960"
-)
-
-javascript = javascript.replace(
-    "['탐색',",
-    "['주요 메뉴',"
-)
-
-javascript = javascript.replace(
-    "['나의 식물',",
-    "['기록과 보관',"
-)
-
-javascript = javascript.replace(
-    "&&(!q||q===$('find')?.value)",
-    "&&(path!=='list1'||"
-    "(q||'')===(categories.find("
-    "c=>c.label===$('find')?.value"
-    ")?.label||''))"
-)
-
-save_file(
-    "js/screens.js",
-    javascript
-)
-
-
-# ==========================================
-# 09. 기존 화면 디자인 분리
-# ==========================================
-
-styles = re.findall(
-    r"<style>(.*?)</style>",
-    head,
-    re.S
-)
-
-if not styles:
-
-    raise ValueError(
-        "기존 디자인을 찾을 수 없습니다."
-    )
-
-css = "\n".join(styles)
-
-
-# ==========================================
-# 10. 하단 탭바 홈 고정 색상 제거
-# ==========================================
-
-css = css.replace(
-    ".mobile button:first-child{color:var(--b)}",
-    ""
-)
-
-css = css.replace(
-    ".mobile button.active",
-    ".mobile button[aria-current=page]"
-)
-
-
-# ==========================================
-# 11. 터치 기기 호버 잔류 방지
-# ==========================================
-
-css = css.replace(
-    "button:hover,a:hover{color:var(--b)}",
-    "@media (hover:hover) and (pointer:fine)"
-    "{button:hover,a:hover{color:var(--b)}}"
-)
-
-css = css.replace(
-    ".qOptions button:hover",
-    ".qOptions button.mouseOver"
-)
-
-css = css.replace(
-    ".qa29 div button:is(:hover,:focus-visible)",
-    ".qa29 div button:is(.mouseOver,:focus-visible)"
-)
-
-css = css.replace(
-    ",#menuLinks button:hover",
-    ""
-)
-
-save_file(
-    "css/screens.css",
-    css
-)
-
-
-# ==========================================
-# 12. 기존 페이지 본문 추출
-# ==========================================
-
-body_start = head.index(
-    '<main id="reader"'
-)
-
-body = head[body_start:]
-
-
-# ==========================================
-# 13. V33 HTML 생성
-# ==========================================
-
-html = """<!DOCTYPE html>
-<html lang="ko">
-
-<head>
-
-  <meta charset="UTF-8">
-
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0, viewport-fit=cover"
-  >
-
-  <meta
-    name="robots"
-    content="noindex,nofollow"
-  >
-
-  <meta
-    name="referrer"
-    content="no-referrer"
-  >
-
-  <title>roomplantlab · v33 미리보기</title>
-
-  <meta
-    name="description"
-    content="식물도감, 증상 체크, 맞춤 식물 추천과 성장 기록을 제공하는 식물 연구소입니다."
-  >
-
-  <link
-    rel="stylesheet"
-    href="./css/site.css"
-  >
-
-  <link
-    rel="stylesheet"
-    href="./css/screens.css"
-  >
-
-  <link
-    rel="stylesheet"
-    href="./css/mobile.css"
-  >
-
-  <link
-    rel="stylesheet"
-    href="./css/home.css"
-  >
-
-</head>
-
-<body>
-
-  <div
-    id="v33Loading"
-    role="status"
-    aria-live="polite"
-  >
-    <strong>roomplantlab</strong>
-    식물 정보를 불러오고 있어요.
-  </div>
-
-  <noscript>
-    <style>
-      #reader {
-        display: block !important;
-      }
-
-      #v33Loading {
-        display: none !important;
-      }
-    </style>
-
-    <p>
-      전체 기능을 이용하려면
-      자바스크립트를 활성화해 주세요.
-    </p>
-  </noscript>
-
-"""
-
-html += body
-
-html += """
-<script src="./js/app.js"></script>
-"""
-
-html += tail
-
-save_file(
-    "index.html",
-    html
-)
-
-
-# ==========================================
-# 14. 결과 파일 검수
-# ==========================================
-
-generated_files = [
-    OUTPUT / "index.html",
-    CSS_DIR / "site.css",
-    CSS_DIR / "mobile.css",
-    CSS_DIR / "home.css",
-    CSS_DIR / "screens.css",
-    JS_DIR / "app.js",
-    JS_DIR / "screens.js",
-    DATA_DIR / "plants.json",
-    DATA_DIR / "content.json",
-]
-
-for file in generated_files:
-
-    if not file.is_file():
 
         raise FileNotFoundError(
-            f"생성 파일 누락 {file}"
+            f"필수 파일 누락 {file}"
         )
 
     if file.stat().st_size == 0:
 
         raise ValueError(
-            f"빈 파일이 생성되었습니다. {file}"
+            f"빈 파일 발견 {file}"
         )
 
 
 # ==========================================
-# 15. 최종 결과
+# 04. 독립 데이터 읽기
+# ==========================================
+
+plants = read_json("plants.json")
+
+symptoms = read_json("symptoms.json")
+
+content = read_json("content.json")
+
+manifest = read_json("manifest.json")
+
+
+# ==========================================
+# 05. 식물 데이터 검증
+# ==========================================
+
+ids = [
+    plant["id"]
+    for plant in plants
+]
+
+if len(plants) != 100:
+
+    raise ValueError(
+        f"식물 수량 오류 {len(plants)}종"
+    )
+
+if len(ids) != len(set(ids)):
+
+    raise ValueError(
+        "식물 ID 중복"
+    )
+
+if ids != manifest["plant_ids"]:
+
+    raise ValueError(
+        "식물 순서 또는 ID 변경 감지"
+    )
+
+for plant in plants:
+
+    plant_id = plant["id"]
+
+    if not re.fullmatch(
+        r"[a-z0-9-]+",
+        plant_id
+    ):
+
+        raise ValueError(
+            f"잘못된 식물 ID {plant_id}"
+        )
+
+    if not plant.get("name"):
+
+        raise ValueError(
+            f"식물명 누락 {plant_id}"
+        )
+
+    if plant["_search"]["key"] != (
+        "plant-" + plant_id
+    ):
+
+        raise ValueError(
+            f"식물 검색 연결 오류 {plant_id}"
+        )
+
+
+# ==========================================
+# 06. 증상 가이드 검증
+# ==========================================
+
+if len(symptoms) != 50:
+
+    raise ValueError(
+        f"증상 수량 오류 {len(symptoms)}개"
+    )
+
+symptom_keys = [
+    item["entry"]["key"]
+    for item in symptoms
+]
+
+if len(set(symptom_keys)) != 50:
+
+    raise ValueError(
+        "증상 ID 중복"
+    )
+
+if symptom_keys != manifest["symptom_keys"]:
+
+    raise ValueError(
+        "증상 가이드 순서 또는 ID 변경 감지"
+    )
+
+for item in symptoms:
+
+    if not item.get("questions"):
+
+        raise ValueError(
+            f"증상 질문 누락 {item['entry']['key']}"
+        )
+
+
+# ==========================================
+# 07. 이미지 검증
+# ==========================================
+
+image_names = ids + [
+    "hero",
+    "lab-1",
+    "lab-2",
+    "lab-3",
+    "lab-4",
+    "compare-hydrangea"
+]
+
+for name in image_names:
+
+    image = IMAGES / f"{name}.webp"
+
+    if not image.is_file():
+
+        raise FileNotFoundError(
+            f"이미지 누락 {image.name}"
+        )
+
+    with image.open("rb") as file:
+
+        header = file.read(12)
+
+    if (
+        header[:4] != b"RIFF"
+        or header[8:12] != b"WEBP"
+    ):
+
+        raise ValueError(
+            f"이미지 형식 오류 {image.name}"
+        )
+
+
+# ==========================================
+# 08. 기존 화면 기능과 데이터 연결
+# ==========================================
+
+if len(content["entries"]) != 9:
+
+    raise ValueError(
+        "기타 콘텐츠 데이터 수량 오류"
+    )
+
+plant_entries = [
+    plant.pop("_search")
+    for plant in plants
+]
+
+symptom_entries = [
+    item["entry"]
+    for item in symptoms
+]
+
+other_entries = content["entries"]
+
+content["entries"] = (
+    plant_entries
+    + symptom_entries
+    + other_entries
+)
+
+content["questions"] = {
+    item["entry"]["key"]: item["questions"]
+    for item in symptoms
+}
+
+content["care"] = [
+    plant.pop("_care")
+    for plant in plants[:8]
+]
+
+content["photos"] = [
+    f"images/{plant_id}.webp"
+    for plant_id in ids[8:]
+]
+
+
+# ==========================================
+# 09. 최종 데이터 검증
+# ==========================================
+
+if len(content["entries"]) != 159:
+
+    raise ValueError(
+        "최종 검색 데이터 수량 오류"
+    )
+
+if len(content["questions"]) != 50:
+
+    raise ValueError(
+        "최종 증상 데이터 수량 오류"
+    )
+
+
+# ==========================================
+# 10. 배포 데이터 생성
+# ==========================================
+
+save_json(
+    "plants.json",
+    plants
+)
+
+save_json(
+    "content.json",
+    content
+)
+
+
+# ==========================================
+# 11. 빌드 전용 파일 제외
+# ==========================================
+
+(DATA / "symptoms.json").unlink()
+
+(DATA / "manifest.json").unlink()
+
+
+# ==========================================
+# 12. 기존 대용량 이미지 포함 여부 확인
+# ==========================================
+
+check_files = [
+    ROOT / "js" / "screens.js",
+    ROOT / "css" / "screens.css",
+    DATA / "plants.json",
+    DATA / "content.json"
+]
+
+for file in check_files:
+
+    text = file.read_text(
+        encoding="utf-8"
+    )
+
+    if "data:image/webp;base64," in text:
+
+        raise ValueError(
+            f"분리되지 않은 WebP 이미지 발견 {file}"
+        )
+
+
+# ==========================================
+# 13. 최종 완료
 # ==========================================
 
 print("--------------------------------")
-print("RoomPlantLab V33 생성 완료")
+
+print("RoomPlantLab V33 독립 빌드 성공")
+
 print(f"식물도감 {len(plants)}종")
-print(f"생성 및 검수 파일 {len(generated_files)}개")
-print("기존 운영 페이지 유지")
+
+print(f"증상 가이드 {len(symptoms)}개")
+
+print(f"이미지 {len(image_names)}개")
+
+print(
+    f"통합 검색 데이터 {len(content['entries'])}개"
+)
+
+print("독립 데이터 연결 정상")
+
 print("--------------------------------")
