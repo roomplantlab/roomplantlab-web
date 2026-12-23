@@ -1,0 +1,749 @@
+name: RoomPlantLab Expand Catalog
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+
+  expand-catalog:
+
+    name: Expand Plant Catalog Structure
+
+    runs-on: ubuntu-latest
+
+    timeout-minutes: 10
+
+    steps:
+
+      - name: Checkout repository
+
+        uses: actions/checkout@v6
+
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Create migration branch
+
+        run: |
+          set -euo pipefail
+
+          BRANCH="feature/catalog-expansion-${GITHUB_RUN_ID}"
+
+          git switch -c "$BRANCH"
+
+          echo "BRANCH=$BRANCH" >> "$GITHUB_ENV"
+
+      - name: Update catalog structure
+
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib
+          import re
+
+          print("--------------------------------")
+          print("RoomPlantLab 식물도감 확장 시작")
+          print("--------------------------------")
+
+          def load(path, sha):
+
+              p = Path(path)
+
+              s = p.read_text(
+                  encoding="utf-8"
+              )
+
+              actual = hashlib.sha256(
+                  s.encode()
+              ).hexdigest()
+
+              if actual != sha:
+
+                  raise ValueError(
+                      "원본 변경 감지: "
+                      + path
+                      + " / 확인 후 재검수 필요"
+                  )
+
+              return p, s
+
+
+          # ===================================
+          # 1. V33 빌드 프로그램 개선
+          # ===================================
+
+          p, s = load(
+
+              "_tools/build_v33.py",
+
+              "0549dcff1db269f35983c15782258937574020be2c078352d7fd78b15e5bc186"
+
+          )
+
+          # 기존 100종 보호 및 추가 등록 허용
+
+          s = s.replace(
+
+              "len(plants) != 100",
+
+              "len(plants) < 100"
+
+          )
+
+          # 통합검색 수량 자동 계산
+
+          s = s.replace(
+
+              'len(content["entries"]) != 159',
+
+              'len(content["entries"]) != len(plants) + len(symptoms) + len(other_entries)'
+
+          )
+
+          # 검색 ID 및 이미지 충돌 검사
+
+          s = s.replace(
+
+              'if len(content["questions"])',
+
+              '''keys = [e["key"] for e in content["entries"]]
+          if len(keys) != len(set(keys)):
+              raise ValueError("통합 검색 ID 중복")
+          if len(set(image_names)) != len(image_names):
+              raise ValueError("이미지 ID 충돌")
+          if len(content["questions"])'''
+
+          )
+
+          p.write_text(
+
+              s,
+
+              encoding="utf-8"
+
+          )
+
+          print("빌드 프로그램 개선 완료")
+
+
+          # ===================================
+          # 2. 화면 프로그램 개선
+          # ===================================
+
+          p, s = load(
+
+              "v33/js/screens.js",
+
+              "0dd076aa691dcf1c6e5bc16a7e099079b4393330365ce3955112a20f9fde03c9"
+
+          )
+
+          lines = s.splitlines(True)
+
+
+          # ===================================
+          # 3. 콘텐츠 시작 위치 자동 계산
+          # ===================================
+
+          target_lines = [
+
+              258, 271, 272, 274,
+
+              333, 344, 544, 569,
+
+              661, 662, 663, 664,
+
+              719, 720, 723, 728,
+
+              889, 1045, 1049, 1057,
+
+              1402, 1403, 1404,
+
+              1410, 1417, 1418,
+
+              1419, 1420, 1421,
+
+              3148, 3150, 3152, 3155,
+
+              3236, 3242, 3243,
+
+              3289, 3764,
+
+              4447, 4475, 4480
+
+          ]
+
+          def offset(m):
+
+              value = int(m[0])
+
+              if value >= 155:
+
+                  base = 155
+
+              elif value >= 150:
+
+                  base = 150
+
+              else:
+
+                  base = 100
+
+              label = {
+
+                  100: "guideStart",
+
+                  150: "bookStart",
+
+                  155: "filmStart"
+
+              }[base]
+
+              if value == base:
+
+                  return label
+
+              return f"({label} + {value-base})"
+
+
+          for n in target_lines:
+
+              lines[n-1] = re.sub(
+
+                  r"\b1[0-5]\d\b",
+
+                  offset,
+
+                  lines[n-1]
+
+              )
+
+
+          # ===================================
+          # 4. 수국 품종 찾기 충돌 방지
+          # ===================================
+
+          hydra_lines = [
+
+              3207,
+
+              3209,
+
+              4730,
+
+              4940,
+
+              5010,
+
+              5181,
+
+              5201
+
+          ]
+
+          for n in hydra_lines:
+
+              lines[n-1] = (
+
+                  lines[n-1]
+
+                  .replace(
+
+                      "100:",
+
+                      "[hydraIndex]:"
+
+                  )
+
+                  .replace(
+
+                      "100",
+
+                      "hydraIndex"
+
+                  )
+
+              )
+
+
+          # ===================================
+          # 5. 동적 기준값 추가
+          # ===================================
+
+          lines[1] += """
+              const guideStart = plants.length;
+
+              const bookStart =
+                guideStart + Object.keys(questions).length;
+
+              const filmStart =
+                entries.findIndex(
+                  e => e.key === "story-growth"
+                );
+
+              const hydraIndex = -1;
+
+              // 기존 HTML 자료와 저장된 영상 연결 유지
+
+              const originalIndex = i =>
+                i < 100
+                  ? i
+                  : i < guideStart
+                    ? -1
+                    : i - guideStart + 100;
+          """
+
+          s = "".join(lines)
+
+
+          # ===================================
+          # 6. 기존 허브 관련 증상 범위 보정
+          # ===================================
+
+          s = s.replace(
+
+              "i >= 92)",
+
+              "i >= 92 && i < 100)"
+
+          )
+
+
+          # ===================================
+          # 7. 기존 상세자료 연결 유지
+          # ===================================
+
+          s = s.replace(
+
+              '"rd" + index',
+
+              '"rd" + originalIndex(index)'
+
+          )
+
+          s = s.replace(
+
+              '"rd" + i)',
+
+              '"rd" + originalIndex(i))'
+
+          )
+
+
+          # ===================================
+          # 8. 기존 영상의 관련 증상 연결 유지
+          # ===================================
+
+          s = s.replace(
+
+              "x.guide === g",
+
+              "x.guide === originalIndex(g)"
+
+          )
+
+          s = s.replace(
+
+              "line(x.guide)",
+
+              "line(guideStart + x.guide - 100)"
+
+          )
+
+
+          # ===================================
+          # 9. 맞춤 추천 전체 식물 수 동적 표시
+          # ===================================
+
+          s = s.replace(
+
+              "<small>식물 도감 100종에서",
+
+              '<small>식물 도감 " + plants.length + "종에서'
+
+          )
+
+
+          # ===================================
+          # 10. 신규 식물 카테고리 지원
+          # ===================================
+
+          s = s.replace(
+
+              "    const herbs =",
+
+              '''    for (const p of plants) {
+
+                if (p.categories?.includes("허브")) {
+
+                  herbIds.add(p.id);
+
+                }
+
+              }
+
+              const herbs ='''
+
+          )
+
+          s = s.replace(
+
+              "    const categoryIndex =",
+
+              '''    for (const p of plants) {
+
+                for (const label of p.categories || []) {
+
+                  categories.find(
+
+                    c => c.label === label
+
+                  )?.ids.add(p.id);
+
+                }
+
+              }
+
+              const categoryIndex ='''
+
+          )
+
+
+          # ===================================
+          # 11. 변경 결과 검사
+          # ===================================
+
+          required = [
+
+              "const guideStart = plants.length",
+
+              "const bookStart",
+
+              "const filmStart",
+
+              "const hydraIndex = -1",
+
+              "originalIndex",
+
+              "p.categories",
+
+              "entries.slice(0, filmStart)"
+
+          ]
+
+          for item in required:
+
+              if item not in s:
+
+                  raise ValueError(
+
+                      "변경 내용 누락: " + item
+
+                  )
+
+          if "식물 도감 100종에서" in s:
+
+              raise ValueError(
+                  "기존 추천 고정 문구 존재"
+              )
+
+          p.write_text(
+
+              s,
+
+              encoding="utf-8"
+
+          )
+
+          print("--------------------------------")
+          print("화면 구조 개선 완료")
+          print("식물도감 동적 수량 적용")
+          print("통합검색 동적 수량 적용")
+          print("증상 가이드 위치 보정")
+          print("전자책 위치 보정")
+          print("성장 연구소 위치 보정")
+          print("수국 품종 찾기 충돌 방지")
+          print("신규 카테고리 지원")
+          print("--------------------------------")
+
+          PY
+
+      - name: Validate JavaScript and Python
+
+        run: |
+          set -euo pipefail
+
+          node --check v33/js/screens.js
+
+          python3 -m py_compile _tools/build_v33.py
+
+          echo "문법 검증 완료"
+
+      - name: Validate existing catalog
+
+        run: |
+          set -euo pipefail
+
+          python3 _tools/check_catalog.py
+
+      - name: Test 100 101 300 500 plants
+
+        run: |
+          python3 - <<'PY'
+          import json
+          import shutil
+          import subprocess
+
+          from pathlib import Path
+
+          for count in [
+
+              100,
+
+              101,
+
+              300,
+
+              500
+
+          ]:
+
+              print("--------------------------------")
+
+              print(
+                  "식물도감 확장 테스트:",
+                  count,
+                  "종"
+              )
+
+              root = Path("_site/v33")
+
+              if root.exists():
+
+                  shutil.rmtree(root)
+
+              shutil.copytree(
+
+                  "v33",
+
+                  root
+
+              )
+
+              def read(name):
+
+                  return json.loads(
+
+                      (
+                          root / "data" / name
+                      ).read_text(
+                          encoding="utf-8"
+                      )
+
+                  )
+
+              plants = read("plants.json")
+
+              manifest = read("manifest.json")
+
+              pets = read("pets.json")
+
+              if len(plants) != 100:
+
+                  raise ValueError(
+                      "마이그레이션 전 원본 100종 확인 필요"
+                  )
+
+              for i in range(101, count + 1):
+
+                  key = "qa" + str(i)
+
+                  name = "검수식물" + str(i)
+
+                  plant = dict(
+
+                      plants[-1],
+
+                      id=key,
+
+                      name=name,
+
+                      latin="Test " + key,
+
+                      categories=["허브"],
+
+                      _search=dict(
+
+                          plants[-1]["_search"],
+
+                          key="plant-" + key,
+
+                          title=name
+
+                      )
+
+                  )
+
+                  plants.append(plant)
+
+                  manifest["plant_ids"].append(key)
+
+                  pets[key] = dict(
+
+                      pets["balm"],
+
+                      name=name,
+
+                      latin="Test " + key
+
+                  )
+
+                  shutil.copyfile(
+
+                      root / "images/balm.webp",
+
+                      root / f"images/{key}.webp"
+
+                  )
+
+              files = [
+
+                  ("plants", plants),
+
+                  ("manifest", manifest),
+
+                  ("pets", pets)
+
+              ]
+
+              for filename, data in files:
+
+                  path = (
+
+                      root
+
+                      / "data"
+
+                      / (filename + ".json")
+
+                  )
+
+                  path.write_text(
+
+                      json.dumps(
+
+                          data,
+
+                          ensure_ascii=False
+
+                      ),
+
+                      encoding="utf-8"
+
+                  )
+
+              subprocess.run(
+
+                  [
+
+                      "python3",
+
+                      "_tools/build_v33.py"
+
+                  ],
+
+                  check=True
+
+              )
+
+              result = read("content.json")
+
+              built_plants = read("plants.json")
+
+              if len(built_plants) != count:
+
+                  raise ValueError(
+                      "식물 수량 불일치"
+                  )
+
+              if len(result["entries"]) != count + 59:
+
+                  raise ValueError(
+                      "통합검색 수량 불일치"
+                  )
+
+              if len(result["questions"]) != 50:
+
+                  raise ValueError(
+                      "증상 데이터 불일치"
+                  )
+
+              if len(result["photos"]) != count - 8:
+
+                  raise ValueError(
+                      "이미지 연결 수량 불일치"
+                  )
+
+              print(
+
+                  count,
+
+                  "종 확장 테스트 PASS"
+
+              )
+
+          print("--------------------------------")
+          print("전체 확장 테스트 성공")
+          print("--------------------------------")
+
+          PY
+
+      - name: Commit changes to separate branch
+
+        run: |
+          set -euo pipefail
+
+          git config user.name "github-actions[bot]"
+
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add _tools/build_v33.py
+
+          git add v33/js/screens.js
+
+          git diff --cached --stat
+
+          git commit -m "식물도감 동적 수량 적용 및 500종 확장 구조 개선"
+
+          git push origin "$BRANCH"
+
+      - name: Create summary
+
+        run: |
+          echo "## RoomPlantLab 식물도감 확장 완료" >> "$GITHUB_STEP_SUMMARY"
+
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+
+          echo "| 테스트 항목 | 결과 |" >> "$GITHUB_STEP_SUMMARY"
+
+          echo "|---|---|" >> "$GITHUB_STEP_SUMMARY"
+
+          echo "| 기존 100종 | PASS |" >> "$GITHUB_STEP_SUMMARY"
+
+          echo "| 101종 | PASS |" >> "$GITHUB_STEP_SUMMARY"
+
+          echo "| 300종 | PASS |" >> "$GITHUB_STEP_SUMMARY"
+
+          echo "| 500종 | PASS |" >> "$GITHUB_STEP_SUMMARY"
+
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+
+          echo "기존 main 브랜치는 유지되었습니다." >> "$GITHUB_STEP_SUMMARY"
+
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+
+          echo "[변경사항 확인 및 Pull Request 생성](https://github.com/${GITHUB_REPOSITORY}/compare/main...${BRANCH}?expand=1)" >> "$GITHUB_STEP_SUMMARY"
