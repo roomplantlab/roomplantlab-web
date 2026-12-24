@@ -301,9 +301,11 @@ jobs:
 
                   check(
 
-                      ref["url"].startswith(
-                          "https://plants.ces.ncsu.edu/plants/"
-                      ),
+                      ref["url"].startswith((
+                          "https://plants.ces.ncsu.edu/plants/",
+                          "https://www.rhs.org.uk/plants/",
+                          "https://hort.extension.wisc.edu/articles/"
+                      )),
 
                       "공식 참고 자료"
 
@@ -332,7 +334,12 @@ jobs:
 
                   p["feedBasis"] != "NCSU"
 
-                  or ref is not None,
+                  or (
+                      ref is not None
+                      and ref["url"].startswith(
+                          "https://plants.ces.ncsu.edu/plants/"
+                      )
+                  ),
 
                   "비료 참고 자료 누락"
 
